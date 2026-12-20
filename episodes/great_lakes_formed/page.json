@@ -1,0 +1,376 @@
+{
+ "slug": "great_lakes_formed",
+ "title": "Why Are the Great Lakes Right Where They Are?",
+ "video_id": "65jl854_aEw",
+ "released": "2026-10-24",
+ "thumbnail": true,
+ "summary": "Lake Superior curves the way a 1.1-billion-year-old rift does. Ice dug the Great Lakes much later, deep enough to leave Superior's deepest point more than 200 m below sea level.",
+ "sources": [
+  {
+   "theme": "",
+   "items": [
+    {
+     "publisher": "National Park Service",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "USGS",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Michigan State University",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "PNAS 2014",
+     "title": "",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "April S. Dalton, Chris R. Stokes, Christine L. Batchelor",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=155429639"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "James St. John",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=82925042"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=82968925"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=146796184"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=82968936"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=97659630"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=82924948"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=82924645"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=35266496"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "WabbitWanderer from London, Canada",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=97382612"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Ben+Sam",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=181176611"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Mhsheikholeslami",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=92052061"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Photo (c)2007 Helen Filatova",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=3237106"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Enoch Leung from Canada",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=70447020"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Guerillaart",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=105633077"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Dillan Payne",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=191839517"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Ken S Three",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=172628195"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Wiki.cullin",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=151070782"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "rboed*",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=149901541"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Tony Webster from Minneapolis, Minnesota, United States",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=74520411"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "United States Geological Survey",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NPS Photo",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Detroit Publishing Company",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "WMrapids",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Notorious4life",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    }
+   ],
+   "lines": [
+    [
+     "Clayton B. Fraser, Historic American Engineering Record (HAER MICH,74-POHU,1A-1), Library of Congress"
+    ],
+    [
+     "Frank Leverett and Frank B. Taylor, USGS Monograph 53 (1915), public domain"
+    ],
+    [
+     "Image courtesy of the Discovering the Submerged Prehistory of the Alpena-Amberley Ridge in Central Lake Huron expedition (NOAA Ocean Exploration)"
+    ],
+    [
+     "Video courtesy of the Discovering the Submerged Prehistory of the Alpena-Amberley Ridge in Central Lake Huron expedition (NOAA Ocean Exploration)"
+    ],
+    [
+     "U.S. Geological Survey, 18th Annual Report (1898), G. K. Gilbert"
+    ]
+   ]
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA Worldview / GIBS, part of NASA's Earth Science Data and Information System (ESDIS). MODIS on Aqua, 2010-08-28 / MODIS on Terra, 2010-08-28, 2019-07-31, 2021-09-26, 2022-09-19 / Sentinel-2 (HLS), 2019-09-08, 2025-09-02; contains modified Copernicus Sentinel data"
+    ],
+    [
+     "NASA (Blue Marble 2012, Suomi NPP VIIRS, PIA18033)"
+    ],
+    [
+     "Contains modified Copernicus Sentinel data 2023, 2024, 2025"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own"
+    ],
+    [
+     "Map data: Natural Earth (public domain)"
+    ],
+    [
+     "Lake-floor depths: NOAA NCEI Great Lakes Bathymetry"
+    ],
+    [
+     "Escarpment in Ontario: Niagara Escarpment Plan area (Ontario, OGL). Contains information licensed under the Open Government Licence – Ontario (",
+     [
+      "ontario.ca",
+      "https://www.ontario.ca/page/open-government-licence-ontario"
+     ],
+     ")"
+    ],
+    [
+     "Relief: NOAA ETOPO 2022"
+    ],
+    [
+     "Elevation: USGS 3D Elevation Program (3DEP)"
+    ],
+    [
+     "Bedrock: USGS State Geologic Map Compilation (Horton et al. 2017, doi:10.5066/F7WH2N65)"
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "heading": "Free stock footage and photographs",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Pexels, videos by Aki HP, Anamika Basak, CityXcape, David Dragan, fish socks, Heather Kittle, Ike Unger, Jorge Pantaleon, Kanishk Gabel, Lloyd Gwilliam, Mike S, Mikhail Nilov, Petra Nesti, Sergey Guk, Yaroslav Shuraev"
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
+  ],
+  [
+   "Sound effects: Pixabay"
+  ]
+ ],
+ "made": [
+  [
+   "facts checked in two sources"
+  ],
+  [
+   "AI voice"
+  ]
+ ],
+ "licences": []
+}

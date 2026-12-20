@@ -1,0 +1,387 @@
+{
+ "slug": "iceland_greenland",
+ "title": "Did the Vikings Swap the Names of Iceland and Greenland?",
+ "video_id": "-qI1XRuewGw",
+ "released": "2026-10-10",
+ "thumbnail": true,
+ "summary": "Iceland is about one-tenth ice and Greenland about four-fifths. Did the Vikings swap the names on purpose? We put that story on trial against the oldest Icelandic accounts, then look at what really makes the two islands so different.",
+ "sources": [
+  {
+   "theme": "The names",
+   "items": [
+    {
+     "publisher": "The Book of Settlements (Landnámabók), Ari the Learned's Book of the Icelanders (Íslendingabók), Eirik the Red's Saga, Britannica, National Geographic",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "Size, ice and climate",
+   "items": [
+    {
+     "publisher": "Statistics Greenland, Statistics Iceland, NSIDC, Icelandic Meteorological Office, DMI, WMO and NOAA climate normals 1991–2020",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "Currents and sea ice",
+   "items": [
+    {
+     "publisher": "Britannica, NASA Earth Observatory, peer-reviewed papers",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "South Greenland farming",
+   "items": [
+    {
+     "publisher": "Trap Greenland, ICOMOS and UNESCO (Kujataa)",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "Woodland and ancient Greenland",
+   "items": [
+    {
+     "publisher": "Icelandic Forest Service, papers in Nature, Science and PNAS",
+     "title": "",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "Larry Lamsa",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Oseberg Ship - Viking Ship Museum (Oslo)",
+       "url": "https://commons.wikimedia.org/wiki/File:Oseberg_Ship_-_Viking_Ship_Museum_(Oslo).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "EinarrMan",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Eiríksstaðir sarrera",
+       "url": "https://commons.wikimedia.org/wiki/File:Eir%C3%ADkssta%C3%B0ir_sarrera.jpg"
+      },
+      {
+       "name": "Eiríksstaðir kanpotik",
+       "url": "https://commons.wikimedia.org/wiki/File:Eir%C3%ADkssta%C3%B0ir_kanpotik.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Berserkur",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Vatnsfjörður, BS",
+       "url": "https://commons.wikimedia.org/wiki/File:Vatnsfj%C3%B6r%C3%B0ur,_BS.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Hansueli Krapf",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "2022-05-18 14-51-11 Iceland Westfjords Vatnsfjörður",
+       "url": "https://commons.wikimedia.org/wiki/File:2022-05-18_14-51-11_Iceland_Westfjords_Vatnsfj%C3%B6r%C3%B0ur.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "claire rowland from london, uk",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Qassiarsuk (6141365222)",
+       "url": "https://commons.wikimedia.org/wiki/File:Qassiarsuk_(6141365222).jpg"
+      },
+      {
+       "name": "Qassiarsuk (6141357828)",
+       "url": "https://commons.wikimedia.org/wiki/File:Qassiarsuk_(6141357828).jpg"
+      },
+      {
+       "name": "Qassiarsuk (6141359202)",
+       "url": "https://commons.wikimedia.org/wiki/File:Qassiarsuk_(6141359202).jpg"
+      },
+      {
+       "name": "Qassiarsuk (6140810205)",
+       "url": "https://commons.wikimedia.org/wiki/File:Qassiarsuk_(6140810205).jpg"
+      },
+      {
+       "name": "Tunulliarfik fjord (6140797639)",
+       "url": "https://commons.wikimedia.org/wiki/File:Tunulliarfik_fjord_(6140797639).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Algkalv (talk)",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Tunulliarfik-qassiarsuk",
+       "url": "https://commons.wikimedia.org/wiki/File:Tunulliarfik-qassiarsuk.jpg"
+      },
+      {
+       "name": "Narsarsuaq-tunulliarfik",
+       "url": "https://commons.wikimedia.org/wiki/File:Narsarsuaq-tunulliarfik.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "PederM at Danish Wikipedia",
+     "licence": "CC BY-SA 2.5",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Tiendelade in Igaliku",
+       "url": "https://commons.wikimedia.org/wiki/File:Tiendelade_in_Igaliku.jpg"
+      },
+      {
+       "name": "Ruiner Brattahlid",
+       "url": "https://commons.wikimedia.org/wiki/File:Ruiner_Brattahlid.JPG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "PederM at da.wikipedia",
+     "licence": "CC BY-SA 2.5",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Frederiksens første hus",
+       "url": "https://commons.wikimedia.org/wiki/File:Frederiksens_f%C3%B8rste_hus.JPG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Visit Greenland",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Church of Hvalsey - Ella Groedem 54 - ilovegreenland",
+       "url": "https://commons.wikimedia.org/wiki/File:Church_of_Hvalsey_-_Ella_Groedem_54_-_ilovegreenland.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Axel Kristinsson from Reykjavík, Iceland",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Birches in Winter (3137680253)",
+       "url": "https://commons.wikimedia.org/wiki/File:Birches_in_Winter_(3137680253).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Szczureq",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Peary Land, Greenland aerial photo",
+       "url": "https://commons.wikimedia.org/wiki/File:Peary_Land,_Greenland_aerial_photo.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Jón Erlendsson",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Hendrick Kruse",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NASA Earth Observatory images by Lauren Dauphin, using Landsat data from the U.S. Geological Survey",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Johan Peter Raadsig (1806 - 1882)",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Arngrímur Jónsson",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Carl Rasmussen",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Number 57 at English Wikipedia",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Cold Regions Research and Engineering Laboratory (U.S.)",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Ryan Schwark",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    }
+   ],
+   "lines": []
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA/GSFC/Jeff Schmaltz/MODIS Land Rapid Response Team"
+    ],
+    [
+     "NASA Earth Observatory image by Jesse Allen using EO-1 ALI data courtesy of the NASA EO-1 team"
+    ],
+    [
+     "USGS/NASA/Landsat 7"
+    ],
+    [
+     "NASA"
+    ],
+    [
+     "NASA/JPL-Caltech"
+    ],
+    [
+     "NASA/John Sonntag"
+    ],
+    [
+     "NASA/Jim Yungel"
+    ],
+    [
+     "NASA/GSFC/Jefferson Beck"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own"
+    ],
+    [
+     "Map data: Natural Earth (public domain)"
+    ],
+    [
+     "Ocean currents: NOAA Global Drifter Program drifter-derived climatology v3.11 (Laurindo, Mariano & Lumpkin 2017, doi:10.1016/j.dsr.2017.04.009), NOAA/AOML, ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ]
+    ],
+    [
+     "Relief: NOAA ETOPO 2022"
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "heading": "Free stock footage and photographs",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Pexels, videos by AP Vibes, Artūras Kokorevas, cottonbro studio, Cristian Manieri, Edgaras Mascinskas, Ezmari Nabizadeh, Gylfi Gylfason, KoolShooters, Mikhail Nilov, Pixabay, Rui Veiga, Serg Alesenko, Sergei Starostin, Sergey Guk, ubeyonroad"
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: LoFi Relax by Kulakovka (Pixabay)"
+  ],
+  [
+   "Sound effects: Pixabay"
+  ]
+ ],
+ "made": [
+  [
+   "facts checked in two sources"
+  ],
+  [
+   "AI voice (Cartesia)"
+  ]
+ ],
+ "licences": []
+}

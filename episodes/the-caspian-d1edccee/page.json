@@ -1,0 +1,885 @@
+{
+ "slug": "the-caspian-d1edccee",
+ "title": "Why Can't Five Countries Agree if the Caspian Is a Sea or Lake?",
+ "video_id": "zyP8SDHGH2M",
+ "released": "2026-12-22",
+ "thumbnail": true,
+ "summary": "More than a name is at stake on the Caspian: the oil and gas under its seabed. The largest inland body of water on Earth has no outlet, yet ancient Greeks and Persians took it for an ocean.",
+ "sources": [
+  {
+   "theme": "The Caspian measured",
+   "items": [
+    {
+     "publisher": "U.S. Energy Information Administration",
+     "title": "International - Analysis: Caspian Sea",
+     "url": "https://www.eia.gov/international/analysis/regions-of-interest/Caspian_Sea"
+    }
+   ]
+  },
+  {
+   "theme": "Sea or lake: the label",
+   "items": [
+    {
+     "publisher": "NASA Earth Observatory",
+     "title": "Caspian Sea",
+     "url": "https://science.nasa.gov/earth/earth-observatory/caspian-sea-44253"
+    },
+    {
+     "publisher": "Harvard University",
+     "title": "Moving Forward · Caspian Connectivity",
+     "url": "https://eurasia.omeka.fas.harvard.edu/exhibits/show/caspian-connectivity/page_06"
+    }
+   ]
+  },
+  {
+   "theme": "Soviet-Iranian treaties",
+   "items": [
+    {
+     "publisher": "Cambridge University Press",
+     "title": "Convention on the Legal Status of the Caspian Sea · International Legal Materials",
+     "url": "https://cambridge.org/core/journals/international-legal-materials/article/convention-on-the-legal-status-of-the-caspian-sea/D002CAF45F8DDDF6D534AB742788CEFB"
+    }
+   ]
+  },
+  {
+   "theme": "Oil and the claims",
+   "items": [
+    {
+     "publisher": "Cambridge University Press",
+     "title": "Ownership of Oil and Gas Resources in the Caspian Sea · American Journal of International Law",
+     "url": "https://cambridge.org/core/journals/american-journal-of-international-law/article/ownership-of-oil-and-gas-resources-in-the-caspian-sea/4929A0CE8F9E7CE0772F8A7F459AA7CB"
+    },
+    {
+     "publisher": "Direction générale du Trésor",
+     "title": "Enjeux économiques et perspectives de règlement des contentieux territoriaux en mer Caspienne",
+     "url": "https://www.tresor.economie.gouv.fr/Articles/2018/05/17/enjeux-economiques-et-perspectives-de-reglement-des-contentieux-territoriaux-en-mer-caspienne"
+    }
+   ]
+  },
+  {
+   "theme": "Aktau 2018 and after",
+   "items": [
+    {
+     "publisher": "ABC News",
+     "title": "Rich in oil, gas, and caviar: Five countries move to settle decades-long Caspian dispute — why now?",
+     "url": "https://www.abc.net.au/news/2018-08-13/five-countries-settle-decades-long-caspian-sea-dispute/10112732"
+    },
+    {
+     "publisher": "University of Texas at Austin",
+     "title": "Caspian Sea Evaporating As Temperatures Rise, Study Finds · Jackson School of Geosciences",
+     "url": "https://www.jsg.utexas.edu/news/2017/08/caspian-sea-evaporating-as-temperatures-rise-study-finds/"
+    },
+    {
+     "publisher": "NASA Earth Observatory",
+     "title": "The Caspian’s Shallow North",
+     "url": "https://science.nasa.gov/?p=1059788"
+    }
+   ]
+  },
+  {
+   "theme": "Since 2024",
+   "items": [
+    {
+     "publisher": "United Nations University",
+     "title": "The Caspian Sea has lost an area nearly the size of Sicily: human activities are a major reason why",
+     "url": "https://unu.edu/inweh/article/caspian-sea-has-lost-area-nearly-size-sicily-human-activities-are-major-reason-why"
+    },
+    {
+     "publisher": "United Nations",
+     "title": "Boost for Caspian Sea protection as new environmental rules come into force",
+     "url": "https://turkmenistan.un.org/en/node/305617"
+    }
+   ]
+  },
+  {
+   "theme": "Also read",
+   "items": [
+    {
+     "publisher": "PBS",
+     "title": "Tehran Struggles to Claim Share of Caspian - Tehran Bureau · FRONTLINE",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/tehranbureau/2010/12/tehran-struggles-to-claim-share-of-caspian.html"
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "AlixSaz",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "A view of the Baku bay, Azerbaijan",
+       "url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Baku_bay,_Azerbaijan.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Artem Svetlov from Moscow, Russia",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Полёт над Астраханью (49599932977)",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BB%D1%91%D1%82_%D0%BD%D0%B0%D0%B4_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%8C%D1%8E_(49599932977).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Press Service of the President of the Republic of Azerbaijan",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Heads of State of Caspian littoral states signed Convention on legal status of Caspian Sea in Aktau 3",
+       "url": "https://commons.wikimedia.org/wiki/File:Heads_of_State_of_Caspian_littoral_states_signed_Convention_on_legal_status_of_Caspian_Sea_in_Aktau_3.jpg"
+      },
+      {
+       "name": "Heads of State of Caspian littoral states made press statements at Aktau Summit 6",
+       "url": "https://commons.wikimedia.org/wiki/File:Heads_of_State_of_Caspian_littoral_states_made_press_statements_at_Aktau_Summit_6.jpg"
+      },
+      {
+       "name": "Heads of State of Caspian littoral states signed Convention on legal status of Caspian Sea in Aktau",
+       "url": "https://commons.wikimedia.org/wiki/File:Heads_of_State_of_Caspian_littoral_states_signed_Convention_on_legal_status_of_Caspian_Sea_in_Aktau.jpg"
+      },
+      {
+       "name": "Heads of State of Caspian littoral states made press statements at Aktau Summit 1",
+       "url": "https://commons.wikimedia.org/wiki/File:Heads_of_State_of_Caspian_littoral_states_made_press_statements_at_Aktau_Summit_1.jpg"
+      },
+      {
+       "name": "Heads of state attended ceremony to release young sturgeons into Caspian Sea",
+       "url": "https://commons.wikimedia.org/wiki/File:Heads_of_state_attended_ceremony_to_release_young_sturgeons_into_Caspian_Sea.jpg"
+      },
+      {
+       "name": "Ilham Aliyev attended the 5th Summit of Heads of State of Caspian littoral states 14",
+       "url": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_attended_the_5th_Summit_of_Heads_of_State_of_Caspian_littoral_states_14.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Arashk rp2",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Bandar-Anzali,Iran, Caspian Sea taken by Arashk Rajabpour",
+       "url": "https://commons.wikimedia.org/wiki/File:Bandar-Anzali,Iran,_Caspian_Sea_taken_by_Arashk_Rajabpour.JPG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Peretz Partensky from San Francisco, USA",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Sunset over the Caspian. (3892499262)",
+       "url": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_Caspian._(3892499262).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Mohammad Alimohammadi",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Caspian Sea Panorama (120425153)",
+       "url": "https://commons.wikimedia.org/wiki/File:Caspian_Sea_Panorama_(120425153).jpeg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Asif Masimov (masimovasif.net)",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Caspian Sea and Oil platform",
+       "url": "https://commons.wikimedia.org/wiki/File:Caspian_Sea_and_Oil_platform.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Ludvig14",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Baku CaspianShipyardCompany 004 8840",
+       "url": "https://commons.wikimedia.org/wiki/File:Baku_CaspianShipyardCompany_004_8840.jpg"
+      },
+      {
+       "name": "Baku Bibi-Eybat 004 8727",
+       "url": "https://commons.wikimedia.org/wiki/File:Baku_Bibi-Eybat_004_8727.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Adam Jones from Kelowna, BC, Canada",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Beach with Oil Derrick in Baku Azerbaijan",
+       "url": "https://commons.wikimedia.org/wiki/File:Beach_with_Oil_Derrick_in_Baku_Azerbaijan.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Simisa",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Tehran skyline view from top of Milad Tower 2011-09-28",
+       "url": "https://commons.wikimedia.org/wiki/File:Tehran_skyline_view_from_top_of_Milad_Tower_2011-09-28.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Glimpse of Tehran",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Tehran Morning Drive in Nowrooz, Seoul Street, Chamran & Sadr Highway",
+       "url": "https://commons.wikimedia.org/wiki/File:Tehran_Morning_Drive_in_Nowrooz,_Seoul_Street,_Chamran_%26_Sadr_Highway.webm"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Mostafameraji",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Mahmudabad, Mazandaran ساحل زیبای دریای خزر، محمود آباد",
+       "url": "https://commons.wikimedia.org/wiki/File:Mahmudabad,_Mazandaran_%D8%B3%D8%A7%D8%AD%D9%84_%D8%B2%DB%8C%D8%A8%D8%A7%DB%8C_%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C_%D8%AE%D8%B2%D8%B1%D8%8C_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%A2%D8%A8%D8%A7%D8%AF.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "GTVM92",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Anzali 3618",
+       "url": "https://commons.wikimedia.org/wiki/File:Anzali_3618.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "kikiwis",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Panorama of Baku. Azerbaijan. Панорама Баку. Азербайджан - panoramio",
+       "url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Baku._Azerbaijan._%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%91%D0%B0%D0%BA%D1%83._%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD_-_panoramio.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Mushfiq1124",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Закат на море возле Нефтяные Камни",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%BA%D0%B0%D1%82_%D0%BD%D0%B0_%D0%BC%D0%BE%D1%80%D0%B5_%D0%B2%D0%BE%D0%B7%D0%BB%D0%B5_%D0%9D%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D1%8B%D0%B5_%D0%9A%D0%B0%D0%BC%D0%BD%D0%B8.jpg"
+      },
+      {
+       "name": "Возле Нефтяные Камни Закат",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B7%D0%BB%D0%B5_%D0%9D%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D1%8B%D0%B5_%D0%9A%D0%B0%D0%BC%D0%BD%D0%B8_%D0%97%D0%B0%D0%BA%D0%B0%D1%82.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Petar Milošević",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Bibi-Heybat Mosque, Baku, Azerbaijan (Мечеть Биби-Эйбат, 2026)",
+       "url": "https://commons.wikimedia.org/wiki/File:Bibi-Heybat_Mosque,_Baku,_Azerbaijan_(%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%91%D0%B8%D0%B1%D0%B8-%D0%AD%D0%B9%D0%B1%D0%B0%D1%82,_2026).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "sipo",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Ministry of Foreign Affairs building in Tehran",
+       "url": "https://commons.wikimedia.org/wiki/File:Ministry_of_Foreign_Affairs_building_in_Tehran.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Behrooz Rezvani",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Old Part of Tehran, Iran Summer of 2016 - panoramio - Behrooz Rezvani (2)",
+       "url": "https://commons.wikimedia.org/wiki/File:Old_Part_of_Tehran,_Iran_Summer_of_2016_-_panoramio_-_Behrooz_Rezvani_(2).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "khamenei.ir",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Ghadir naval exercise (42)",
+       "url": "https://commons.wikimedia.org/wiki/File:Ghadir_naval_exercise_(42).jpg"
+      },
+      {
+       "name": "Ghadir naval exercise (24)",
+       "url": "https://commons.wikimedia.org/wiki/File:Ghadir_naval_exercise_(24).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Amir Pashaei",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Tehran in a clean day",
+       "url": "https://commons.wikimedia.org/wiki/File:Tehran_in_a_clean_day.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Penyulap",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Jack-up-rig-in-the-caspian-sea 1",
+       "url": "https://commons.wikimedia.org/wiki/File:Jack-up-rig-in-the-caspian-sea_1.JPG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Bayram A",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Turkmenbashy International Sea Port2",
+       "url": "https://commons.wikimedia.org/wiki/File:Turkmenbashy_International_Sea_Port2.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "RatioTile",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Russian sturgeon",
+       "url": "https://commons.wikimedia.org/wiki/File:Russian_sturgeon.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Ted.ns",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Дельта Волги сверху",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B5%D0%BB%D1%8C%D1%82%D0%B0_%D0%92%D0%BE%D0%BB%D0%B3%D0%B8_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "ISS067-E-93843 - View of Earth",
+       "url": "https://commons.wikimedia.org/wiki/File:ISS067-E-93843_-_View_of_Earth.jpg"
+      },
+      {
+       "name": "ISS049-E-33587 - View of Earth",
+       "url": "https://commons.wikimedia.org/wiki/File:ISS049-E-33587_-_View_of_Earth.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "John Arrowsmith",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "1842 map of the Caspian Sea, Khivah and the surrounding country by John Arrowsmith",
+       "url": "https://commons.wikimedia.org/wiki/File:1842_map_of_the_Caspian_Sea,_Khivah_and_the_surrounding_country_by_John_Arrowsmith.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "ISS062-E-124966 - View of Earth",
+       "url": "https://commons.wikimedia.org/wiki/File:ISS062-E-124966_-_View_of_Earth.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Interfase",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Oil Rocks estacades",
+       "url": "https://commons.wikimedia.org/wiki/File:Oil_Rocks_estacades.jpg"
+      },
+      {
+       "name": "Oil Rocks docks",
+       "url": "https://commons.wikimedia.org/wiki/File:Oil_Rocks_docks.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Unknown author",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Подписание договора между РСФСР и Персией. Москва 26.02.1921",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0_%D0%BC%D0%B5%D0%B6%D0%B4%D1%83_%D0%A0%D0%A1%D0%A4%D0%A1%D0%A0_%D0%B8_%D0%9F%D0%B5%D1%80%D1%81%D0%B8%D0%B5%D0%B9._%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_26.02.1921.jpg"
+      },
+      {
+       "name": "Подписание российско-иранского «договора о дружбе и братстве» 26 февраля 1921 г",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE-%D0%B8%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%C2%AB%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0_%D0%BE_%D0%B4%D1%80%D1%83%D0%B6%D0%B1%D0%B5_%D0%B8_%D0%B1%D1%80%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B5%C2%BB_26_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_1921_%D0%B3.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "the NASA Expedition 17 crew",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Dust Storm Over Turkmenistan",
+       "url": "https://commons.wikimedia.org/wiki/File:Dust_Storm_Over_Turkmenistan.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Vissarion",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Caspian Flotilla Parade",
+       "url": "https://commons.wikimedia.org/wiki/File:Caspian_Flotilla_Parade.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "MODIS Land Rapid Response Team, NASA GSFC",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Color in the Northern Caspian Sea (MODIS 2021-06-19)",
+       "url": "https://commons.wikimedia.org/wiki/File:Color_in_the_Northern_Caspian_Sea_(MODIS_2021-06-19).jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Johann Homann",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "1725 Homann Map of the Caspian Sea and Kamchatka (as Yedso) - Geographicus - CaspianKamchatka-homann-1725",
+       "url": "https://commons.wikimedia.org/wiki/File:1725_Homann_Map_of_the_Caspian_Sea_and_Kamchatka_(as_Yedso)_-_Geographicus_-_CaspianKamchatka-homann-1725.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "NASA, via stocksnap",
+     "licence": "CC0",
+     "via": "",
+     "files": [
+      {
+       "name": "Caspian sea",
+       "url": "https://stocksnap.io/photo/caspian-sea-EWGI2PBFPY"
+      }
+     ],
+     "changed": ""
+    }
+   ],
+   "lines": []
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [
+    {
+     "author": "NASA/JSC",
+     "licence": "Public domain",
+     "via": "",
+     "files": [
+      {
+       "name": "NASA iss067e149384",
+       "url": "https://images.nasa.gov/details/iss067e149384"
+      },
+      {
+       "name": "NASA iss074e0591623",
+       "url": "https://images.nasa.gov/details/iss074e0591623"
+      },
+      {
+       "name": "NASA iss069e091732",
+       "url": "https://images.nasa.gov/details/iss069e091732"
+      },
+      {
+       "name": "NASA iss066e092036",
+       "url": "https://images.nasa.gov/details/iss066e092036"
+      },
+      {
+       "name": "NASA iss071e364940",
+       "url": "https://images.nasa.gov/details/iss071e364940"
+      },
+      {
+       "name": "NASA s114e5343",
+       "url": "https://images.nasa.gov/details/s114e5343"
+      },
+      {
+       "name": "NASA iss070e002303",
+       "url": "https://images.nasa.gov/details/iss070e002303"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "NASA/Kimiya Yui",
+     "licence": "Public domain",
+     "via": "",
+     "files": [
+      {
+       "name": "NASA iss073e0819909",
+       "url": "https://images.nasa.gov/details/iss073e0819909"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center (ISS048-E-5500)",
+     "licence": "Public domain",
+     "via": "",
+     "files": [
+      {
+       "name": "NASA ISS048-E-5500",
+       "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS048&roll=E&frame=5500"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center (ISS048-E-63048)",
+     "licence": "Public domain",
+     "via": "",
+     "files": [
+      {
+       "name": "NASA ISS048-E-63048",
+       "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS048&roll=E&frame=63048"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "NASA/Reid Wiseman",
+     "licence": "Public domain",
+     "via": "",
+     "files": [
+      {
+       "name": "NASA iss040e130335",
+       "url": "https://images.nasa.gov/details/iss040e130335"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center (ISS030-E-118116)",
+     "licence": "Public domain",
+     "via": "",
+     "files": [
+      {
+       "name": "NASA ISS030-E-118116",
+       "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS030&roll=E&frame=118116"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "NASA Worldview / GIBS, MODIS on Terra",
+     "licence": "Public domain",
+     "via": "",
+     "files": [
+      {
+       "name": "NASA MODIS Terra 2010-06-04 Caspian Sea 1500 km",
+       "url": "https://worldview.earthdata.nasa.gov/?v=41.539,38.887,59.867,46.467&t=2010-06-04"
+      },
+      {
+       "name": "NASA MODIS Terra 2026-06-17 Caspian Sea 1500 km",
+       "url": "https://worldview.earthdata.nasa.gov/?v=41.539,38.887,59.867,46.467&t=2026-06-17"
+      }
+     ],
+     "changed": ""
+    }
+   ],
+   "lines": [
+    [
+     "Contains modified Copernicus Sentinel data"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own"
+    ],
+    [
+     "Map data: Natural Earth (public domain)"
+    ],
+    [
+     "Diagrams after ",
+     [
+      "ABC News",
+      "https://www.abc.net.au/news/2018-08-13/five-countries-settle-decades-long-caspian-sea-dispute/10112732"
+     ],
+     ", ",
+     [
+      "Direction générale du Trésor",
+      "https://www.tresor.economie.gouv.fr/Articles/2018/05/17/enjeux-economiques-et-perspectives-de-reglement-des-contentieux-territoriaux-en-mer-caspienne"
+     ],
+     ", ",
+     [
+      "U.S. Energy Information Administration",
+      "https://www.eia.gov/international/analysis/regions-of-interest/Caspian_Sea"
+     ],
+     ", ",
+     [
+      "PBS",
+      "https://www.pbs.org/wgbh/pages/frontline/tehranbureau/2010/12/tehran-struggles-to-claim-share-of-caspian.html"
+     ]
+    ],
+    [
+     "Copernicus DEM GLO-30 and GLO-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA"
+    ],
+    [
+     "Field position as published: Azerbaijan International, Autumn 1998, ",
+     [
+      "azer.com",
+      "https://azer.com/aiweb/categories/magazine/63_folder/63_articles/63_socar_alov.html"
+     ],
+     ";",
+     " The Jamestown Foundation, 2001, ",
+     [
+      "jamestown.org",
+      "https://jamestown.org/?p=59093"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "heading": "Free stock footage and photographs",
+   "note": [],
+   "pictures": [
+    {
+     "author": "amin naderloei",
+     "licence": "Pexels",
+     "via": "",
+     "files": [
+      {
+       "name": "Traditional boat on the caspian sea iran",
+       "url": "https://www.pexels.com/photo/traditional-boat-on-the-caspian-sea-iran-34212895/"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "ROMAN ODINTSOV",
+     "licence": "Pexels",
+     "via": "",
+     "files": [
+      {
+       "name": "Sea foam formation from the breaking waves",
+       "url": "https://www.pexels.com/video/sea-foam-formation-from-the-breaking-waves-5668619/"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Zulfugar Karimov",
+     "licence": "Pexels",
+     "via": "",
+     "files": [
+      {
+       "name": "Baku skyline sunset over caspian sea",
+       "url": "https://www.pexels.com/video/baku-skyline-sunset-over-caspian-sea-35310487/"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Mesut Yalçın",
+     "licence": "Pexels",
+     "via": "",
+     "files": [
+      {
+       "name": "Serene rock strewn shoreline by the caspian sea",
+       "url": "https://www.pexels.com/video/serene-rock-strewn-shoreline-by-the-caspian-sea-37400589/"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "soultrain (Pixabay)",
+     "licence": "Pixabay",
+     "via": "",
+     "files": [
+      {
+       "name": "Sunset moscow city twilight dusk",
+       "url": "https://pixabay.com/photos/sunset-moscow-city-twilight-dusk-8064078/"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Leyla M",
+     "licence": "Pexels",
+     "via": "",
+     "files": [
+      {
+       "name": "Offshore ship with crane on caspian sea",
+       "url": "https://www.pexels.com/photo/offshore-ship-with-crane-on-caspian-sea-28772716/"
+      }
+     ],
+     "changed": ""
+    }
+   ],
+   "lines": []
+  },
+  {
+   "id": "thumbnail",
+   "heading": "Thumbnail",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Designed with an AI image tool from these images: Interfase, Public domain, ",
+     [
+      "Oil Rocks estacades",
+      "https://commons.wikimedia.org/wiki/File:Oil_Rocks_estacades.jpg"
+     ],
+     ";",
+     " NASA ISS048-E-63048 · Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center (ISS048-E-63048) · Public domain · ",
+     [
+      "eol.jsc.nasa.gov",
+      "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS048&roll=E&frame=63048"
+     ],
+     ";",
+     " NASA iss070e002303 · NASA/JSC · Public domain · ",
+     [
+      "images.nasa.gov",
+      "https://images.nasa.gov/details/iss070e002303"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library); Sizzr by Schwartzy (YouTube Audio Library); Wind Riders by Asher Fulero (YouTube Audio Library)"
+  ],
+  [
+   "Sound effects: Mixkit, under its free licence for sound effects (no credit asked)"
+  ]
+ ],
+ "made": [
+  [
+   "every fact traced to a published source"
+  ],
+  [
+   "AI voice"
+  ]
+ ],
+ "licences": [
+  "CC BY 2.0",
+  "CC BY 3.0",
+  "CC BY 4.0",
+  "CC BY-SA 2.0",
+  "CC BY-SA 3.0",
+  "CC BY-SA 4.0",
+  "CC0 1.0"
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "slug": "death_valley_hot",
+ "title": "Why Is the World's Highest Recorded Temperature in California?",
+ "video_id": "SxRdSSSh218",
+ "released": "2026-10-14",
+ "thumbnail": true,
+ "summary": "Death Valley holds the highest air temperature in the WMO's record book, 134°F (56.7°C), yet it sits about 36° north, far from the equator. Follow the air from the Pacific coast to the valley floor to see the likely reason it's so hot.",
+ "sources": [
+  {
+   "theme": "The record and the doubts about it",
+   "items": [
+    {
+     "publisher": "World Meteorological Organization",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NOAA NCEI",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Arizona State University",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Spencer, Christy and Reid (Bulletin of the American Meteorological Society)",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "Rain shadow, heat and the valley's shape",
+   "items": [
+    {
+     "publisher": "NOAA National Weather Service (Technical Memorandum WR-289)",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "US National Park Service",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Roof and Callagan 2003 (BAMS)",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NASA Earth Observatory",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "Geology, the ice-age lake and the 2023-24 lake",
+   "items": [
+    {
+     "publisher": "US National Park Service",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "USGS",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NASA Earth Observatory",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Penn State",
+     "title": "",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "Tobias1983",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Death Valley Temperature July",
+       "url": "https://commons.wikimedia.org/wiki/File:Death_Valley_Temperature_July.JPG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "King of Hearts",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Mesquite Flat Sand Dunes Death Valley December 2013",
+       "url": "https://commons.wikimedia.org/wiki/File:Mesquite_Flat_Sand_Dunes_Death_Valley_December_2013.jpg"
+      },
+      {
+       "name": "Badwater Basin Death Valley December 2013 004",
+       "url": "https://commons.wikimedia.org/wiki/File:Badwater_Basin_Death_Valley_December_2013_004.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Christian David",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Telescope Peak and the Panamint Range from Artist's Drive, Death Valley National Park, California",
+       "url": "https://commons.wikimedia.org/wiki/File:Telescope_Peak_and_the_Panamint_Range_from_Artist%27s_Drive,_Death_Valley_National_Park,_California.jpg"
+      },
+      {
+       "name": "Boardwalk at Badwater Basin, Death Valley National Park, California",
+       "url": "https://commons.wikimedia.org/wiki/File:Boardwalk_at_Badwater_Basin,_Death_Valley_National_Park,_California.jpg"
+      },
+      {
+       "name": "Visitors on the salt flats of Badwater Basin, Death Valley National Park, California",
+       "url": "https://commons.wikimedia.org/wiki/File:Visitors_on_the_salt_flats_of_Badwater_Basin,_Death_Valley_National_Park,_California.jpg"
+      },
+      {
+       "name": "Salt pool at Badwater Basin, Death Valley National Park, California",
+       "url": "https://commons.wikimedia.org/wiki/File:Salt_pool_at_Badwater_Basin,_Death_Valley_National_Park,_California.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Pimlico27",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Badwater Basin, Death Valley and Amargosa Range from Telescope Peak",
+       "url": "https://commons.wikimedia.org/wiki/File:Badwater_Basin,_Death_Valley_and_Amargosa_Range_from_Telescope_Peak.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Daniel Mayer (mav)",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Death Valley - fault scarp on Badwater Rd",
+       "url": "https://commons.wikimedia.org/wiki/File:Death_Valley_-_fault_scarp_on_Badwater_Rd.JPG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Ken Lund from Reno, Nevada, USA",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Badwater Basin with Telescope Peak in Background, Death Valley National Park, California (15082539624)",
+       "url": "https://commons.wikimedia.org/wiki/File:Badwater_Basin_with_Telescope_Peak_in_Background,_Death_Valley_National_Park,_California_(15082539624).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Dicklyon",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Furnace Creek aerial",
+       "url": "https://commons.wikimedia.org/wiki/File:Furnace_Creek_aerial.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Paxson Woelber",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "The floor of Death Valley",
+       "url": "https://commons.wikimedia.org/wiki/File:The_floor_of_Death_Valley.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Mobilus In Mobili",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Death Valley Lake Manly Badwater Basin (53615823143)",
+       "url": "https://commons.wikimedia.org/wiki/File:Death_Valley_Lake_Manly_Badwater_Basin_(53615823143).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "K.Skilling",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NASA Earth Observatory image by Joshua Stevens",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "MODIS Land Rapid Response Team, NASA GSFC",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Wilson44691",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Landsat 7 satellite",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NPS",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NOAA",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Nomdeploom",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Mark A. Wilson (Department of Geology, The College of Wooster)",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Mark A. Wilson (Department of Geology, The College of Wooster), Wilson44691 (talk · contribs)",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "N. Bernard, National Park Service",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    }
+   ],
+   "lines": []
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NOAA / NASA GOES Project"
+    ],
+    [
+     "NASA Earth Observatory image by Robert Simmon, using Landsat 8 data from the U.S. Geological Survey"
+    ],
+    [
+     "NASA/JPL-Caltech"
+    ],
+    [
+     "NASA Earth Observatory images by Wanmei Liang, using Landsat data from the U.S. Geological Survey"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own"
+    ],
+    [
+     "Map data: Natural Earth (public domain)"
+    ],
+    [
+     "Relief: NOAA ETOPO 2022"
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "heading": "Free stock footage and photographs",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Pexels, videos by AP Vibes, ArtHouse Studio, Clément Proust, Dimitri Baret, Logan Voss, Lukas Rodriguez, RDNE Stock project, Ricky Esquivel, Roger Holzberg, Soly Moses"
+    ]
+   ]
+  },
+  {
+   "id": "thumbnail",
+   "heading": "Thumbnail",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Satellite picture: Contains modified Copernicus Sentinel data 2026, processed by the Copernicus Data Space Ecosystem, colour-graded, with words, an arrow, a ring and a thermometer graphic added"
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: Pulsar by The Grey Room / Density & Time (YouTube Audio Library)"
+  ],
+  [
+   "Sound effects: Pixabay"
+  ]
+ ],
+ "made": [
+  [
+   "facts checked in two sources"
+  ],
+  [
+   "AI voice (Cartesia)"
+  ]
+ ],
+ "licences": []
+}

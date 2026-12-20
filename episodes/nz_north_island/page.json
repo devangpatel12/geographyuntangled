@@ -1,0 +1,493 @@
+{
+ "slug": "nz_north_island",
+ "title": "Why Is New Zealand's Bigger Island the Emptier One?",
+ "video_id": "2XYIKFOL-Uw",
+ "released": "2026-10-07",
+ "thumbnail": true,
+ "summary": "Auckland alone has more people than the whole South Island, even though the South Island is bigger. So why is New Zealand so much emptier in the south? A sweet potato, a gold rush and a ship full of frozen meat help explain.",
+ "sources": [
+  {
+   "theme": "",
+   "items": [
+    {
+     "publisher": "Stats NZ, Te Ara, NIWA, NZHistory, Heritage New Zealand and others",
+     "title": "",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified, and are linked; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ],
+    ";",
+    " all file pages are in the pinned comment"
+   ],
+   "pictures": [
+    {
+     "author": "W. Bulach",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=157915836"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Michal Klajban",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=86752844"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Lawrence Murray from Oxford, United Kingdom",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=49707193"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Phillip Capper from Wellington, New Zealand",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=3203329"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Krzysztof Golik",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=80083675"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Andrew Cooper",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=8986429"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Michael R Perry",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=92701292"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Prosperosity",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=116617371"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "LuizCent",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=61801659"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Cinda.christian",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=9374755"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Avenue",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=9806582"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "James St. John",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=99174060"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Ulrich Lange, Bochum, Germany",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=81599942"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Archives New Zealand from New Zealand",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=51250174"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Ulrich Lange, Bochum, Germany",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=135583956"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Archives New Zealand",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=77495045"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Land Information New Zealand",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=1358378"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Bjankuloski06",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=181636439"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "AnnWoolliams",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=136214866"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Christchurch City Council",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=160626090"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Robert Caldwell Reid",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "National Library NZ on The Commons",
+     "licence": "No restrictions",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "William Williams",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Daderot",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Godber, Albert Percy, 1875-1949",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Byron, John",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Daderot",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Sydney Parkinson",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Charles Heaphy",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "D.L. Mundy [1864]",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Tippet",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Frederick Tudgay",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Karora",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Cole, Swain Sons",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Winkelmann, Henry, 1860-1931",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Paora",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    }
+   ],
+   "lines": [
+    [
+     "Cook, James, 1728-1779"
+    ],
+    [
+     "Hawkesworth, John, 1715?-1773"
+    ],
+    [
+     "Bayly, John Abraham, fl. 1755-1794"
+    ],
+    [
+     "Alexander Turnbull Library, National Library of New Zealand (The Pictorial World, 1887), via Wikimedia Commons"
+    ],
+    [
+     "John Oxley Library, State Library of Queensland"
+    ],
+    [
+     "Victoria Street photo: Auckland Libraries Heritage Collections 1-W0249"
+    ]
+   ]
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA (International Space Station)"
+    ],
+    [
+     "NASA/Goddard/NPP"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own, made with Natural Earth (public domain) and:"
+    ],
+    [
+     "Rail lines: KiwiRail, ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ]
+    ],
+    [
+     "Relief: NOAA ETOPO 2022"
+    ],
+    [
+     "This work is based on/includes Stats NZ's data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence (",
+     [
+      "creativecommons.org",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     ")."
+    ],
+    [
+     "Place locations: New Zealand Gazetteer. This work includes Toitū Te Whenua Land Information New Zealand data which are licensed by Toitū Te Whenua Land Information New Zealand for re-use under the Creative Commons Attribution 4.0 International licence."
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "heading": "Free stock footage and photographs",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Pexels, videos by Ahmed ؜, Alex Moliski, Gaurav Kumar, Georgian Onoiu, Julian M, K, Kiwi and Camera, New Zealand"
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: LoFi Relax by Kulakovka (Pixabay)"
+  ],
+  [
+   "Sound effects: Pixabay"
+  ]
+ ],
+ "made": [
+  [
+   "each fact checked in two sources"
+  ],
+  [
+   "today's population figures all come from Stats NZ, the official statistics agency"
+  ],
+  [
+   "our own maps from open data"
+  ],
+  [
+   "AI voice (Cartesia)"
+  ]
+ ],
+ "licences": []
+}

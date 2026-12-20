@@ -1,0 +1,261 @@
+{
+ "slug": "el_nino_summer",
+ "title": "Could the 2026 El Niño Make Australia's Summer Hotter and Drier?",
+ "video_id": "_GibMgAWpZc",
+ "released": "2026-10-17",
+ "thumbnail": true,
+ "summary": "A strong El Niño is building, and the Bureau of Meteorology's 8 Oct outlook has November to January days and nights likely warmer than average across almost all of Australia. Yet part of the same forecast breaks the El Niño textbook. Which part, and why?",
+ "sources": [
+  {
+   "theme": "How El Niño works",
+   "items": [
+    {
+     "publisher": "NOAA (PMEL, Climate.gov, Climate Prediction Center)",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NASA",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "This year and the past",
+   "items": [
+    {
+     "publisher": "Bureau of Meteorology",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "World Meteorological Organization",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "CSIRO",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Copernicus",
+     "title": "",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "KimDivulga",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Pescadores artesanales",
+       "url": "https://commons.wikimedia.org/wiki/File:Pescadores_artesanales.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Inti Runa Viajero",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Seven pelicans and a fisherman (49925976788)",
+       "url": "https://commons.wikimedia.org/wiki/File:Seven_pelicans_and_a_fisherman_(49925976788).jpg"
+      }
+     ],
+     "changed": "modified: cropped"
+    },
+    {
+     "author": "Cindy Shebley",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Nativity From Peru",
+       "url": "https://commons.wikimedia.org/wiki/File:Nativity_From_Peru.jpg"
+      }
+     ],
+     "changed": "modified: cropped"
+    },
+    {
+     "author": "GDW.45",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Wet season storm at sunset from Rapid Creek Mouth, Darwin",
+       "url": "https://commons.wikimedia.org/wiki/File:Wet_season_storm_at_sunset_from_Rapid_Creek_Mouth,_Darwin.jpg"
+      }
+     ],
+     "changed": "modified"
+    },
+    {
+     "author": "David Curran",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "HeatAus3",
+       "url": "https://commons.wikimedia.org/wiki/File:HeatAus3.png"
+      }
+     ],
+     "changed": "modified: cropped; the cropped image is also CC BY-SA 4.0"
+    },
+    {
+     "author": "Astronaut photographs ISS005-E-21125 to 21127 (21 Nov 2002), NASA Johnson Space Center",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "MODIS Land Rapid Response Team, NASA GSFC",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    }
+   ],
+   "lines": [
+    [
+     "Contains material from the Bureau of Meteorology (long-range forecast maps issued 8 Oct 2026), licensed under ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "; modified: logo removed, laid out on our frames (some cropped, blurred or labelled by us); ",
+     [
+      "bom.gov.au",
+      "https://www.bom.gov.au/climate/ahead/outlooks/archive/20261008-outlook.shtml"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA's Scientific Visualization Studio: Atousa Saberi, Greg Shirah / Lori Perkins / Mark SubbaRao; science: Gavin A. Schmidt (NASA GISS)"
+    ],
+    [
+     "NASA Worldview / GIBS, part of NASA's Earth Science Data and Information System (ESDIS). VIIRS on Suomi NPP, 2015-12-28, 2021-11-16"
+    ],
+    [
+     "NASA Earth Observatory image by Jesse Allen, using rainfall data courtesy of the Global Precipitation Climatology Product team at NASA Goddard Space Flight Center (modified: re-centred, with our labels)"
+    ],
+    [
+     "NASA/Goddard Space Flight Center Scientific Visualization Studio"
+    ],
+    [
+     "NASA's Scientific Visualization Studio (data: NASA GMAO)"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own"
+    ],
+    [
+     "Map data: Natural Earth (public domain)"
+    ],
+    [
+     "Diagrams after NOAA PMEL and Climate.gov"
+    ],
+    [
+     "El Nino impact zones: after NOAA Climate.gov"
+    ],
+    [
+     "Sea temperature vs normal: NOAA Coral Reef Watch, Daily Global 5km Satellite Sea Surface Temperature Anomaly v3.1 (coralreefwatch.noaa.gov)"
+    ],
+    [
+     "Ocean currents: NOAA Global Drifter Program drifter-derived climatology v3.11 (Laurindo, Mariano & Lumpkin 2017, doi:10.1016/j.dsr.2017.04.009), NOAA/AOML, ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ]
+    ],
+    [
+     "Air pressure and winds: NCEP-NCAR Reanalysis 1 (NOAA NCEP / NCAR), data provided by the NOAA PSL, Boulder, Colorado, USA, ",
+     [
+      "psl.noaa.gov",
+      "https://psl.noaa.gov"
+     ],
+     ",",
+     " ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ]
+    ],
+    [
+     "Sea temperature: NOAA OI SST V2.1 High Resolution (NOAA NCEI), data provided by the NOAA PSL, Boulder, Colorado, USA, ",
+     [
+      "psl.noaa.gov",
+      "https://psl.noaa.gov"
+     ]
+    ],
+    [
+     "Relief: NOAA ETOPO 2022"
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "heading": "Free stock footage and photographs",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Pexels, videos by Al d'Vilas, Andi saiful Sidik, Andrew Soloviov, Asad Ansari, Bacho Grigolia, Brandon Morrison, Dancing Sky, David Pickup | Advertising & Marketing 🇬🇧, Dimitar Germanov, Eclipse Chasers, Engin Akyurt, Florian Delée, Giuseppe Paoletti, Harrison Reilly, Joem Castillo, Juan Carlos Meléndez, K, Ketut Subiyanto, Kmeel.com Videos, Landon Morgan, LayG Traveller, Macourt Media, Maksim Romashkin, Marianna Sigov, Markus Luther, Mikhail Nilov, Philip Williams, Philipp Kappler, Robin Heidrich, Roman Advincula, Ross Ogston, Salva F. Ayala, Serg Alesenko, Sergey Guk, Simon Simonology, Tetrakis Sphericon, Tom Cunningham, Yue Song, Zuzanna Musial"
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
+  ],
+  [
+   "Sound effects: Pixabay"
+  ]
+ ],
+ "made": [
+  [
+   "facts checked in two sources"
+  ],
+  [
+   "AI voice (Cartesia)"
+  ]
+ ],
+ "licences": []
+}

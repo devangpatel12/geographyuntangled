@@ -1,0 +1,536 @@
+{
+ "slug": "grand_canyon_formed",
+ "title": "Why Is the Grand Canyon So Much Younger Than Its Rocks?",
+ "video_id": "-WMrhcCcxb4",
+ "released": "2026-10-19",
+ "thumbnail": true,
+ "summary": "The Grand Canyon's oldest rock is about 1.8 billion years old. How did the canyon form so much later? The Park Service says the Colorado River began carving it only about 5 to 6 million years ago.",
+ "sources": [
+  {
+   "theme": "Rocks and their ages",
+   "items": [
+    {
+     "publisher": "National Park Service",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Arizona Geological Survey",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "USGS",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Karlstrom and others",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "EarthDate",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "Uplift, river, lava dams",
+   "items": [
+    {
+     "publisher": "National Park Service",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Pederson and others (GSA Today)",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Dorsey and others (Geology)",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Karlstrom and others (GSA Bulletin)",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "The age debate",
+   "items": [
+    {
+     "publisher": "Flowers and Farley 2012 (Science)",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Wernicke 2011 (GSA Bulletin)",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Karlstrom and others 2013 (Science), 2014 (Nature Geoscience)",
+     "title": "",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "John Fowler",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj4A"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "John Fowler from Placitas, NM, USA",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj4K"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj4Y"
+      }
+     ],
+     "changed": "modified"
+    },
+    {
+     "author": "Luca Galuzzi (Lucag)",
+     "licence": "CC BY-SA 2.5",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=2689200"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Grand Canyon NPS",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=88936374"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "brewbooks from near Seattle, USA",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj4d"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj5Y"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj65"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj6C"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj6w"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj7M"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "J Brew from near Seattle, USA",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj7V"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj7o"
+      }
+     ],
+     "changed": "modified"
+    },
+    {
+     "author": "Grand Canyon National Park",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj7w"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=96473952"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj87"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj8K"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=89302335"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Yj9B"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/YjA8"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/YjB8"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/YjBy"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=89305102"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/YjCh"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/YjDj"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=89304571"
+      },
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=96473174"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Paxson Woelber",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/YjDw"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Mikenorton",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/YjE7"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Tyler Cipriani",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/YjEJ"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Tuxyso",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/YjFY"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/YjGV"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Chris M Morris",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/YjGs"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "APK",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/YjH6"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Omar David Sandoval Sida",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=198600137"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Doc Searls from Santa Barbara, USA",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/YjJF"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "loboford220",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://commons.wikimedia.org/?curid=40843432"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Nate Loper from Flagstaff, AZ, USA",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/YjJn"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Didier Descouens",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/YjJz"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Grand Canyon NPS (Kristen M. Caldon)",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/YjKD"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Grand Canyon National Park",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "George Billingsley, U.S. Geological Survey",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Intermountain Region US Forest Service",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NASA",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NASA Johnson Space Center, astronaut photo ISS071-E-138692",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Scott VanderKooi, U.S. Geological Survey",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Andrew Cattoir (Lake Mead National Recreation Area)",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Vulturesong",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NPS Natural Resources",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    }
+   ],
+   "lines": []
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA Worldview / GIBS, part of NASA's Earth Science Data and Information System (ESDIS). Sentinel-2 (HLS), 2025-06-17, 2025-10-16, 2025-10-18; contains modified Copernicus Sentinel data / Landsat 8/9 (HLS), 2025-10-08, 2025-10-16, 2025-11-01"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own"
+    ],
+    [
+     "Map data: Natural Earth (public domain)"
+    ],
+    [
+     "Relief: NOAA ETOPO 2022"
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "heading": "Free stock footage and photographs",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Pexels, videos by Alex Moliski, Anatolii Grytsenko, AP Vibes, ArtHouse Studio, Clément Proust, Eclipse Chasers, EJ Merl, K, Roger Holzberg, Sergey Guk, Wren Parker"
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
+  ],
+  [
+   "Sound effects: Pixabay"
+  ]
+ ],
+ "made": [
+  [
+   "facts checked in two sources"
+  ],
+  [
+   "AI voice (Cartesia)"
+  ]
+ ],
+ "licences": []
+}

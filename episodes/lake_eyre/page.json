@@ -1,0 +1,435 @@
+{
+ "slug": "lake_eyre",
+ "title": "Where Does Lake Eyre's Floodwater Go?",
+ "video_id": "gknNuHC-F8k",
+ "released": "2026-11-25",
+ "thumbnail": true,
+ "summary": "Floodwater can reach Kati Thanda-Lake Eyre in South Australia and spread across the salt flats while the lake is still far from full.",
+ "sources": [
+  {
+   "theme": "The lake",
+   "items": [
+    {
+     "publisher": "Geoscience Australia",
+     "title": "",
+     "url": "https://www.ga.gov.au/scientific-topics/national-location-information/landforms/elevations"
+    },
+    {
+     "publisher": "ABC News, Deep Time Australia",
+     "title": "",
+     "url": "https://www.abc.net.au/news/deeptime/kati-thanda-lake-eyre-creation/"
+    },
+    {
+     "publisher": "SA EPA, State of the Environment 2023",
+     "title": "",
+     "url": "https://soe.epa.sa.gov.au/environmental-themes/waters/state-of-our-waters/natural-surface-waters"
+    },
+    {
+     "publisher": "South Australian Tourism Commission",
+     "title": "",
+     "url": "https://tourism.sa.gov.au/news-articles/rare-flood-event-transforms-spectacular-kati-thanda-lake-eyre-into-outback-oasis"
+    },
+    {
+     "publisher": "SA History Hub",
+     "title": "",
+     "url": "https://sahistoryhub.history.sa.gov.au/subjects/floods/"
+    },
+    {
+     "publisher": "ABC News (February 2025)",
+     "title": "",
+     "url": "https://www.abc.net.au/news/2025-02-21/naus_lakeeyrenr_2102/104964898"
+    },
+    {
+     "publisher": "Australian Geographic",
+     "title": "",
+     "url": "https://australiangeographic.com.au/?p=22654"
+    }
+   ]
+  },
+  {
+   "theme": "Rain and evaporation",
+   "items": [
+    {
+     "publisher": "ABS Year Book Australia 2006",
+     "title": "",
+     "url": "https://www.abs.gov.au/AUSSTATS/abs@.nsf/lookup/1301.0Feature+article22006"
+    },
+    {
+     "publisher": "Queensland Government WetlandInfo, climate",
+     "title": "",
+     "url": "https://wetlandinfo.detsi.qld.gov.au/wetlands/ecology/aquatic-ecosystems-natural/riverine/freshwater-biogeo/lake-eyre-and-bulloo/climate.html"
+    },
+    {
+     "publisher": "Frontiers in Environmental Science (2014)",
+     "title": "",
+     "url": "https://www.frontiersin.org/articles/10.3389/fenvs.2014.00054"
+    }
+   ]
+  },
+  {
+   "theme": "Lake Eyre Basin",
+   "items": [
+    {
+     "publisher": "SA Department for Environment and Water",
+     "title": "",
+     "url": "https://environment.sa.gov.au/topics/water-and-river-murray/water-information-and-data/water-resources-and-environments/kati-thunda-lake-eyre-basin"
+    },
+    {
+     "publisher": "Geoscience Australia, geological architecture",
+     "title": "",
+     "url": "https://ecat.ga.gov.au/geonetwork/srv/api/records/6a7effd6-2582-483d-aed6-ba7dbaf2e937"
+    },
+    {
+     "publisher": "Geoscience Australia, Cenozoic geology",
+     "title": "",
+     "url": "https://ecat.ga.gov.au/geonetwork/srv/api/records/536d99d7-00ec-4a56-9298-2a28db63aeb5"
+    },
+    {
+     "publisher": "SA National Parks and Wildlife Service",
+     "title": "",
+     "url": "https://www.parks.sa.gov.au/find_a_park/browse_by_region/flinders-ranges-outback/kati-thanda-lake-eyre-national-park"
+    },
+    {
+     "publisher": "The Conversation, drying inland seas",
+     "title": "",
+     "url": "https://theconversation.com/drying-inland-seas-probably-helped-kill-australias-megafauna-37527"
+    }
+   ]
+  },
+  {
+   "theme": "The rivers",
+   "items": [
+    {
+     "publisher": "Bureau of Meteorology",
+     "title": "",
+     "url": "https://media.bom.gov.au/social/blog/2059/queensland-floods-the-water-journey-to-kati-thanda-lake-eyre/"
+    },
+    {
+     "publisher": "Queensland Government WetlandInfo, Lake Eyre Basin catchment story",
+     "title": "",
+     "url": "https://wetlandinfo.detsi.qld.gov.au/wetlands/ecology/processes-systems/water/catchment-stories/lake-eyre-basin/"
+    },
+    {
+     "publisher": "Georgina catchment",
+     "title": "",
+     "url": "https://wetlandinfo.detsi.qld.gov.au/wetlands/ecology/processes-systems/water/catchment-stories/lake-eyre-basin/georgina/"
+    },
+    {
+     "publisher": "NASA Earth Observatory, Seasonal Flooding of the Diamantina River",
+     "title": "",
+     "url": "https://science.nasa.gov/earth/earth-observatory/seasonal-flooding-of-the-diamantina-river-151276/"
+    }
+   ]
+  },
+  {
+   "theme": "Earlier floods",
+   "items": [
+    {
+     "publisher": "NASA Earth Observatory, Lake Eyre Filling Peaks",
+     "title": "",
+     "url": "https://science.nasa.gov/earth/earth-observatory/lake-eyre-filling-peaks-38994/"
+    },
+    {
+     "publisher": "NASA Earth Observatory, Rare Filling of Kati Thanda-Lake Eyre",
+     "title": "",
+     "url": "https://science.nasa.gov/earth/earth-observatory/rare-filling-of-kati-thanda-lake-eyre-145076"
+    },
+    {
+     "publisher": "ABC News (April 2019)",
+     "title": "",
+     "url": "https://www.abc.net.au/news/2019-04-24/lake-eyre-filling-up-after-rain-but-murray-darling-missing-out/11035718"
+    },
+    {
+     "publisher": "The Conversation, severe flooding in central Australia",
+     "title": "",
+     "url": "https://theconversation.com/severe-flooding-in-central-australia-how-a-vast-humid-air-mass-could-soak-the-desert-276618"
+    }
+   ]
+  },
+  {
+   "theme": "The 2025 and 2026 floods",
+   "items": [
+    {
+     "publisher": "NASA Earth Observatory, Water Pours Into Australia’s Lake Eyre",
+     "title": "",
+     "url": "https://science.nasa.gov/earth/earth-observatory/water-pours-into-australias-lake-eyre-154451/"
+    },
+    {
+     "publisher": "ABC News (October 2025)",
+     "title": "",
+     "url": "https://www.abc.net.au/news/2025-10-07/kati-thanda-lake-eyre-fills-up-south-australia/105856956"
+    },
+    {
+     "publisher": "ABC News (March 2026)",
+     "title": "",
+     "url": "https://www.abc.net.au/news/2026-03-01/could-lake-eyre-finally-reach-capacity-after-decades/106395774"
+    },
+    {
+     "publisher": "ABC News (June 2026)",
+     "title": "",
+     "url": "https://www.abc.net.au/news/2026-06-27/simpson-desert-and-outback-transform-with-kati-thanda-lake-eyre/106813222"
+    },
+    {
+     "publisher": "Lake Eyre Yacht Club, lake status of 9 October 2026",
+     "title": "",
+     "url": "https://lakeeyreyc.com/Status/latest.html"
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "Stephan Ridgway",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Lake Eyre North Panorama 2014",
+       "url": "https://commons.wikimedia.org/wiki/File:Lake_Eyre_North_Panorama_2014.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "ogwen",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Lake Eyre 2004 - panoramio (2)",
+       "url": "https://commons.wikimedia.org/wiki/File:Lake_Eyre_2004_-_panoramio_(2).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "MisterT42",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Alan T Kati Thanda 02",
+       "url": "https://commons.wikimedia.org/wiki/File:Alan_T_Kati_Thanda_02.jpg"
+      },
+      {
+       "name": "Alan T Kati Thanda 03",
+       "url": "https://commons.wikimedia.org/wiki/File:Alan_T_Kati_Thanda_03.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "patrickkavanagh",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Lake Eyre 2019 02",
+       "url": "https://commons.wikimedia.org/wiki/File:Lake_Eyre_2019_02.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Foramparikh21",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Halligan Bay",
+       "url": "https://commons.wikimedia.org/wiki/File:Halligan_Bay.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "TheChurchie76",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Aerial views of the mouth of the Ross River, Townsville, Queensland, Australia",
+       "url": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_the_mouth_of_the_Ross_River,_Townsville,_Queensland,_Australia.webm"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "USGS (Landsat 4-5 TM, 1989-04-16)",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Lake Eyre 1989-04-16 Landsat 4-5 TM L2 True color 04",
+       "url": "https://commons.wikimedia.org/wiki/File:Lake_Eyre_1989-04-16_Landsat_4-5_TM_L2_True_color_04.jpg"
+      }
+     ],
+     "changed": ""
+    }
+   ],
+   "lines": []
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA Worldview / GIBS, part of NASA's Earth Science Data and Information System (ESDIS). MODIS on Terra, 2019-07-04, 2019-09-09, 2025-04-29, 2025-06-12, 2025-12-16, 2026-03-21 / MODIS on Aqua, 2026-06-26, 2026-10-08"
+    ],
+    [
+     "NASA Blue Marble"
+    ],
+    [
+     "Contains modified Copernicus Sentinel data 2018, 2019"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own"
+    ],
+    [
+     "Map data: Natural Earth (public domain)"
+    ],
+    [
+     "Diagrams: Geography Untangled, after the Bureau of Meteorology (Georgina reconstruction and Cooper forecast), ABC News (complete fills) and the ABS Year Book Australia 2006 (local rainfall range)"
+    ],
+    [
+     "River courses are generalised; the river animations and the loss shading are illustrative, not measured areas or volumes"
+    ],
+    [
+     "Lake Eyre Basin boundary: © Commonwealth of Australia (Bioregional Assessment Programme and Geoscience Australia) 2012, ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "; reprojected and restyled ",
+     [
+      "researchdata.edu.au",
+      "https://researchdata.edu.au/lake-eyre-basin-basin-1997/3794863"
+     ]
+    ],
+    [
+     "Shorelines and mapped place references: © Commonwealth of Australia (Geoscience Australia), ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "; reprojected and restyled"
+    ],
+    [
+     "Watercourses and lake shorelines: © Commonwealth of Australia (Geoscience Australia) 2016 and AusHydro Contributors, ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "; reprojected, simplified and animated ",
+     [
+      "services.ga.gov.au",
+      "https://services.ga.gov.au/gis/rest/services/Surface_Hydrology/MapServer"
+     ],
+     " ",
+     [
+      "services.ga.gov.au (2)",
+      "https://services.ga.gov.au/gis/rest/services/Surface_Hydrology/MapServer/4"
+     ]
+    ],
+    [
+     "Place names: Composite Gazetteer of Australia, Geoscience Australia and contributing naming authorities ",
+     [
+      "services.ga.gov.au",
+      "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0"
+     ]
+    ],
+    [
+     "Rainfall: Queensland Government SILO interpolated monthly rainfall, ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "; reprojected and classified ",
+     [
+      "longpaddock.qld.gov.au",
+      "https://www.longpaddock.qld.gov.au/silo/gridded-data/"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "thumbnail",
+   "heading": "Thumbnail",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Designed with an AI image tool from photographs by ogwen, ",
+     [
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+     ],
+     " ",
+     [
+      "Lake Eyre 2004 - panoramio",
+      "https://commons.wikimedia.org/wiki/File:Lake_Eyre_2004_-_panoramio.jpg"
+     ],
+     " and patrickkavanagh, ",
+     [
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+     ],
+     " ",
+     [
+      "Lake Eyre 2019 02",
+      "https://commons.wikimedia.org/wiki/File:Lake_Eyre_2019_02.jpg"
+     ],
+     ",",
+     " and from modified Copernicus Sentinel data 2019; a thumbnail adapted from a ",
+     "CC BY-SA image stays ",
+     "CC BY-SA"
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
+  ],
+  [
+   "Sound effects: Mixkit"
+  ]
+ ],
+ "made": [
+  [
+   "every fact traced to a published source"
+  ],
+  [
+   "our own maps from open data"
+  ],
+  [
+   "AI voice (Cartesia)"
+  ]
+ ],
+ "licences": []
+}

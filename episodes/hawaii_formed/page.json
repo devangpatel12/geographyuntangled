@@ -1,0 +1,377 @@
+{
+ "slug": "hawaii_formed",
+ "title": "Why Does Hawaii Have Volcanoes 3,200 km From a Plate Edge?",
+ "video_id": "lKJIcM_lUHQ",
+ "released": "2026-10-12",
+ "thumbnail": true,
+ "summary": "Every Hawaiian island was built by volcanoes, yet Hawaii sits about 3,200 km from the nearest edge of a tectonic plate. Follow the chain from the youngest island to the oldest rock to see how it formed.",
+ "sources": [
+  {
+   "theme": "Hotspot and islands",
+   "items": [
+    {
+     "publisher": "USGS",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "University of Hawaii (SOEST)",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NOAA",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "US National Park Service",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "Far chain and Midway",
+   "items": [
+    {
+     "publisher": "NOAA",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "USGS Professional Papers 680-A, 1801",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "The bend",
+   "items": [
+    {
+     "publisher": "Torsvik et al. 2017",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Sharp and Clague 2006",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Duncan, Tarduno et al. 2006",
+     "title": "",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "Bahnfrend",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "JOIDES Resolution, Fremantle, 2015 (02)",
+       "url": "https://commons.wikimedia.org/wiki/File:JOIDES_Resolution,_Fremantle,_2015_(02).JPG"
+      },
+      {
+       "name": "JOIDES Resolution, Fremantle, 2015 (01)",
+       "url": "https://commons.wikimedia.org/wiki/File:JOIDES_Resolution,_Fremantle,_2015_(01).JPG"
+      }
+     ],
+     "changed": "modified: cropped"
+    },
+    {
+     "author": "Stephen Morris",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "John Tuzo Wilson in 1992",
+       "url": "https://commons.wikimedia.org/wiki/File:John_Tuzo_Wilson_in_1992.jpg"
+      }
+     ],
+     "changed": "modified: cropped; the cropped image is also CC BY-SA 3.0"
+    },
+    {
+     "author": "Kevstan",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Mauna Loa from Mauna Kea",
+       "url": "https://commons.wikimedia.org/wiki/File:Mauna_Loa_from_Mauna_Kea.JPG"
+      }
+     ],
+     "changed": "cropped; the cropped image is also CC BY-SA 3.0"
+    },
+    {
+     "author": "Mds08011",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Mauna Kea and Mauna Loa from Air",
+       "url": "https://commons.wikimedia.org/wiki/File:Mauna_Kea_and_Mauna_Loa_from_Air.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Forest and Kim Starr",
+     "licence": "CC BY 3.0 us",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Starr-130709-2635-Leucaena leucocephala-habitat view Kanaio and Puu Kalua o Lapa-Ulupalakua Ranch-Maui (24924319880)",
+       "url": "https://commons.wikimedia.org/wiki/File:Starr-130709-2635-Leucaena_leucocephala-habitat_view_Kanaio_and_Puu_Kalua_o_Lapa-Ulupalakua_Ranch-Maui_(24924319880).jpg"
+      },
+      {
+       "name": "Starr-120702-7785-aerial view-Huelo and Okala islets-Waikolu Valley-north shore-Molokai (24559147913)",
+       "url": "https://commons.wikimedia.org/wiki/File:Starr-120702-7785-aerial_view-Huelo_and_Okala_islets-Waikolu_Valley-north_shore-Molokai_(24559147913).jpg"
+      },
+      {
+       "name": "Starr-990524-0853-Portulaca lutea-habitat-SS Midway boat-Gardner Pinnacles (23898832844)",
+       "url": "https://commons.wikimedia.org/wiki/File:Starr-990524-0853-Portulaca_lutea-habitat-SS_Midway_boat-Gardner_Pinnacles_(23898832844).jpg"
+      }
+     ],
+     "changed": "modified: cropped"
+    },
+    {
+     "author": "Lukas from Tokyo, Japan",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Cliffs of the Koolau Range, Oahu 57",
+       "url": "https://commons.wikimedia.org/wiki/File:Cliffs_of_the_Koolau_Range,_Oahu_57.jpg"
+      }
+     ],
+     "changed": "modified: cropped"
+    },
+    {
+     "author": "Forest & Kim Starr",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Starr 070515-7093 aerial photograph of Oahu, Diamond Head",
+       "url": "https://commons.wikimedia.org/wiki/File:Starr_070515-7093_aerial_photograph_of_Oahu,_Diamond_Head.jpg"
+      }
+     ],
+     "changed": "modified: cropped"
+    },
+    {
+     "author": "Thank You (23 Millions+) views",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Waimea Canyon, Kauai Island, Hawaii",
+       "url": "https://commons.wikimedia.org/wiki/File:Waimea_Canyon,_Kauai_Island,_Hawaii.jpg"
+      }
+     ],
+     "changed": "modified: cropped"
+    },
+    {
+     "author": "dronepicr",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Na Pali Coast Kauai Hawaii (32406276598)",
+       "url": "https://commons.wikimedia.org/wiki/File:Na_Pali_Coast_Kauai_Hawaii_(32406276598).jpg"
+      },
+      {
+       "name": "Milolii valley Na Pali coast Kauai Hawaii (45554347574)",
+       "url": "https://commons.wikimedia.org/wiki/File:Milolii_valley_Na_Pali_coast_Kauai_Hawaii_(45554347574).jpg"
+      }
+     ],
+     "changed": "modified: cropped"
+    },
+    {
+     "author": "G. Wallace/American Bird Conservancy, via U.S. Fish and Wildlife Service Headquarters",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Approaching Nihoa Island (7033582075)",
+       "url": "https://commons.wikimedia.org/wiki/File:Approaching_Nihoa_Island_(7033582075).jpg"
+      }
+     ],
+     "changed": "modified: cropped"
+    },
+    {
+     "author": "Jacques Descloitres",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Topinka, USGS/CVO, 1997",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": "modified: cropped, one label removed"
+    },
+    {
+     "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "USGS (Joel E. Robinson, M. Zoeller, H. Winslow, K. Mulliken, N. Deligne, Tim Orr and others)",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "FEMA / Kelly Hudson",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "A. Rulison/ NPS Photo",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NASA (astronaut photo ISS006-E-52003)",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Andy Collins, NOAA Northwestern Hawaiian Islands Coral Reef Ecosystem Reserve.",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Duncan Wright, USFWS",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NASA",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Claire Fackler/NOAA Office of National Marine Sanctuaries",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Ed Shiinoki, NPS",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    }
+   ],
+   "lines": [
+    [
+     "3D views: Google Earth (Data LDEO-Columbia, NSF, NOAA)"
+    ]
+   ]
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own"
+    ],
+    [
+     "Map data: Natural Earth (public domain)"
+    ],
+    [
+     "Relief: NOAA ETOPO 2022"
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "heading": "Free stock footage and photographs",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Pexels, videos by Advancer Drones, Anthony Brown, Emily H, Gylfi Gylfason, Kindel Media, Logan Voss, Lukas Rodriguez, Peter Fowler"
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: LoFi Relax by Kulakovka (Pixabay)"
+  ],
+  [
+   "Sound effects: Pixabay"
+  ]
+ ],
+ "made": [
+  [
+   "facts checked in two sources"
+  ],
+  [
+   "AI voice (Cartesia)"
+  ]
+ ],
+ "licences": []
+}

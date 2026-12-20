@@ -1,0 +1,614 @@
+{
+ "slug": "australia_flat",
+ "title": "Why Is Australia So Flat?",
+ "video_id": "aNVIgnFspPg",
+ "released": "2026-10-21",
+ "thumbnail": true,
+ "summary": "Australia's Nullarbor Plain was flat before it was dry land: an old sea floor, lifted up.",
+ "sources": [
+  {
+   "theme": "Landforms",
+   "items": [
+    {
+     "publisher": "Geoscience Australia",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "ABS",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "ACKMA",
+     "title": "",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "theme": "Plates & peaks",
+   "items": [
+    {
+     "publisher": "NASA",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "USGS",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NPWS SA & NSW",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NZ DOC",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Te Papa",
+     "title": "",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "Dietmar Rabich",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Rawlinna (AU), Trans Access Road -- 2019 -- 0585",
+       "url": "https://w.wiki/aqeM"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Rosslyn Young",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/arxg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "sussexbirder",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/aqev"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Bahnfrend",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzj4"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzj8"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/ZzjB"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/ZzjD"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Calistemon",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/ZzjJ"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Chris Fithall",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/ZzjL"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Chuq",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/ZzkG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Cborgey",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzmc"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "John Wormell",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzmf"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "User:Ggia",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzmk"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Graeme Churchard from Bristol, UK",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzmn"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzms"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "S. Dowling, CSIRO",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzmu"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Pseudopanax at English Wikipedia",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzmy"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "DXR",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzn8"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/ZznB"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Adusix",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/ZznD"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Cathcartw",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zznd"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzq6"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Joy Engelman",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzqq"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzqy"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Faj2323",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzr3"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Hodgy44",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzr5"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Peripitus",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzr8"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "John Morton from Adelaide",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/ZzrC"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "NomadicPics from Cairns, Australia",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzn6"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "WilliamMoth",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/ZzrJ"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "peter boer",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzsq"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Allan Henderson",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzrg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Toby Hudson",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/ZzwU"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Ché Lydia Xyang",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/ZzyW"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Andrea Schaffer from Sydney, Australia",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzys"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/Zzyw"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Vyacheslav Argenberg",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/GTPH"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Michal Klajban",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/ZzzP"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/_U2u8"
+      },
+      {
+       "name": "",
+       "url": "https://w.wiki/_U2tq"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "W. Bulach",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/_U2tn"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "SooperFloof",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "",
+       "url": "https://w.wiki/_U2th"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Dhx1",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "lumoplank",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Map: USGS (File:Plates tect2 en.svg)",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "MODIS Land Rapid Response Team, NASA GSFC",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    }
+   ],
+   "lines": []
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA/JPL/NGA"
+    ],
+    [
+     "NASA Worldview / GIBS, part of NASA's Earth Science Data and Information System (ESDIS). VIIRS on Suomi NPP, 2023-05-03, 2024-08-28, 2025-09-20 / MODIS on Terra, 2023-10-02, 2024-04-22, 2025-04-10"
+    ],
+    [
+     "NASA Earth Observatory image by Joshua Stevens, using data from NASA/METI/AIST/Japan Space Systems, and the U.S./Japan ASTER Science Team / Jesse Allen, using Landsat data from the USGS"
+    ],
+    [
+     "Contains modified Copernicus Sentinel data 2024, 2025"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own"
+    ],
+    [
+     "Map data: Natural Earth (public domain)"
+    ],
+    [
+     "Diagram: Geography Untangled, from published studies"
+    ],
+    [
+     "Contains data from the Australian Bureau of Statistics and NSW Spatial Services, ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ]
+    ],
+    [
+     "Great Artesian Basin boundary: © Commonwealth of Australia (Geoscience Australia) 2022, ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ]
+    ],
+    [
+     "Relief: NOAA ETOPO 2022"
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "heading": "Free stock footage and photographs",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Pexels, videos by Dasun Ransinghe, David Pickup, Eclipse Chasers, Engin Akyurt, Florian Delée, Lucius Crick, Peter Smit"
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
+  ],
+  [
+   "Sound effects: Pixabay"
+  ]
+ ],
+ "made": [
+  [
+   "facts checked in two sources"
+  ],
+  [
+   "AI voice"
+  ]
+ ],
+ "licences": []
+}

@@ -1,0 +1,758 @@
+{
+ "slug": "the-ural-mountains-d3d7e1f1",
+ "title": "Why Do the Ural Mountains Divide Europe From Asia at All?",
+ "video_id": "8oQ4GuuUsTw",
+ "released": "2026-12-24",
+ "thumbnail": true,
+ "summary": "In many places, Europe's traditional edge in western Russia is barely more than hills. The Ural Mountains run north to south through Russia into Kazakhstan, with Mount Narodnaya as their highest peak.",
+ "sources": [
+  {
+   "theme": "Size of the Urals",
+   "items": [
+    {
+     "publisher": "NASA Earth Observatory",
+     "title": "The Ural Mountains",
+     "url": "https://science.nasa.gov/earth/earth-observatory/the-ural-mountains-87198"
+    },
+    {
+     "publisher": "Northern Virginia Community College",
+     "title": "Ural Mountains",
+     "url": "https://novaonline.nvcc.edu/eli/evans/his241/Notes/Geography/Urals.html"
+    }
+   ]
+  },
+  {
+   "theme": "The arbitrary-line claim",
+   "items": [
+    {
+     "publisher": "University of Hawaiʻi",
+     "title": "Weird Science: Continent Confusion",
+     "url": "https://manoa.hawaii.edu/exploringourfluidearth/physical/world-ocean/ocean-basins-and-continents/weird-science-continent-confusion"
+    }
+   ]
+  },
+  {
+   "theme": "Rocks and ore belts",
+   "items": [
+    {
+     "publisher": "Gemological Institute of America",
+     "title": "An Update on the Ural Emerald Mines · Gems & Gemology",
+     "url": "https://www.gia.edu/gems-gemology/summer-1995-ural-mountains-emeralds-laskovenkov"
+    },
+    {
+     "publisher": "USGS",
+     "title": "Undiscovered porphyry copper resources in the Urals—A probabilistic mineral resource assessment",
+     "url": "https://www.usgs.gov/publications/undiscovered-porphyry-copper-resources-urals-a-probabilistic-mineral-resource"
+    }
+   ]
+  },
+  {
+   "theme": "Tatishchev and the border",
+   "items": [
+    {
+     "publisher": "Center for History and Economics, Harvard University",
+     "title": "1800 Histories: Novotroitsk",
+     "url": "https://histecon.fas.harvard.edu/1800_histories/sites/novotroitsk.html"
+    }
+   ]
+  },
+  {
+   "theme": "One crossing, start to finish",
+   "items": [
+    {
+     "publisher": "University of South Florida",
+     "title": "",
+     "url": "https://etc.usf.edu/maps/pages/11600/11675/11675.htm"
+    },
+    {
+     "publisher": "Harvard Graduate School of Design",
+     "title": "The Trans-Siberian Railway: A borderless landscape ripe for reimagination",
+     "url": "https://www.gsd.harvard.edu/2019/04/moving-monument-landscape-architects-reimagine-the-trans-siberian-railway/"
+    },
+    {
+     "publisher": "Harvard University",
+     "title": "Europe and Asia",
+     "url": "https://eurasia.omeka.fas.harvard.edu/items/show/850"
+    },
+    {
+     "publisher": "University of Massachusetts Boston",
+     "title": "Trans-Siberian Railway, Russia – Building the World",
+     "url": "https://blogs.umb.edu/buildingtheworld/railways/trans-siberian-railway-russia/"
+    }
+   ]
+  },
+  {
+   "theme": "Since 2024",
+   "items": [
+    {
+     "publisher": "NASA Earth Observatory",
+     "title": "Spring Floods Sweep Across Central Asia",
+     "url": "https://science.nasa.gov/earth/earth-observatory/spring-floods-sweep-across-central-asia-152689"
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "RDA-Inta",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Приполярный Урал, оз. Падежа-ты, вид с хребта Юаснырд",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B8%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9_%D0%A3%D1%80%D0%B0%D0%BB,_%D0%BE%D0%B7._%D0%9F%D0%B0%D0%B4%D0%B5%D0%B6%D0%B0-%D1%82%D1%8B,_%D0%B2%D0%B8%D0%B4_%D1%81_%D1%85%D1%80%D0%B5%D0%B1%D1%82%D0%B0_%D0%AE%D0%B0%D1%81%D0%BD%D1%8B%D1%80%D0%B4.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Sekai Alien",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Mountain Kolpaki (Гора Колпаки) SA01",
+       "url": "https://commons.wikimedia.org/wiki/File:Mountain_Kolpaki_(%D0%93%D0%BE%D1%80%D0%B0_%D0%9A%D0%BE%D0%BB%D0%BF%D0%B0%D0%BA%D0%B8)_SA01.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Magic Fly",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Г. Сим, Челябинская область 2021",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%A1%D0%B8%D0%BC,_%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_2021.webm"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Ludvig14",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "VesyolyeMountains Chernoistochinsk 006 5644",
+       "url": "https://commons.wikimedia.org/wiki/File:VesyolyeMountains_Chernoistochinsk_006_5644.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Antonn",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Гора Курташ вид с Урал-Тау - panoramio",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D0%B0_%D0%9A%D1%83%D1%80%D1%82%D0%B0%D1%88_%D0%B2%D0%B8%D0%B4_%D1%81_%D0%A3%D1%80%D0%B0%D0%BB-%D0%A2%D0%B0%D1%83_-_panoramio.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Bulat Latypov",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Горы - panoramio (19)",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D1%8B_-_panoramio_(19).jpg"
+      },
+      {
+       "name": "Скалы - panoramio (94)",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B0%D0%BB%D1%8B_-_panoramio_(94).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Cocototo12",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Narodnaïa",
+       "url": "https://commons.wikimedia.org/wiki/File:Narodna%C3%AFa.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "SoloveiYegor",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "The cliffs in Bashkiriya National Park",
+       "url": "https://commons.wikimedia.org/wiki/File:The_cliffs_in_Bashkiriya_National_Park.jpg"
+      },
+      {
+       "name": "The Valley of the Belaya River",
+       "url": "https://commons.wikimedia.org/wiki/File:The_Valley_of_the_Belaya_River.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Shatov2012",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Красная скала, г.Миньяр",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D1%81%D0%BA%D0%B0%D0%BB%D0%B0,_%D0%B3.%D0%9C%D0%B8%D0%BD%D1%8C%D1%8F%D1%80.JPG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Akonev66",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Красная Скала на окраине г. Миньяр",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%A1%D0%BA%D0%B0%D0%BB%D0%B0_%D0%BD%D0%B0_%D0%BE%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B5_%D0%B3._%D0%9C%D0%B8%D0%BD%D1%8C%D1%8F%D1%80.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Константин Стасюк",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Верховья Жигалана - panoramio",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D1%80%D1%85%D0%BE%D0%B2%D1%8C%D1%8F_%D0%96%D0%B8%D0%B3%D0%B0%D0%BB%D0%B0%D0%BD%D0%B0_-_panoramio.jpg"
+      },
+      {
+       "name": "Вид с Главного Уральского хребта на восток - panoramio",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D1%81_%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%85%D1%80%D0%B5%D0%B1%D1%82%D0%B0_%D0%BD%D0%B0_%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA_-_panoramio.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Pavel Marianov from London, United Kingdom",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Russia (28686712760)",
+       "url": "https://commons.wikimedia.org/wiki/File:Russia_(28686712760).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "user:shakko",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Ephrosinia of Suzdal",
+       "url": "https://commons.wikimedia.org/wiki/File:Ephrosinia_of_Suzdal.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Egor Rukavitsin",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "In harmony with Ural nature",
+       "url": "https://commons.wikimedia.org/wiki/File:In_harmony_with_Ural_nature.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Bernt Rostad",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Ural fields",
+       "url": "https://commons.wikimedia.org/wiki/File:Ural_fields.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Сергей Метик",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Вид с горы Белентау (296 м) в восточном направлении - panoramio",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D1%81_%D0%B3%D0%BE%D1%80%D1%8B_%D0%91%D0%B5%D0%BB%D0%B5%D0%BD%D1%82%D0%B0%D1%83_(296_%D0%BC)_%D0%B2_%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%BC_%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8_-_panoramio.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Vyacheslav Bukharov",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Aerial views of Yekaterinburg (March 2023) - 18",
+       "url": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Yekaterinburg_(March_2023)_-_18.jpg"
+      },
+      {
+       "name": "Aerial views of Yekaterinburg (March 2023) - 10",
+       "url": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Yekaterinburg_(March_2023)_-_10.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Andrey Belyaev",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Ural. Уральские горы - panoramio",
+       "url": "https://commons.wikimedia.org/wiki/File:Ural._%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B5_%D0%B3%D0%BE%D1%80%D1%8B_-_panoramio.jpg"
+      },
+      {
+       "name": "Shchugor River - Yugyd Va national park - panoramio",
+       "url": "https://commons.wikimedia.org/wiki/File:Shchugor_River_-_Yugyd_Va_national_park_-_panoramio.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "IZ387",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "2ES6-330, 468 and 303 with freight trains, Shartash",
+       "url": "https://commons.wikimedia.org/wiki/File:2ES6-330,_468_and_303_with_freight_trains,_Shartash.webm"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "АндрейАпрельский",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Магнитогорск (вид из самолета)",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA_(%D0%B2%D0%B8%D0%B4_%D0%B8%D0%B7_%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D1%82%D0%B0).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Mvhramova",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Парк \"Югыд ва\" - 3",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%BA_%22%D0%AE%D0%B3%D1%8B%D0%B4_%D0%B2%D0%B0%22_-_3.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Козлов Михаил",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Озеро Нугуш Башкирия 01",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9D%D1%83%D0%B3%D1%83%D1%88_%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D0%B8%D1%8F_01.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Yuriy75",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Актюбинская область. Горы Мугоджары. Гора Два брата",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BA%D1%82%D1%8E%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C._%D0%93%D0%BE%D1%80%D1%8B_%D0%9C%D1%83%D0%B3%D0%BE%D0%B4%D0%B6%D0%B0%D1%80%D1%8B._%D0%93%D0%BE%D1%80%D0%B0_%D0%94%D0%B2%D0%B0_%D0%B1%D1%80%D0%B0%D1%82%D0%B0.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Сергей Секачёв",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Уральские горы - panoramio (1)",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B5_%D0%B3%D0%BE%D1%80%D1%8B_-_panoramio_(1).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Ken Lund from Reno, Nevada, USA",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Allegheny Mountains, Fort Seybert, West Virginia (14518306603)",
+       "url": "https://commons.wikimedia.org/wiki/File:Allegheny_Mountains,_Fort_Seybert,_West_Virginia_(14518306603).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "BrianSWoods",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "White Rocks near Sand Cave and the Cumberland Gap",
+       "url": "https://commons.wikimedia.org/wiki/File:White_Rocks_near_Sand_Cave_and_the_Cumberland_Gap.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Anastasia Zlobina",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "YanganTau mountains",
+       "url": "https://commons.wikimedia.org/wiki/File:YanganTau_mountains.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Dmi2002",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Вершина Большой Шелом",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D1%80%D1%88%D0%B8%D0%BD%D0%B0_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%A8%D0%B5%D0%BB%D0%BE%D0%BC.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Ural Mountains, Russia (ASTER)",
+       "url": "https://commons.wikimedia.org/wiki/File:Ural_Mountains,_Russia_(ASTER).jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Snow in the Ural Mountains (MODIS 2016-05-03)",
+       "url": "https://commons.wikimedia.org/wiki/File:Snow_in_the_Ural_Mountains_(MODIS_2016-05-03).jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Unknown author",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "1787 Wall Map of the Russian Empire - Geographicus - Russia-ukn-1787",
+       "url": "https://commons.wikimedia.org/wiki/File:1787_Wall_Map_of_the_Russian_Empire_-_Geographicus_-_Russia-ukn-1787.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Серж Тихомиров",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Полярный Урал, озёра",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9_%D0%A3%D1%80%D0%B0%D0%BB,_%D0%BE%D0%B7%D1%91%D1%80%D0%B0.jpg"
+      },
+      {
+       "name": "Полярный Урал, Чёрная гора",
+       "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9_%D0%A3%D1%80%D0%B0%D0%BB,_%D0%A7%D1%91%D1%80%D0%BD%D0%B0%D1%8F_%D0%B3%D0%BE%D1%80%D0%B0.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "ISS039-E-14775 - View of Russia",
+       "url": "https://commons.wikimedia.org/wiki/File:ISS039-E-14775_-_View_of_Russia.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Contributor21022018",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Uralian Nature. Kamensk-Uralsky. 3",
+       "url": "https://commons.wikimedia.org/wiki/File:Uralian_Nature._Kamensk-Uralsky._3.jpg"
+      },
+      {
+       "name": "Uralian Nature. Kamensk-Uralsky. 2",
+       "url": "https://commons.wikimedia.org/wiki/File:Uralian_Nature._Kamensk-Uralsky._2.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "http://www.geographicus.com/mm5/cartographers/cruttwell.txt",
+     "licence": "Public domain",
+     "via": "",
+     "files": [
+      {
+       "name": "1799 Clement Cruttwell Map of Russian Empire - Geographicus - Russia-cruttwell-1799",
+       "url": "https://commons.wikimedia.org/wiki/File:1799_Clement_Cruttwell_Map_of_Russian_Empire_-_Geographicus_-_Russia-cruttwell-1799.jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Thomas W. Knox, Overland through Asia (1871), p. 574; scan: University of Toronto, Internet Archive",
+     "licence": "Public domain",
+     "via": "",
+     "files": [
+      {
+       "name": "",
+       "url": "https://archive.org/details/overlandthrougha00knoxuoft/page/574/mode/1up"
+      }
+     ],
+     "changed": ""
+    }
+   ],
+   "lines": []
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own"
+    ],
+    [
+     "Map data: Natural Earth (public domain)"
+    ],
+    [
+     "Diagrams after ",
+     [
+      "NASA Earth Observatory",
+      "https://science.nasa.gov/earth/earth-observatory/the-ural-mountains-87198"
+     ],
+     ", ",
+     [
+      "Northern Virginia Community College",
+      "https://novaonline.nvcc.edu/eli/evans/his241/Notes/Geography/Urals.html"
+     ],
+     ", ",
+     [
+      "USGS",
+      "https://www.usgs.gov/publications/undiscovered-porphyry-copper-resources-urals-a-probabilistic-mineral-resource"
+     ]
+    ],
+    [
+     "GeoNames (",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     ")"
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "heading": "Free stock footage and photographs",
+   "note": [],
+   "pictures": [
+    {
+     "author": "Илья Толстоноженко",
+     "licence": "Pexels",
+     "via": "",
+     "files": [
+      {
+       "name": "Scenic view of mountains",
+       "url": "https://www.pexels.com/photo/scenic-view-of-mountains-8631539/"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Vasiliy Vavilov",
+     "licence": "Pexels",
+     "via": "",
+     "files": [
+      {
+       "name": "An aerial view of a mountain range",
+       "url": "https://www.pexels.com/photo/an-aerial-view-of-a-mountain-range-11243921/"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Seregei (Pixabay)",
+     "licence": "Pixabay",
+     "via": "",
+     "files": [
+      {
+       "name": "Forest nature summer landscape",
+       "url": "https://pixabay.com/photos/forest-nature-summer-landscape-2720795/"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Alexdupin (Pixabay)",
+     "licence": "Pixabay",
+     "via": "",
+     "files": [
+      {
+       "name": "Pixabay video 111368",
+       "url": "https://pixabay.com/videos/id-111368/"
+      },
+      {
+       "name": "Pixabay video 111366",
+       "url": "https://pixabay.com/videos/id-111366/"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Beth Fitzpatrick",
+     "licence": "Pexels",
+     "via": "",
+     "files": [
+      {
+       "name": "Scenic view of the blue ridge mountains under cloudy sky",
+       "url": "https://www.pexels.com/photo/scenic-view-of-the-blue-ridge-mountains-under-cloudy-sky-36613619/"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "rom-nik (Pixabay)",
+     "licence": "Pixabay",
+     "via": "",
+     "files": [
+      {
+       "name": "River rock chusovaya ural taiga",
+       "url": "https://pixabay.com/photos/river-rock-chusovaya-ural-taiga-7358511/"
+      }
+     ],
+     "changed": ""
+    }
+   ],
+   "lines": []
+  },
+  {
+   "id": "thumbnail",
+   "heading": "Thumbnail",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Designed with an AI image tool from these images: Ludvig14, ",
+     [
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+     ],
+     ", ",
+     [
+      "VesyolyeMountains Chernoistochinsk 006 5644",
+      "https://commons.wikimedia.org/wiki/File:VesyolyeMountains_Chernoistochinsk_006_5644.jpg"
+     ],
+     ";",
+     " GeoNames (",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "); NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team, Public domain, ",
+     [
+      "Ural Mountains, Russia (ASTER)",
+      "https://commons.wikimedia.org/wiki/File:Ural_Mountains,_Russia_(ASTER).jpg"
+     ],
+     ";",
+     " a thumbnail adapted from a ",
+     "CC BY-SA image stays ",
+     "CC BY-SA"
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library); Sizzr by Schwartzy (YouTube Audio Library); Wind Riders by Asher Fulero (YouTube Audio Library)"
+  ],
+  [
+   "Sound effects: Mixkit, under its free licence for sound effects (no credit asked)"
+  ]
+ ],
+ "made": [
+  [
+   "every fact traced to a published source"
+  ],
+  [
+   "AI voice"
+  ]
+ ],
+ "licences": [
+  "CC BY 2.0",
+  "CC BY 3.0",
+  "CC BY 4.0",
+  "CC BY-SA 2.0",
+  "CC BY-SA 3.0",
+  "CC BY-SA 4.0",
+  "CC0 1.0"
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "slug": "yellowstone_under",
+ "title": "What's Really Under Yellowstone?",
+ "video_id": "OrGMF80a4BE",
+ "released": "2026-10-26",
+ "thumbnail": true,
+ "summary": "In July 2024 a hydrothermal explosion burst from a pool in Yellowstone's Biscuit Basin, yet no magma came out: the blast happened in the hot water, far above the magma. Go down from the plumbing of the Old Faithful geyser to the two magma reservoirs under Yellowstone and see how much of that magma is molten.",
+ "sources": [
+  {
+   "theme": "",
+   "items": [
+    {
+     "publisher": "USGS Yellowstone Volcano Observatory",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "National Park Service",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Nature 2025",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Science 2015 and 2022",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Eos (AGU)",
+     "title": "",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "Rhododendrites",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Mount Everts Yellowstone (95944p)",
+       "url": "https://commons.wikimedia.org/wiki/File:Mount_Everts_Yellowstone_(95944p).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "James St. John",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "West Yellowstone Flow (Upper Pleistocene ~111-114 ka; Firehole Canyon, Yellowstone, Wyoming, USA)",
+       "url": "https://commons.wikimedia.org/wiki/File:West_Yellowstone_Flow_(Upper_Pleistocene_~111-114_ka;_Firehole_Canyon,_Yellowstone,_Wyoming,_USA).jpg"
+      },
+      {
+       "name": "Obsidian & devitrified obsidian gravel (Obsidian Cliff, Yellowstone, Wyoming, USA) 4",
+       "url": "https://commons.wikimedia.org/wiki/File:Obsidian_%26_devitrified_obsidian_gravel_(Obsidian_Cliff,_Yellowstone,_Wyoming,_USA)_4.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Acroterion",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Golden Gate YNP1",
+       "url": "https://commons.wikimedia.org/wiki/File:Golden_Gate_YNP1.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "BLM Alaska / Sarah LaMarr",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "\"Thumper\" Truck (33151207713)",
+       "url": "https://commons.wikimedia.org/wiki/File:%22Thumper%22_Truck_(33151207713).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Miguel Hermoso Cuesta",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Churning Caldron 10",
+       "url": "https://commons.wikimedia.org/wiki/File:Churning_Caldron_10.JPG"
+      },
+      {
+       "name": "Dragon's Mouth Spring 04",
+       "url": "https://commons.wikimedia.org/wiki/File:Dragon%27s_Mouth_Spring_04.JPG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Sean Waugh NOAA/NSSL (VORTEX II)",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Nssl0335 - Flickr - NOAA Photo Library",
+       "url": "https://commons.wikimedia.org/wiki/File:Nssl0335_-_Flickr_-_NOAA_Photo_Library.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Supercarwaar",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "View from Inferno Cone, Craters of the Moon",
+       "url": "https://commons.wikimedia.org/wiki/File:View_from_Inferno_Cone,_Craters_of_the_Moon.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "DimiTalen",
+     "licence": "CC0",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "YellowstoneNPS",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Yellowstone National Park",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Yellowstone National Park from Yellowstone NP, USA",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Jacob W. Frank",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Neal Herbert",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Craters of the Moon National Monument & Preserve",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    },
+    {
+     "author": "NPS/Jim Peaco",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
+    }
+   ],
+   "lines": [
+    [
+     "Mark Stelten, USGS (figure modified from Christiansen et al. 2007), public domain"
+    ],
+    [
+     "USGS (Landsat 8 and 9 images, 2025), public domain"
+    ],
+    [
+     "USGS (White et al. 1975, Professional Paper 892), public domain"
+    ],
+    [
+     "F. Jay Haynes, 1888 (colourised postcard), via USGS, public domain"
+    ],
+    [
+     "Map: Sin-Mei Wu, Lawrence Berkeley National Laboratory, via USGS (public domain)"
+    ],
+    [
+     "Figure: adapted from Wu et al. 2023, via USGS (public domain)"
+    ],
+    [
+     "Photo: White et al. 1975, USGS (public domain)"
+    ],
+    [
+     "Photo: NPS / Annie Carlson, via USGS (public domain)"
+    ],
+    [
+     "Figure: Sin-Mei Wu, Lawrence Berkeley National Laboratory, via USGS (public domain)"
+    ],
+    [
+     "Photo: USGS (public domain)"
+    ],
+    [
+     "Figure: Bennington et al. 2025, via USGS (public domain)"
+    ],
+    [
+     "John Good, U.S. National Park Service (1965), via USGS (public domain)"
+    ],
+    [
+     "USGS photo by L. A. Morgan (May 2005), public domain"
+    ],
+    [
+     "U.S. Geological Survey photograph by Mike Poland, 14 May 2025 (public domain)"
+    ],
+    [
+     "U.S. Geological Survey, Yellowstone Volcano Observatory research and monitoring camera (public domain)"
+    ],
+    [
+     "U.S. Geological Survey, Yellowstone Volcano Observatory (public domain)"
+    ],
+    [
+     "U.S. Geological Survey, map adapted from Christiansen and others (2007), public domain"
+    ],
+    [
+     "USGS photo by Mike Poland, 17 September 2025 (public domain)"
+    ]
+   ]
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA/GSFC/SDO"
+    ],
+    [
+     "NASA image courtesy the MODIS Rapid Response Team at NASA GSFC (NASA Earth Observatory)"
+    ],
+    [
+     "Contains modified Copernicus Sentinel data 2023, 2024"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Our own"
+    ],
+    [
+     "Map data: Natural Earth (public domain)"
+    ],
+    [
+     "Diagram: Geography Untangled"
+    ],
+    [
+     "Chart: Geography Untangled, after USGS Fact Sheet 2005-3024"
+    ],
+    [
+     "Relief: NOAA ETOPO 2022"
+    ],
+    [
+     "Elevation: USGS 3D Elevation Program (3DEP)"
+    ],
+    [
+     "Caldera outlines: USGS (Mark Stelten, after Christiansen et al. 2007)"
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "heading": "Free stock footage and photographs",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Pexels, videos by Anatolii Grytsenko, Anthony 🙂, AP Vibes, Gylfi Gylfason"
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
+  ],
+  [
+   "Sound effects: Pixabay"
+  ]
+ ],
+ "made": [
+  [
+   "facts checked in two sources"
+  ],
+  [
+   "AI voice"
+  ]
+ ],
+ "licences": []
+}
