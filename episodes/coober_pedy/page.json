@@ -262,13 +262,6 @@
    "pictures": [],
    "lines": [
     [
-     "Contains modified Copernicus Sentinel data 2026, Bureau of Meteorology site 016007, ",
-     [
-      "bom.gov.au",
-      "https://www.bom.gov.au/climate/averages/tables/cw_016007_SiteMap.shtml"
-     ]
-    ],
-    [
      "Contains modified Copernicus Sentinel data 2026"
     ]
    ]
@@ -301,13 +294,16 @@
      "Copernicus DEM GLO-30 and GLO-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA"
     ],
     [
-     "Geography Untangled, schematic after Geoscience Australia"
-    ],
-    [
-     "Geography Untangled, schematic after the Government of South Australia"
-    ],
-    [
-     "Geography Untangled, schematic after ABC News (Stephen Berry, University of South Australia)"
+     "Weather records: Bureau of Meteorology site 016007, © Commonwealth of Australia (Bureau of Meteorology), ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     ", ",
+     [
+      "bom.gov.au",
+      "https://www.bom.gov.au/climate/averages/tables/cw_016007_SiteMap.shtml"
+     ]
     ]
    ]
   },

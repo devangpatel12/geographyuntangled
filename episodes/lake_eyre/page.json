@@ -15,12 +15,12 @@
      "url": ""
     },
     {
-     "publisher": "ABC News, Deep Time Australia",
+     "publisher": "ABC News",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "SA EPA, State of the Environment 2023",
+     "publisher": "SA Environment Protection Authority",
      "title": "",
      "url": ""
     },
@@ -35,27 +35,22 @@
      "url": ""
     },
     {
-     "publisher": "ABC News (February 2025)",
-     "title": "",
-     "url": ""
-    },
-    {
      "publisher": "Australian Geographic",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "ABS Year Book Australia 2006",
+     "publisher": "Australian Bureau of Statistics",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "Queensland Government WetlandInfo, climate",
+     "publisher": "Queensland Government WetlandInfo",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "Frontiers in Environmental Science (2014)",
+     "publisher": "Frontiers in Environmental Science",
      "title": "",
      "url": ""
     },
@@ -65,22 +60,12 @@
      "url": ""
     },
     {
-     "publisher": "Geoscience Australia, geological architecture",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Geoscience Australia, Cenozoic geology",
-     "title": "",
-     "url": ""
-    },
-    {
      "publisher": "SA National Parks and Wildlife Service",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "The Conversation, drying inland seas",
+     "publisher": "The Conversation",
      "title": "",
      "url": ""
     },
@@ -90,62 +75,12 @@
      "url": ""
     },
     {
-     "publisher": "Queensland Government WetlandInfo, Lake Eyre Basin catchment story",
+     "publisher": "NASA Earth Observatory",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "Georgina catchment",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "NASA Earth Observatory, Seasonal Flooding of the Diamantina River",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "NASA Earth Observatory, Lake Eyre Filling Peaks",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "NASA Earth Observatory, Rare Filling of Kati Thanda-Lake Eyre",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "ABC News (April 2019)",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "The Conversation, severe flooding in central Australia",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "NASA Earth Observatory, Water Pours Into Australia’s Lake Eyre",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "ABC News (October 2025)",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "ABC News (March 2026)",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "ABC News (June 2026)",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Lake Eyre Yacht Club, lake status of 9 October 2026",
+     "publisher": "Lake Eyre Yacht Club",
      "title": "",
      "url": ""
     }
@@ -268,9 +203,6 @@
      "Diagrams: Geography Untangled, after the Bureau of Meteorology (Georgina reconstruction and Cooper forecast), ABC News (complete fills) and the ABS Year Book Australia 2006 (local rainfall range)"
     ],
     [
-     "River courses are generalised; the river animations and the loss shading are illustrative, not measured areas or volumes"
-    ],
-    [
      "Lake Eyre Basin boundary: © Commonwealth of Australia (Bioregional Assessment Programme and Geoscience Australia) 2012, ",
      [
       "CC BY 4.0",
@@ -308,7 +240,12 @@
      ]
     ],
     [
-     "Place names: Composite Gazetteer of Australia, Geoscience Australia and contributing naming authorities ",
+     "Place names: Composite Gazetteer of Australia, Geoscience Australia and contributing naming authorities, ",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     ", ",
      [
       "services.ga.gov.au",
       "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0"
@@ -355,10 +292,12 @@
       "Lake Eyre 2019 02",
       "https://commons.wikimedia.org/wiki/File:Lake_Eyre_2019_02.jpg"
      ],
-     ",",
-     " and from modified Copernicus Sentinel data 2019; a thumbnail adapted from a ",
+     ", and from modified Copernicus Sentinel data 2019; a thumbnail adapted from a ",
      "CC BY-SA image stays ",
-     "CC BY-SA"
+     [
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+     ]
     ]
    ]
   }

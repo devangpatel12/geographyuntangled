@@ -15,7 +15,7 @@
      "url": ""
     },
     {
-     "publisher": "University of Hawaii (SOEST)",
+     "publisher": "University of Hawaiʻi (SOEST)",
      "title": "",
      "url": ""
     },
@@ -30,22 +30,7 @@
      "url": ""
     },
     {
-     "publisher": "USGS Professional Papers 680-A, 1801",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Torsvik et al. 2017",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Sharp and Clague 2006",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Duncan, Tarduno et al. 2006",
+     "publisher": "Peer-reviewed geology papers",
      "title": "",
      "url": ""
     }
@@ -94,7 +79,7 @@
        "url": "https://commons.wikimedia.org/wiki/File:John_Tuzo_Wilson_in_1992.jpg"
       }
      ],
-     "changed": "modified: cropped; the cropped image is also CC BY-SA 3.0"
+     "changed": "modified: cropped"
     },
     {
      "author": "Kevstan",
@@ -106,7 +91,7 @@
        "url": "https://commons.wikimedia.org/wiki/File:Mauna_Loa_from_Mauna_Kea.JPG"
       }
      ],
-     "changed": "cropped; the cropped image is also CC BY-SA 3.0"
+     "changed": "cropped"
     },
     {
      "author": "Mds08011",
@@ -212,11 +197,7 @@
    ]
   }
  ],
- "sound": [
-  [
-   "Music: LoFi Relax by Kulakovka (Pixabay)"
-  ]
- ],
+ "sound": [],
  "made": [
   [
    "facts checked in two sources"

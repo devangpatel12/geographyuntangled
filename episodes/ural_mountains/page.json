@@ -235,7 +235,7 @@
      "changed": "cropped"
     },
     {
-     "author": "user:shakko",
+     "author": "shakko",
      "licence": "CC BY-SA 3.0",
      "via": "Wikimedia Commons",
      "files": [
@@ -433,6 +433,30 @@
       }
      ],
      "changed": "cropped"
+    },
+    {
+     "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Ural Mountains, Russia (ASTER)",
+       "url": "https://commons.wikimedia.org/wiki/File:Ural_Mountains,_Russia_(ASTER).jpg"
+      }
+     ],
+     "changed": ""
+    },
+    {
+     "author": "Thomas W. Knox, Overland through Asia (1871), p. 574; scan: University of Toronto, Internet Archive",
+     "licence": "Public domain",
+     "via": "",
+     "files": [
+      {
+       "name": "",
+       "url": "https://archive.org/details/overlandthrougha00knoxuoft/page/574/mode/1up"
+      }
+     ],
+     "changed": ""
     }
    ],
    "lines": []
@@ -443,23 +467,6 @@
    "note": [],
    "pictures": [],
    "lines": [
-    [
-     "Diagrams after ",
-     [
-      "NASA Earth Observatory",
-      "https://science.nasa.gov/earth/earth-observatory/the-ural-mountains-87198"
-     ],
-     ", ",
-     [
-      "Northern Virginia Community College",
-      "https://novaonline.nvcc.edu/eli/evans/his241/Notes/Geography/Urals.html"
-     ],
-     ", ",
-     [
-      "USGS",
-      "https://www.usgs.gov/publications/undiscovered-porphyry-copper-resources-urals-a-probabilistic-mineral-resource"
-     ]
-    ],
     [
      "GeoNames (",
      [
@@ -492,7 +499,11 @@
       "CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/"
      ],
-     "); a thumbnail adapted from a CC BY-SA image stays CC BY-SA"
+     "); a thumbnail adapted from a CC BY-SA image stays ",
+     [
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+     ]
     ]
    ]
   }

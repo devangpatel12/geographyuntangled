@@ -15,17 +15,17 @@
      "url": ""
     },
     {
-     "publisher": "DCCEEW, State of the Environment 2021",
+     "publisher": "Department of Climate Change, Energy, the Environment and Water",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "AIHW",
+     "publisher": "Australian Institute of Health and Welfare",
      "title": "",
      "url": ""
     },
     {
-     "publisher": ".id",
+     "publisher": ".id (informed decisions)",
      "title": "",
      "url": ""
     },
@@ -45,16 +45,6 @@
      "url": ""
     },
     {
-     "publisher": "ABS Year Book Australia 2006",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "DCCEEW",
-     "title": "",
-     "url": ""
-    },
-    {
      "publisher": "Australian Geographic",
      "title": "",
      "url": ""
@@ -70,7 +60,7 @@
      "url": ""
     },
     {
-     "publisher": "SA National Parks",
+     "publisher": "National Parks and Wildlife Service South Australia",
      "title": "",
      "url": ""
     },
@@ -110,7 +100,7 @@
      "url": ""
     },
     {
-     "publisher": "SA EPA",
+     "publisher": "SA Environment Protection Authority",
      "title": "",
      "url": ""
     },
@@ -220,16 +210,6 @@
      "url": ""
     },
     {
-     "publisher": "ABS 2021 Census",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Straight-line distance is our own calculation from Bureau of Meteorology station coordinates",
-     "title": "",
-     "url": ""
-    },
-    {
      "publisher": "ACT Legislative Assembly",
      "title": "",
      "url": ""
@@ -240,27 +220,7 @@
      "url": ""
     },
     {
-     "publisher": "Commonwealth Constitution s.125",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Museum of Australian Democracy at Old Parliament House",
-     "title": "",
-     "url": ""
-    },
-    {
      "publisher": "National Capital Authority",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "ABS",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Straight-line distances are our own calculation from Bureau of Meteorology station coordinates",
      "title": "",
      "url": ""
     }
@@ -273,7 +233,10 @@
    "heading": "Photographs and archive images",
    "note": [
     "Pictures are via Wikimedia Commons, unless another source is named. ",
-    "CC BY and BY-SA images are cropped; BY-SA crops stay BY-SA. Licences: ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
     [
      "creativecommons.org",
      "https://creativecommons.org/licenses"
@@ -286,11 +249,11 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Bore Water Outlet in Birdsville - panoramio",
        "url": "https://commons.wikimedia.org/?curid=56730597"
       },
       {
-       "name": "",
+       "name": "Water Tank in Birdsville - panoramio (1)",
        "url": "https://commons.wikimedia.org/?curid=56730602"
       }
      ],
@@ -302,7 +265,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "LakeEyreSaltCrust",
        "url": "https://commons.wikimedia.org/?curid=6508804"
       }
      ],
@@ -314,7 +277,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "The Bubbler (3)",
        "url": "https://commons.wikimedia.org/?curid=62250492"
       }
      ],
@@ -326,7 +289,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Eulo Bore",
        "url": "https://commons.wikimedia.org/?curid=76827748"
       }
      ],
@@ -338,7 +301,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Birdsville DSC02988 SA (38274169246)",
        "url": "https://commons.wikimedia.org/?curid=64990445"
       }
      ],
@@ -350,7 +313,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Twilight of Longreach, Queensland, June 2024, 05",
        "url": "https://commons.wikimedia.org/?curid=149545270"
       }
      ],
@@ -374,7 +337,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Hannan Street looking south",
        "url": "https://commons.wikimedia.org/?curid=58387334"
       }
      ],
@@ -386,7 +349,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Federation decorations, 1901 (5515643559)",
        "url": "https://commons.wikimedia.org/?curid=22350630"
       }
      ],
@@ -398,7 +361,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Capital Hill and Old Parliament House from above (437594197)",
        "url": "https://commons.wikimedia.org/?curid=7147483"
       }
      ],
@@ -410,7 +373,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Parliament House, Melbourne, Victoria",
        "url": "https://commons.wikimedia.org/?curid=77646786"
       }
      ],
@@ -422,7 +385,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "View of Capital Hill, Barton and Forrest",
        "url": "https://commons.wikimedia.org/?curid=49722188"
       }
      ],
@@ -434,7 +397,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Lake Burley Griffin from above (2168374120)",
        "url": "https://commons.wikimedia.org/?curid=7157735"
       }
      ],
@@ -442,6 +405,20 @@
     }
    ],
    "lines": []
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA (Space Station; Space Shuttle STS-35 and STS-44). Perth: NASA/Chris Williams. Kata Tjuta: NASA/Soichi Noguchi. Antarctica: NASA/JPL-Caltech/UC Irvine. Sydney: NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team. Kalgoorlie: NASA/JPL-Caltech"
+    ],
+    [
+     "ASTER data: NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team. Super Pit: Jesse Allen, NASA Earth Observatory"
+    ]
+   ]
   },
   {
    "id": "maps",
@@ -507,11 +484,7 @@
    ]
   }
  ],
- "sound": [
-  [
-   "Music: LoFi Relax by Kulakovka (Pixabay)"
-  ]
- ],
+ "sound": [],
  "made": [
   [
    "each fact checked in two sources"

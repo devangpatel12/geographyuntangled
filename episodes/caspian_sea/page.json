@@ -408,7 +408,7 @@
    "pictures": [],
    "lines": [
     [
-     "Contains modified Copernicus Sentinel data"
+     "Contains modified Copernicus Sentinel data 2026"
     ]
    ]
   },
@@ -442,19 +442,6 @@
     ],
     [
      "Copernicus DEM GLO-30 and GLO-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA"
-    ],
-    [
-     "Field position as published: Azerbaijan International, Autumn 1998, ",
-     [
-      "azer.com",
-      "https://azer.com/aiweb/categories/magazine/63_folder/63_articles/63_socar_alov.html"
-     ],
-     ";",
-     " The Jamestown Foundation, 2001, ",
-     [
-      "jamestown.org",
-      "https://jamestown.org/?p=59093"
-     ]
     ]
    ]
   }

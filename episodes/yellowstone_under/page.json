@@ -20,12 +20,12 @@
      "url": ""
     },
     {
-     "publisher": "Nature 2025",
+     "publisher": "Nature",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "Science 2015 and 2022",
+     "publisher": "Science",
      "title": "",
      "url": ""
     },
@@ -146,7 +146,14 @@
      "changed": "cropped"
     }
    ],
-   "lines": []
+   "lines": [
+    [
+     "Map: Sin-Mei Wu, Lawrence Berkeley National Laboratory, via USGS (public domain)"
+    ],
+    [
+     "Figure: Sin-Mei Wu, Lawrence Berkeley National Laboratory, via USGS (public domain)"
+    ]
+   ]
   },
   {
    "id": "space",
@@ -156,20 +163,6 @@
    "lines": [
     [
      "Contains modified Copernicus Sentinel data 2023, 2024"
-    ]
-   ]
-  },
-  {
-   "id": "maps",
-   "heading": "Maps, charts and diagrams",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "Chart: Geography Untangled, after USGS Fact Sheet 2005-3024"
-    ],
-    [
-     "Caldera outlines: USGS (Mark Stelten, after Christiansen et al. 2007)"
     ]
    ]
   }

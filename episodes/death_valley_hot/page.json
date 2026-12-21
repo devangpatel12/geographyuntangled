@@ -15,7 +15,7 @@
      "url": ""
     },
     {
-     "publisher": "NOAA NCEI",
+     "publisher": "NOAA National Centers for Environmental Information",
      "title": "",
      "url": ""
     },
@@ -25,22 +25,17 @@
      "url": ""
     },
     {
-     "publisher": "Spencer, Christy and Reid (Bulletin of the American Meteorological Society)",
+     "publisher": "American Meteorological Society",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "NOAA National Weather Service (Technical Memorandum WR-289)",
+     "publisher": "NOAA National Weather Service",
      "title": "",
      "url": ""
     },
     {
      "publisher": "US National Park Service",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Roof and Callagan 2003 (BAMS)",
      "title": "",
      "url": ""
     },
@@ -204,6 +199,17 @@
     }
    ],
    "lines": []
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA/JPL-Caltech"
+    ]
+   ]
   },
   {
    "id": "thumbnail",

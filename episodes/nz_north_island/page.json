@@ -10,7 +10,27 @@
    "theme": "",
    "items": [
     {
-     "publisher": "Stats NZ, Te Ara, NIWA, NZHistory, Heritage New Zealand and others",
+     "publisher": "Stats NZ",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Te Ara",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NIWA",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NZHistory",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Heritage New Zealand",
      "title": "",
      "url": ""
     }
@@ -39,7 +59,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Aerial view of the New Zealand Southern Alps",
        "url": "https://commons.wikimedia.org/?curid=157915836"
       }
      ],
@@ -51,7 +71,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Aoraki - Mt Cook, Aoraki - Mount Cook National Park, New Zealand",
        "url": "https://commons.wikimedia.org/?curid=86752844"
       }
      ],
@@ -63,7 +83,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Milford Sound Waterfalls",
        "url": "https://commons.wikimedia.org/?curid=49707193"
       }
      ],
@@ -75,7 +95,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Maniototo - Otago",
        "url": "https://commons.wikimedia.org/?curid=3203329"
       }
      ],
@@ -87,7 +107,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Rainforest at Meybille Bay 03",
        "url": "https://commons.wikimedia.org/?curid=80083675"
       }
      ],
@@ -99,7 +119,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Rakaia River NZ aerial closer",
        "url": "https://commons.wikimedia.org/?curid=8986429"
       }
      ],
@@ -111,7 +131,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Haunui waka",
        "url": "https://commons.wikimedia.org/?curid=92701292"
       }
      ],
@@ -123,7 +143,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Ipomoea batatas 'reka rawa' 20220327 152206",
        "url": "https://commons.wikimedia.org/?curid=116617371"
       }
      ],
@@ -135,7 +155,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Cape Reinga Lighthouse",
        "url": "https://commons.wikimedia.org/?curid=61801659"
       }
      ],
@@ -147,7 +167,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Slope Point NZ",
        "url": "https://commons.wikimedia.org/?curid=9374755"
       }
      ],
@@ -159,7 +179,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Maori terraces and kumara pits, on Big King, Auckland",
        "url": "https://commons.wikimedia.org/?curid=9806582"
       }
      ],
@@ -171,7 +191,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Placer gold flakes (Drava River, Murakeresztúr, Hungary)",
        "url": "https://commons.wikimedia.org/?curid=99174060"
       }
      ],
@@ -183,7 +203,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Gabriel's Gully - Panorama Photo",
        "url": "https://commons.wikimedia.org/?curid=81599942"
       }
      ],
@@ -195,7 +215,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Discovery of gold in Tuapeka and Waitahuna districts (14262376459)",
        "url": "https://commons.wikimedia.org/?curid=51250174"
       }
      ],
@@ -207,7 +227,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Stamper Battery, Gabriel's Gully, New Zealand",
        "url": "https://commons.wikimedia.org/?curid=135583956"
       }
      ],
@@ -219,7 +239,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Confiscated territory after the Maori Wars, in the Waikato, 1864",
        "url": "https://commons.wikimedia.org/?curid=77495045"
       }
      ],
@@ -231,7 +251,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Auckland Int Airport aerial photo",
        "url": "https://commons.wikimedia.org/?curid=1358378"
       }
      ],
@@ -243,7 +263,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Tamaki Drive from the air towards port and Auckland CBD (westwards)",
        "url": "https://commons.wikimedia.org/?curid=181636439"
       }
      ],
@@ -255,7 +275,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Tram, Worcester Street,outside the Christchurch Art Centre, Christchurch",
        "url": "https://commons.wikimedia.org/?curid=136214866"
       }
      ],
@@ -267,7 +287,7 @@
      "via": "Wikimedia Commons",
      "files": [
       {
-       "name": "",
+       "name": "Christchurch viewed from the Port Hills, 2025",
        "url": "https://commons.wikimedia.org/?curid=160626090"
       }
      ],
@@ -275,9 +295,6 @@
     }
    ],
    "lines": [
-    [
-     "Alexander Turnbull Library, National Library of New Zealand (The Pictorial World, 1887), via Wikimedia Commons"
-    ],
     [
      "John Oxley Library, State Library of Queensland"
     ],
@@ -313,11 +330,7 @@
    ]
   }
  ],
- "sound": [
-  [
-   "Music: LoFi Relax by Kulakovka (Pixabay)"
-  ]
- ],
+ "sound": [],
  "made": [
   [
    "each fact checked in two sources"

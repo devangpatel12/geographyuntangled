@@ -10,7 +10,7 @@
    "theme": "",
    "items": [
     {
-     "publisher": "USGS (Snyder 1987)",
+     "publisher": "USGS",
      "title": "",
      "url": ""
     },
@@ -40,7 +40,7 @@
      "url": ""
     },
     {
-     "publisher": "ABS",
+     "publisher": "Australian Bureau of Statistics",
      "title": "",
      "url": ""
     },
@@ -55,7 +55,7 @@
      "url": ""
     },
     {
-     "publisher": "NSIDC",
+     "publisher": "National Snow and Ice Data Center",
      "title": "",
      "url": ""
     },
@@ -65,12 +65,12 @@
      "url": ""
     },
     {
-     "publisher": "Parks WA (DBCA)",
+     "publisher": "Parks and Wildlife Service WA",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "NSW NPWS",
+     "publisher": "NSW National Parks and Wildlife Service",
      "title": "",
      "url": ""
     },
@@ -85,12 +85,7 @@
      "url": ""
     },
     {
-     "publisher": "Stuart's journals",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "State Library of SA",
+     "publisher": "State Library of South Australia",
      "title": "",
      "url": ""
     },
@@ -100,7 +95,7 @@
      "url": ""
     },
     {
-     "publisher": "NFSA",
+     "publisher": "National Film and Sound Archive",
      "title": "",
      "url": ""
     },

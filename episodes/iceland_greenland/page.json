@@ -10,27 +10,102 @@
    "theme": "",
    "items": [
     {
-     "publisher": "The Book of Settlements (Landnámabók), Ari the Learned's Book of the Icelanders (Íslendingabók), Eirik the Red's Saga, Britannica, National Geographic",
+     "publisher": "The Book of Settlements (Landnámabók)",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "Statistics Greenland, Statistics Iceland, NSIDC, Icelandic Meteorological Office, DMI, WMO and NOAA climate normals 1991–2020",
+     "publisher": "Íslendingabók",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "Britannica, NASA Earth Observatory, peer-reviewed papers",
+     "publisher": "Eirik the Red's Saga",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "Trap Greenland, ICOMOS and UNESCO (Kujataa)",
+     "publisher": "Britannica",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "Icelandic Forest Service, papers in Nature, Science and PNAS",
+     "publisher": "National Geographic",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Statistics Greenland",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Statistics Iceland",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "National Snow and Ice Data Center",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Icelandic Meteorological Office",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Danish Meteorological Institute",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "World Meteorological Organization",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NOAA",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NASA Earth Observatory",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Trap Greenland",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "ICOMOS",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "UNESCO",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Icelandic Forest Service",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Nature",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Science",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "PNAS",
      "title": "",
      "url": ""
     }
@@ -134,7 +209,7 @@
      "changed": "cropped"
     },
     {
-     "author": "Algkalv (talk)",
+     "author": "Algkalv",
      "licence": "CC BY 3.0",
      "via": "Wikimedia Commons",
      "files": [
@@ -212,9 +287,27 @@
       }
      ],
      "changed": "cropped"
+    },
+    {
+     "author": "Cold Regions Research and Engineering Laboratory (U.S.)",
+     "licence": "Public domain",
+     "via": "Wikimedia Commons",
+     "files": [],
+     "changed": ""
     }
    ],
    "lines": []
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "NASA/JPL-Caltech"
+    ]
+   ]
   },
   {
    "id": "maps",
@@ -232,11 +325,7 @@
    ]
   }
  ],
- "sound": [
-  [
-   "Music: LoFi Relax by Kulakovka (Pixabay)"
-  ]
- ],
+ "sound": [],
  "made": [
   [
    "facts checked in two sources"
