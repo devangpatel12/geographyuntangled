@@ -322,20 +322,8 @@
      "changed": "cropped"
     },
     {
-     "author": "Science and Analysis Laboratory, NASA-Johnson Space Center",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Amu darya delta",
-       "url": "https://commons.wikimedia.org/wiki/File:Amu_darya_delta.jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
      "author": "JPSS imagery: CSU/CIRA & NOAA/NESDIS",
-     "licence": "Public domain",
+     "licence": "",
      "via": "Wikimedia Commons",
      "files": [
       {
@@ -346,14 +334,10 @@
      "changed": ""
     },
     {
-     "author": "ESA",
-     "licence": "CC BY-SA 3.0 IGO",
+     "author": "European Space Agency",
+     "licence": "Attribution",
      "via": "",
      "files": [
-      {
-       "name": "Earth from Space- The shrinking Aral Sea ESA507898",
-       "url": "https://commons.wikimedia.org/wiki/File:Earth_from_Space-_The_shrinking_Aral_Sea_ESA507898.jpg"
-      },
       {
        "name": "Dike Kokaral 2022-03-09 Sentinel-2 L2A True color",
        "url": "https://commons.wikimedia.org/wiki/File:Dike_Kokaral_2022-03-09_Sentinel-2_L2A_True_color.jpg"
@@ -363,7 +347,19 @@
        "url": "https://commons.wikimedia.org/wiki/File:Dike_Kokaral_2021-07-20_Sentinel-2_L2A_True_color.jpg"
       }
      ],
-     "changed": "cropped"
+     "changed": ""
+    },
+    {
+     "author": "ESA",
+     "licence": "Attribution",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Earth from Space- The shrinking Aral Sea ESA507898",
+       "url": "https://commons.wikimedia.org/wiki/File:Earth_from_Space-_The_shrinking_Aral_Sea_ESA507898.jpg"
+      }
+     ],
+     "changed": "cropped; contains modified Copernicus Sentinel data (2025), processed by ESA"
     }
    ],
    "lines": []
@@ -388,11 +384,6 @@
     [
      "Diagrams after ",
      [
-      "NASA",
-      "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/"
-     ],
-     ", ",
-     [
       "European Space Agency",
       "https://www.esa.int/ESA_Multimedia/Images/2025/04/Earth_from_Space_The_shrinking_Aral_Sea"
      ]
@@ -405,7 +396,7 @@
      ]
     ],
     [
-     "Copernicus DEM GLO-30 and GLO-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA"
+     "Copernicus DEM GLO-30 and GLO-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved"
     ],
     [
      "GeoNames (",

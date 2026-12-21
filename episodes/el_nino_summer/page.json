@@ -80,7 +80,7 @@
        "url": "https://commons.wikimedia.org/wiki/File:Seven_pelicans_and_a_fisherman_(49925976788).jpg"
       }
      ],
-     "changed": "modified: cropped"
+     "changed": "cropped"
     },
     {
      "author": "Cindy Shebley",
@@ -92,7 +92,7 @@
        "url": "https://commons.wikimedia.org/wiki/File:Nativity_From_Peru.jpg"
       }
      ],
-     "changed": "modified: cropped"
+     "changed": "cropped"
     },
     {
      "author": "GDW.45",
@@ -116,7 +116,7 @@
        "url": "https://commons.wikimedia.org/wiki/File:HeatAus3.png"
       }
      ],
-     "changed": "modified: cropped"
+     "changed": "cropped"
     }
    ],
    "lines": [
@@ -153,8 +153,7 @@
       "psl.noaa.gov",
       "https://psl.noaa.gov"
      ],
-     ",",
-     " ",
+     ", ",
      [
       "CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/"

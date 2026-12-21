@@ -296,9 +296,6 @@
    ],
    "lines": [
     [
-     "John Oxley Library, State Library of Queensland"
-    ],
-    [
      "Victoria Street photo: Auckland Libraries Heritage Collections 1-W0249"
     ]
    ]
@@ -325,7 +322,12 @@
      ")."
     ],
     [
-     "Place locations: New Zealand Gazetteer. This work includes Toitū Te Whenua Land Information New Zealand data which are licensed by Toitū Te Whenua Land Information New Zealand for re-use under the Creative Commons Attribution 4.0 International licence."
+     "Place locations: New Zealand Gazetteer. This work includes Toitū Te Whenua Land Information New Zealand data which are licensed by Toitū Te Whenua Land Information New Zealand for re-use under the Creative Commons Attribution 4.0 International licence (",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     ")."
     ]
    ]
   }

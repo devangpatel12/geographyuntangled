@@ -436,24 +436,12 @@
     },
     {
      "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
-     "licence": "Public domain",
+     "licence": "",
      "via": "Wikimedia Commons",
      "files": [
       {
        "name": "Ural Mountains, Russia (ASTER)",
        "url": "https://commons.wikimedia.org/wiki/File:Ural_Mountains,_Russia_(ASTER).jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Thomas W. Knox, Overland through Asia (1871), p. 574; scan: University of Toronto, Internet Archive",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "",
-       "url": "https://archive.org/details/overlandthrougha00knoxuoft/page/574/mode/1up"
       }
      ],
      "changed": ""
@@ -499,7 +487,12 @@
       "CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/"
      ],
-     "); a thumbnail adapted from a CC BY-SA image stays ",
+     "); NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team, ",
+     [
+      "Ural Mountains, Russia (ASTER)",
+      "https://commons.wikimedia.org/wiki/File:Ural_Mountains,_Russia_(ASTER).jpg"
+     ],
+     "; a thumbnail adapted from a CC BY-SA image stays ",
      [
       "CC BY-SA 4.0",
       "https://creativecommons.org/licenses/by-sa/4.0/"

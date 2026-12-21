@@ -122,18 +122,6 @@
      "changed": "cropped"
     },
     {
-     "author": "Sean Waugh NOAA/NSSL (VORTEX II)",
-     "licence": "CC BY 2.0",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Nssl0335 - Flickr - NOAA Photo Library",
-       "url": "https://commons.wikimedia.org/wiki/File:Nssl0335_-_Flickr_-_NOAA_Photo_Library.jpg"
-      }
-     ],
-     "changed": "cropped"
-    },
-    {
      "author": "Supercarwaar",
      "licence": "CC BY-SA 4.0",
      "via": "Wikimedia Commons",
@@ -148,10 +136,25 @@
    ],
    "lines": [
     [
-     "Map: Sin-Mei Wu, Lawrence Berkeley National Laboratory, via USGS (public domain)"
+     "Mark Stelten, USGS (figure modified from Christiansen et al. 2007)"
     ],
     [
-     "Figure: Sin-Mei Wu, Lawrence Berkeley National Laboratory, via USGS (public domain)"
+     "USGS (White et al. 1975, Professional Paper 892)"
+    ],
+    [
+     "Map: Sin-Mei Wu, Lawrence Berkeley National Laboratory, via USGS"
+    ],
+    [
+     "Figure: adapted from Wu et al. 2023, via USGS"
+    ],
+    [
+     "Photo: White et al. 1975, USGS"
+    ],
+    [
+     "Figure: Sin-Mei Wu, Lawrence Berkeley National Laboratory, via USGS"
+    ],
+    [
+     "Figure: Bennington et al. 2025, via USGS"
     ]
    ]
   },
@@ -163,6 +166,17 @@
    "lines": [
     [
      "Contains modified Copernicus Sentinel data 2023, 2024"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Caldera outlines: USGS (Mark Stelten, after Christiansen et al. 2007)"
     ]
    ]
   }
