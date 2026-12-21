@@ -24,15 +24,13 @@
    "note": [
     "Pictures are via Wikimedia Commons, unless another source is named. ",
     "CC BY and ",
-    "CC BY-SA images are cropped, i.e. modified, and are linked; ",
+    "CC BY-SA images are cropped, i.e. modified; ",
     "CC BY-SA crops stay ",
     "CC BY-SA. Licences: ",
     [
      "creativecommons.org",
      "https://creativecommons.org/licenses"
-    ],
-    ";",
-    " all file pages are in the pinned comment"
+    ]
    ],
    "pictures": [
     {
@@ -278,15 +276,6 @@
    ],
    "lines": [
     [
-     "Cook, James, 1728-1779"
-    ],
-    [
-     "Hawkesworth, John, 1715?-1773"
-    ],
-    [
-     "Bayly, John Abraham, fl. 1755-1794"
-    ],
-    [
      "Alexander Turnbull Library, National Library of New Zealand (The Pictorial World, 1887), via Wikimedia Commons"
     ],
     [
@@ -334,13 +323,7 @@
    "each fact checked in two sources"
   ],
   [
-   "today's population figures all come from Stats NZ, the official statistics agency"
-  ],
-  [
-   "our own maps from open data"
-  ],
-  [
-   "AI voice (Cartesia)"
+   "AI voice"
   ]
  ],
  "licences": []
