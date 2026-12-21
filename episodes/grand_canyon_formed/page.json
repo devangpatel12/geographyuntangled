@@ -7,7 +7,7 @@
  "summary": "The Grand Canyon's oldest rock is about 1.8 billion years old. How did the canyon form so much later? The Park Service says the Colorado River began carving it only about 5 to 6 million years ago.",
  "sources": [
   {
-   "theme": "Rocks and their ages",
+   "theme": "",
    "items": [
     {
      "publisher": "National Park Service",
@@ -33,16 +33,6 @@
      "publisher": "EarthDate",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Uplift, river, lava dams",
-   "items": [
-    {
-     "publisher": "National Park Service",
-     "title": "",
-     "url": ""
     },
     {
      "publisher": "Pederson and others (GSA Today)",
@@ -58,12 +48,7 @@
      "publisher": "Karlstrom and others (GSA Bulletin)",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "The age debate",
-   "items": [
+    },
     {
      "publisher": "Flowers and Farley 2012 (Science)",
      "title": "",
@@ -409,69 +394,6 @@
       }
      ],
      "changed": "cropped"
-    },
-    {
-     "author": "Grand Canyon National Park",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "George Billingsley, U.S. Geological Survey",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Intermountain Region US Forest Service",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "NASA",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "NASA Johnson Space Center, astronaut photo ISS071-E-138692",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Scott VanderKooi, U.S. Geological Survey",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Andrew Cattoir (Lake Mead National Recreation Area)",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Vulturesong",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "NPS Natural Resources",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
     }
    ],
    "lines": []
@@ -486,42 +408,11 @@
      "NASA Worldview / GIBS, part of NASA's Earth Science Data and Information System (ESDIS). Sentinel-2 (HLS), 2025-06-17, 2025-10-16, 2025-10-18; contains modified Copernicus Sentinel data / Landsat 8/9 (HLS), 2025-10-08, 2025-10-16, 2025-11-01"
     ]
    ]
-  },
-  {
-   "id": "maps",
-   "heading": "Maps, charts and diagrams",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "Our own"
-    ],
-    [
-     "Map data: Natural Earth (public domain)"
-    ],
-    [
-     "Relief: NOAA ETOPO 2022"
-    ]
-   ]
-  },
-  {
-   "id": "stock",
-   "heading": "Free stock footage and photographs",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "Pexels, videos by Alex Moliski, Anatolii Grytsenko, AP Vibes, ArtHouse Studio, Clément Proust, Eclipse Chasers, EJ Merl, K, Roger Holzberg, Sergey Guk, Wren Parker"
-    ]
-   ]
   }
  ],
  "sound": [
   [
    "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
-  ],
-  [
-   "Sound effects: Pixabay"
   ]
  ],
  "made": [

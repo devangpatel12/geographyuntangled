@@ -7,87 +7,57 @@
  "summary": "In many places, Europe's traditional edge in western Russia is barely more than hills. The Ural Mountains run north to south through Russia into Kazakhstan, with Mount Narodnaya as their highest peak.",
  "sources": [
   {
-   "theme": "Size of the Urals",
+   "theme": "",
    "items": [
     {
      "publisher": "NASA Earth Observatory",
-     "title": "The Ural Mountains",
-     "url": "https://science.nasa.gov/earth/earth-observatory/the-ural-mountains-87198"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "Northern Virginia Community College",
-     "title": "Ural Mountains",
-     "url": "https://novaonline.nvcc.edu/eli/evans/his241/Notes/Geography/Urals.html"
-    }
-   ]
-  },
-  {
-   "theme": "The arbitrary-line claim",
-   "items": [
+     "title": "",
+     "url": ""
+    },
     {
      "publisher": "University of Hawaiʻi",
-     "title": "Weird Science: Continent Confusion",
-     "url": "https://manoa.hawaii.edu/exploringourfluidearth/physical/world-ocean/ocean-basins-and-continents/weird-science-continent-confusion"
-    }
-   ]
-  },
-  {
-   "theme": "Rocks and ore belts",
-   "items": [
+     "title": "",
+     "url": ""
+    },
     {
      "publisher": "Gemological Institute of America",
-     "title": "An Update on the Ural Emerald Mines · Gems & Gemology",
-     "url": "https://www.gia.edu/gems-gemology/summer-1995-ural-mountains-emeralds-laskovenkov"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "USGS",
-     "title": "Undiscovered porphyry copper resources in the Urals—A probabilistic mineral resource assessment",
-     "url": "https://www.usgs.gov/publications/undiscovered-porphyry-copper-resources-urals-a-probabilistic-mineral-resource"
-    }
-   ]
-  },
-  {
-   "theme": "Tatishchev and the border",
-   "items": [
+     "title": "",
+     "url": ""
+    },
     {
      "publisher": "Center for History and Economics, Harvard University",
-     "title": "1800 Histories: Novotroitsk",
-     "url": "https://histecon.fas.harvard.edu/1800_histories/sites/novotroitsk.html"
-    }
-   ]
-  },
-  {
-   "theme": "One crossing, start to finish",
-   "items": [
+     "title": "",
+     "url": ""
+    },
     {
      "publisher": "University of South Florida",
      "title": "",
-     "url": "https://etc.usf.edu/maps/pages/11600/11675/11675.htm"
+     "url": ""
     },
     {
      "publisher": "Harvard Graduate School of Design",
-     "title": "The Trans-Siberian Railway: A borderless landscape ripe for reimagination",
-     "url": "https://www.gsd.harvard.edu/2019/04/moving-monument-landscape-architects-reimagine-the-trans-siberian-railway/"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "Harvard University",
-     "title": "Europe and Asia",
-     "url": "https://eurasia.omeka.fas.harvard.edu/items/show/850"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "University of Massachusetts Boston",
-     "title": "Trans-Siberian Railway, Russia – Building the World",
-     "url": "https://blogs.umb.edu/buildingtheworld/railways/trans-siberian-railway-russia/"
-    }
-   ]
-  },
-  {
-   "theme": "Since 2024",
-   "items": [
-    {
-     "publisher": "NASA Earth Observatory",
-     "title": "Spring Floods Sweep Across Central Asia",
-     "url": "https://science.nasa.gov/earth/earth-observatory/spring-floods-sweep-across-central-asia-152689"
+     "title": "",
+     "url": ""
     }
    ]
   }
@@ -463,110 +433,6 @@
       }
      ],
      "changed": "cropped"
-    },
-    {
-     "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Ural Mountains, Russia (ASTER)",
-       "url": "https://commons.wikimedia.org/wiki/File:Ural_Mountains,_Russia_(ASTER).jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Snow in the Ural Mountains (MODIS 2016-05-03)",
-       "url": "https://commons.wikimedia.org/wiki/File:Snow_in_the_Ural_Mountains_(MODIS_2016-05-03).jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Unknown author",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "1787 Wall Map of the Russian Empire - Geographicus - Russia-ukn-1787",
-       "url": "https://commons.wikimedia.org/wiki/File:1787_Wall_Map_of_the_Russian_Empire_-_Geographicus_-_Russia-ukn-1787.jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Серж Тихомиров",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Полярный Урал, озёра",
-       "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9_%D0%A3%D1%80%D0%B0%D0%BB,_%D0%BE%D0%B7%D1%91%D1%80%D0%B0.jpg"
-      },
-      {
-       "name": "Полярный Урал, Чёрная гора",
-       "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9_%D0%A3%D1%80%D0%B0%D0%BB,_%D0%A7%D1%91%D1%80%D0%BD%D0%B0%D1%8F_%D0%B3%D0%BE%D1%80%D0%B0.jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "ISS039-E-14775 - View of Russia",
-       "url": "https://commons.wikimedia.org/wiki/File:ISS039-E-14775_-_View_of_Russia.jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Contributor21022018",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Uralian Nature. Kamensk-Uralsky. 3",
-       "url": "https://commons.wikimedia.org/wiki/File:Uralian_Nature._Kamensk-Uralsky._3.jpg"
-      },
-      {
-       "name": "Uralian Nature. Kamensk-Uralsky. 2",
-       "url": "https://commons.wikimedia.org/wiki/File:Uralian_Nature._Kamensk-Uralsky._2.jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "http://www.geographicus.com/mm5/cartographers/cruttwell.txt",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "1799 Clement Cruttwell Map of Russian Empire - Geographicus - Russia-cruttwell-1799",
-       "url": "https://commons.wikimedia.org/wiki/File:1799_Clement_Cruttwell_Map_of_Russian_Empire_-_Geographicus_-_Russia-cruttwell-1799.jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Thomas W. Knox, Overland through Asia (1871), p. 574; scan: University of Toronto, Internet Archive",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "",
-       "url": "https://archive.org/details/overlandthrougha00knoxuoft/page/574/mode/1up"
-      }
-     ],
-     "changed": ""
     }
    ],
    "lines": []
@@ -577,12 +443,6 @@
    "note": [],
    "pictures": [],
    "lines": [
-    [
-     "Our own"
-    ],
-    [
-     "Map data: Natural Earth (public domain)"
-    ],
     [
      "Diagrams after ",
      [
@@ -611,90 +471,6 @@
    ]
   },
   {
-   "id": "stock",
-   "heading": "Free stock footage and photographs",
-   "note": [],
-   "pictures": [
-    {
-     "author": "Илья Толстоноженко",
-     "licence": "Pexels",
-     "via": "",
-     "files": [
-      {
-       "name": "Scenic view of mountains",
-       "url": "https://www.pexels.com/photo/scenic-view-of-mountains-8631539/"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Vasiliy Vavilov",
-     "licence": "Pexels",
-     "via": "",
-     "files": [
-      {
-       "name": "An aerial view of a mountain range",
-       "url": "https://www.pexels.com/photo/an-aerial-view-of-a-mountain-range-11243921/"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Seregei (Pixabay)",
-     "licence": "Pixabay",
-     "via": "",
-     "files": [
-      {
-       "name": "Forest nature summer landscape",
-       "url": "https://pixabay.com/photos/forest-nature-summer-landscape-2720795/"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Alexdupin (Pixabay)",
-     "licence": "Pixabay",
-     "via": "",
-     "files": [
-      {
-       "name": "Pixabay video 111368",
-       "url": "https://pixabay.com/videos/id-111368/"
-      },
-      {
-       "name": "Pixabay video 111366",
-       "url": "https://pixabay.com/videos/id-111366/"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Beth Fitzpatrick",
-     "licence": "Pexels",
-     "via": "",
-     "files": [
-      {
-       "name": "Scenic view of the blue ridge mountains under cloudy sky",
-       "url": "https://www.pexels.com/photo/scenic-view-of-the-blue-ridge-mountains-under-cloudy-sky-36613619/"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "rom-nik (Pixabay)",
-     "licence": "Pixabay",
-     "via": "",
-     "files": [
-      {
-       "name": "River rock chusovaya ural taiga",
-       "url": "https://pixabay.com/photos/river-rock-chusovaya-ural-taiga-7358511/"
-      }
-     ],
-     "changed": ""
-    }
-   ],
-   "lines": []
-  },
-  {
    "id": "thumbnail",
    "heading": "Thumbnail",
    "note": [],
@@ -711,21 +487,12 @@
       "VesyolyeMountains Chernoistochinsk 006 5644",
       "https://commons.wikimedia.org/wiki/File:VesyolyeMountains_Chernoistochinsk_006_5644.jpg"
      ],
-     ";",
-     " GeoNames (",
+     "; GeoNames (",
      [
       "CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/"
      ],
-     "); NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team, Public domain, ",
-     [
-      "Ural Mountains, Russia (ASTER)",
-      "https://commons.wikimedia.org/wiki/File:Ural_Mountains,_Russia_(ASTER).jpg"
-     ],
-     ";",
-     " a thumbnail adapted from a ",
-     "CC BY-SA image stays ",
-     "CC BY-SA"
+     "); a thumbnail adapted from a CC BY-SA image stays CC BY-SA"
     ]
    ]
   }
@@ -733,9 +500,6 @@
  "sound": [
   [
    "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library); Sizzr by Schwartzy (YouTube Audio Library); Wind Riders by Asher Fulero (YouTube Audio Library)"
-  ],
-  [
-   "Sound effects: Mixkit, under its free licence for sound effects (no credit asked)"
   ]
  ],
  "made": [

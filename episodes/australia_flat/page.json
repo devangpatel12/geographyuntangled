@@ -7,7 +7,7 @@
  "summary": "Australia's Nullarbor Plain was flat before it was dry land: an old sea floor, lifted up.",
  "sources": [
   {
-   "theme": "Landforms",
+   "theme": "",
    "items": [
     {
      "publisher": "Geoscience Australia",
@@ -23,12 +23,7 @@
      "publisher": "ACKMA",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Plates & peaks",
-   "items": [
+    },
     {
      "publisher": "NASA",
      "title": "",
@@ -496,34 +491,6 @@
       }
      ],
      "changed": "cropped"
-    },
-    {
-     "author": "Dhx1",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "lumoplank",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Map: USGS (File:Plates tect2 en.svg)",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "MODIS Land Rapid Response Team, NASA GSFC",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
     }
    ],
    "lines": []
@@ -535,15 +502,6 @@
    "pictures": [],
    "lines": [
     [
-     "NASA/JPL/NGA"
-    ],
-    [
-     "NASA Worldview / GIBS, part of NASA's Earth Science Data and Information System (ESDIS). VIIRS on Suomi NPP, 2023-05-03, 2024-08-28, 2025-09-20 / MODIS on Terra, 2023-10-02, 2024-04-22, 2025-04-10"
-    ],
-    [
-     "NASA Earth Observatory image by Joshua Stevens, using data from NASA/METI/AIST/Japan Space Systems, and the U.S./Japan ASTER Science Team / Jesse Allen, using Landsat data from the USGS"
-    ],
-    [
      "Contains modified Copernicus Sentinel data 2024, 2025"
     ]
    ]
@@ -554,15 +512,6 @@
    "note": [],
    "pictures": [],
    "lines": [
-    [
-     "Our own"
-    ],
-    [
-     "Map data: Natural Earth (public domain)"
-    ],
-    [
-     "Diagram: Geography Untangled, from published studies"
-    ],
     [
      "Contains data from the Australian Bureau of Statistics and NSW Spatial Services, ",
      [
@@ -576,20 +525,6 @@
       "CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/"
      ]
-    ],
-    [
-     "Relief: NOAA ETOPO 2022"
-    ]
-   ]
-  },
-  {
-   "id": "stock",
-   "heading": "Free stock footage and photographs",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "Pexels, videos by Dasun Ransinghe, David Pickup, Eclipse Chasers, Engin Akyurt, Florian Delée, Lucius Crick, Peter Smit"
     ]
    ]
   }
@@ -597,9 +532,6 @@
  "sound": [
   [
    "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
-  ],
-  [
-   "Sound effects: Pixabay"
   ]
  ],
  "made": [

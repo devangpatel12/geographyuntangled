@@ -274,118 +274,6 @@
       }
      ],
      "changed": "cropped"
-    },
-    {
-     "author": "Robert Caldwell Reid",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "National Library NZ on The Commons",
-     "licence": "No restrictions",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "William Williams",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Daderot",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Godber, Albert Percy, 1875-1949",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Byron, John",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Daderot",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Sydney Parkinson",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Charles Heaphy",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "D.L. Mundy [1864]",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Tippet",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Frederick Tudgay",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Karora",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Cole, Swain Sons",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Winkelmann, Henry, 1860-1931",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Paora",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
     }
    ],
    "lines": [
@@ -410,37 +298,17 @@
    ]
   },
   {
-   "id": "space",
-   "heading": "Space and satellite images",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "NASA (International Space Station)"
-    ],
-    [
-     "NASA/Goddard/NPP"
-    ]
-   ]
-  },
-  {
    "id": "maps",
    "heading": "Maps, charts and diagrams",
    "note": [],
    "pictures": [],
    "lines": [
     [
-     "Our own, made with Natural Earth (public domain) and:"
-    ],
-    [
      "Rail lines: KiwiRail, ",
      [
       "CC BY 4.0",
       "https://creativecommons.org/licenses/by/4.0/"
      ]
-    ],
-    [
-     "Relief: NOAA ETOPO 2022"
     ],
     [
      "This work is based on/includes Stats NZ's data which are licensed by Stats NZ for reuse under the Creative Commons Attribution 4.0 International licence (",
@@ -454,25 +322,11 @@
      "Place locations: New Zealand Gazetteer. This work includes Toitū Te Whenua Land Information New Zealand data which are licensed by Toitū Te Whenua Land Information New Zealand for re-use under the Creative Commons Attribution 4.0 International licence."
     ]
    ]
-  },
-  {
-   "id": "stock",
-   "heading": "Free stock footage and photographs",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "Pexels, videos by Ahmed ؜, Alex Moliski, Gaurav Kumar, Georgian Onoiu, Julian M, K, Kiwi and Camera, New Zealand"
-    ]
-   ]
   }
  ],
  "sound": [
   [
    "Music: LoFi Relax by Kulakovka (Pixabay)"
-  ],
-  [
-   "Sound effects: Pixabay"
   ]
  ],
  "made": [

@@ -7,172 +7,147 @@
  "summary": "Floodwater can reach Kati Thanda-Lake Eyre in South Australia and spread across the salt flats while the lake is still far from full.",
  "sources": [
   {
-   "theme": "The lake",
+   "theme": "",
    "items": [
     {
      "publisher": "Geoscience Australia",
      "title": "",
-     "url": "https://www.ga.gov.au/scientific-topics/national-location-information/landforms/elevations"
+     "url": ""
     },
     {
      "publisher": "ABC News, Deep Time Australia",
      "title": "",
-     "url": "https://www.abc.net.au/news/deeptime/kati-thanda-lake-eyre-creation/"
+     "url": ""
     },
     {
      "publisher": "SA EPA, State of the Environment 2023",
      "title": "",
-     "url": "https://soe.epa.sa.gov.au/environmental-themes/waters/state-of-our-waters/natural-surface-waters"
+     "url": ""
     },
     {
      "publisher": "South Australian Tourism Commission",
      "title": "",
-     "url": "https://tourism.sa.gov.au/news-articles/rare-flood-event-transforms-spectacular-kati-thanda-lake-eyre-into-outback-oasis"
+     "url": ""
     },
     {
      "publisher": "SA History Hub",
      "title": "",
-     "url": "https://sahistoryhub.history.sa.gov.au/subjects/floods/"
+     "url": ""
     },
     {
      "publisher": "ABC News (February 2025)",
      "title": "",
-     "url": "https://www.abc.net.au/news/2025-02-21/naus_lakeeyrenr_2102/104964898"
+     "url": ""
     },
     {
      "publisher": "Australian Geographic",
      "title": "",
-     "url": "https://australiangeographic.com.au/?p=22654"
-    }
-   ]
-  },
-  {
-   "theme": "Rain and evaporation",
-   "items": [
+     "url": ""
+    },
     {
      "publisher": "ABS Year Book Australia 2006",
      "title": "",
-     "url": "https://www.abs.gov.au/AUSSTATS/abs@.nsf/lookup/1301.0Feature+article22006"
+     "url": ""
     },
     {
      "publisher": "Queensland Government WetlandInfo, climate",
      "title": "",
-     "url": "https://wetlandinfo.detsi.qld.gov.au/wetlands/ecology/aquatic-ecosystems-natural/riverine/freshwater-biogeo/lake-eyre-and-bulloo/climate.html"
+     "url": ""
     },
     {
      "publisher": "Frontiers in Environmental Science (2014)",
      "title": "",
-     "url": "https://www.frontiersin.org/articles/10.3389/fenvs.2014.00054"
-    }
-   ]
-  },
-  {
-   "theme": "Lake Eyre Basin",
-   "items": [
+     "url": ""
+    },
     {
      "publisher": "SA Department for Environment and Water",
      "title": "",
-     "url": "https://environment.sa.gov.au/topics/water-and-river-murray/water-information-and-data/water-resources-and-environments/kati-thunda-lake-eyre-basin"
+     "url": ""
     },
     {
      "publisher": "Geoscience Australia, geological architecture",
      "title": "",
-     "url": "https://ecat.ga.gov.au/geonetwork/srv/api/records/6a7effd6-2582-483d-aed6-ba7dbaf2e937"
+     "url": ""
     },
     {
      "publisher": "Geoscience Australia, Cenozoic geology",
      "title": "",
-     "url": "https://ecat.ga.gov.au/geonetwork/srv/api/records/536d99d7-00ec-4a56-9298-2a28db63aeb5"
+     "url": ""
     },
     {
      "publisher": "SA National Parks and Wildlife Service",
      "title": "",
-     "url": "https://www.parks.sa.gov.au/find_a_park/browse_by_region/flinders-ranges-outback/kati-thanda-lake-eyre-national-park"
+     "url": ""
     },
     {
      "publisher": "The Conversation, drying inland seas",
      "title": "",
-     "url": "https://theconversation.com/drying-inland-seas-probably-helped-kill-australias-megafauna-37527"
-    }
-   ]
-  },
-  {
-   "theme": "The rivers",
-   "items": [
+     "url": ""
+    },
     {
      "publisher": "Bureau of Meteorology",
      "title": "",
-     "url": "https://media.bom.gov.au/social/blog/2059/queensland-floods-the-water-journey-to-kati-thanda-lake-eyre/"
+     "url": ""
     },
     {
      "publisher": "Queensland Government WetlandInfo, Lake Eyre Basin catchment story",
      "title": "",
-     "url": "https://wetlandinfo.detsi.qld.gov.au/wetlands/ecology/processes-systems/water/catchment-stories/lake-eyre-basin/"
+     "url": ""
     },
     {
      "publisher": "Georgina catchment",
      "title": "",
-     "url": "https://wetlandinfo.detsi.qld.gov.au/wetlands/ecology/processes-systems/water/catchment-stories/lake-eyre-basin/georgina/"
+     "url": ""
     },
     {
      "publisher": "NASA Earth Observatory, Seasonal Flooding of the Diamantina River",
      "title": "",
-     "url": "https://science.nasa.gov/earth/earth-observatory/seasonal-flooding-of-the-diamantina-river-151276/"
-    }
-   ]
-  },
-  {
-   "theme": "Earlier floods",
-   "items": [
+     "url": ""
+    },
     {
      "publisher": "NASA Earth Observatory, Lake Eyre Filling Peaks",
      "title": "",
-     "url": "https://science.nasa.gov/earth/earth-observatory/lake-eyre-filling-peaks-38994/"
+     "url": ""
     },
     {
      "publisher": "NASA Earth Observatory, Rare Filling of Kati Thanda-Lake Eyre",
      "title": "",
-     "url": "https://science.nasa.gov/earth/earth-observatory/rare-filling-of-kati-thanda-lake-eyre-145076"
+     "url": ""
     },
     {
      "publisher": "ABC News (April 2019)",
      "title": "",
-     "url": "https://www.abc.net.au/news/2019-04-24/lake-eyre-filling-up-after-rain-but-murray-darling-missing-out/11035718"
+     "url": ""
     },
     {
      "publisher": "The Conversation, severe flooding in central Australia",
      "title": "",
-     "url": "https://theconversation.com/severe-flooding-in-central-australia-how-a-vast-humid-air-mass-could-soak-the-desert-276618"
-    }
-   ]
-  },
-  {
-   "theme": "The 2025 and 2026 floods",
-   "items": [
+     "url": ""
+    },
     {
      "publisher": "NASA Earth Observatory, Water Pours Into Australia’s Lake Eyre",
      "title": "",
-     "url": "https://science.nasa.gov/earth/earth-observatory/water-pours-into-australias-lake-eyre-154451/"
+     "url": ""
     },
     {
      "publisher": "ABC News (October 2025)",
      "title": "",
-     "url": "https://www.abc.net.au/news/2025-10-07/kati-thanda-lake-eyre-fills-up-south-australia/105856956"
+     "url": ""
     },
     {
      "publisher": "ABC News (March 2026)",
      "title": "",
-     "url": "https://www.abc.net.au/news/2026-03-01/could-lake-eyre-finally-reach-capacity-after-decades/106395774"
+     "url": ""
     },
     {
      "publisher": "ABC News (June 2026)",
      "title": "",
-     "url": "https://www.abc.net.au/news/2026-06-27/simpson-desert-and-outback-transform-with-kati-thanda-lake-eyre/106813222"
+     "url": ""
     },
     {
      "publisher": "Lake Eyre Yacht Club, lake status of 9 October 2026",
      "title": "",
-     "url": "https://lakeeyreyc.com/Status/latest.html"
+     "url": ""
     }
    ]
   }
@@ -268,18 +243,6 @@
       }
      ],
      "changed": "cropped"
-    },
-    {
-     "author": "USGS (Landsat 4-5 TM, 1989-04-16)",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Lake Eyre 1989-04-16 Landsat 4-5 TM L2 True color 04",
-       "url": "https://commons.wikimedia.org/wiki/File:Lake_Eyre_1989-04-16_Landsat_4-5_TM_L2_True_color_04.jpg"
-      }
-     ],
-     "changed": ""
     }
    ],
    "lines": []
@@ -291,12 +254,6 @@
    "pictures": [],
    "lines": [
     [
-     "NASA Worldview / GIBS, part of NASA's Earth Science Data and Information System (ESDIS). MODIS on Terra, 2019-07-04, 2019-09-09, 2025-04-29, 2025-06-12, 2025-12-16, 2026-03-21 / MODIS on Aqua, 2026-06-26, 2026-10-08"
-    ],
-    [
-     "NASA Blue Marble"
-    ],
-    [
      "Contains modified Copernicus Sentinel data 2018, 2019"
     ]
    ]
@@ -307,12 +264,6 @@
    "note": [],
    "pictures": [],
    "lines": [
-    [
-     "Our own"
-    ],
-    [
-     "Map data: Natural Earth (public domain)"
-    ],
     [
      "Diagrams: Geography Untangled, after the Bureau of Meteorology (Georgina reconstruction and Cooper forecast), ABC News (complete fills) and the ABS Year Book Australia 2006 (local rainfall range)"
     ],
@@ -415,9 +366,6 @@
  "sound": [
   [
    "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
-  ],
-  [
-   "Sound effects: Mixkit"
   ]
  ],
  "made": [

@@ -7,7 +7,7 @@
  "summary": "Western Australia alone is bigger than all of Greenland, ice and all, yet on a Mercator world map Greenland looks more than twice Australia's size. See why the map blows up the far north, then measure the mainland edge to edge, from Steep Point to Cape Byron, and in the nine months John McDouall Stuart's party took to reach the north coast at Chambers Bay.",
  "sources": [
   {
-   "theme": "Map projections",
+   "theme": "",
    "items": [
     {
      "publisher": "USGS (Snyder 1987)",
@@ -33,12 +33,7 @@
      "publisher": "Microsoft",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Areas",
-   "items": [
+    },
     {
      "publisher": "Geoscience Australia",
      "title": "",
@@ -68,21 +63,6 @@
      "publisher": "US Census Bureau",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Edge to edge",
-   "items": [
-    {
-     "publisher": "Geoscience Australia",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "ABS",
-     "title": "",
-     "url": ""
     },
     {
      "publisher": "Parks WA (DBCA)",
@@ -103,12 +83,7 @@
      "publisher": "NSW Geographical Names Board",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Stuart, Burke and Wills",
-   "items": [
+    },
     {
      "publisher": "Stuart's journals",
      "title": "",
@@ -133,12 +108,7 @@
      "publisher": "National Museum of Australia",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Flying doctors",
-   "items": [
+    },
     {
      "publisher": "Royal Flying Doctor Service",
      "title": "",
@@ -535,90 +505,9 @@
       }
      ],
      "changed": "cropped"
-    },
-    {
-     "author": "Mdf",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": "(NASA Blue Marble imagery); map data: Natural Earth"
-    },
-    {
-     "author": "NASA (Blue Marble)",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": "modified: brightened"
-    },
-    {
-     "author": "State Government Photographer",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": "adapted"
-    },
-    {
-     "author": "State Library of New South Wales from Australia",
-     "licence": "No restrictions",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "NASA / Ames Research Center",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Gerardus Mercator",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Mercator, Gerhard, 1512-1594.",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Gerardus Mercator (1569), reproduced in Lucas 1898",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "NASA",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Queensland State Archives",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
     }
    ],
-   "lines": [
-    [
-     "Made with Natural Earth"
-    ]
-   ]
+   "lines": []
   },
   {
    "id": "space",
@@ -626,12 +515,6 @@
    "note": [],
    "pictures": [],
    "lines": [
-    [
-     "NASA Worldview / GIBS, part of NASA's Earth Science Data and Information System (ESDIS). MODIS on Aqua, 2024-03-04 / VIIRS on NOAA-20, 2025-04-22 / MODIS on Terra, 2024-06-12"
-    ],
-    [
-     "NASA EPIC Team"
-    ],
     [
      "Contains modified Copernicus Sentinel data 2024, 2025"
     ]
@@ -644,12 +527,6 @@
    "pictures": [],
    "lines": [
     [
-     "Our own"
-    ],
-    [
-     "Map data: Natural Earth (public domain)"
-    ],
-    [
      "Contains data from the Australian Bureau of Statistics, ",
      [
       "CC BY 4.0",
@@ -657,25 +534,11 @@
      ]
     ]
    ]
-  },
-  {
-   "id": "stock",
-   "heading": "Free stock footage and photographs",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "Pexels, videos by cottonbro studio, Cristian Manieri, David Pickup | Advertising & Marketing 🇬🇧, Eclipse Chasers, Fred Mellink, LayG Traveller, Miguel Á. Padriñán, Mikhail Nilov, Pixabay, Rachel Claire, Sergey Guk, Tim Probst"
-    ]
-   ]
   }
  ],
  "sound": [
   [
    "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
-  ],
-  [
-   "Sound effects: Pixabay"
   ]
  ],
  "made": [

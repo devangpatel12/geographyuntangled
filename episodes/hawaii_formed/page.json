@@ -7,7 +7,7 @@
  "summary": "Every Hawaiian island was built by volcanoes, yet Hawaii sits about 3,200 km from the nearest edge of a tectonic plate. Follow the chain from the youngest island to the oldest rock to see how it formed.",
  "sources": [
   {
-   "theme": "Hotspot and islands",
+   "theme": "",
    "items": [
     {
      "publisher": "USGS",
@@ -28,27 +28,12 @@
      "publisher": "US National Park Service",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Far chain and Midway",
-   "items": [
-    {
-     "publisher": "NOAA",
-     "title": "",
-     "url": ""
     },
     {
      "publisher": "USGS Professional Papers 680-A, 1801",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "The bend",
-   "items": [
+    },
     {
      "publisher": "Torsvik et al. 2017",
      "title": "",
@@ -218,97 +203,6 @@
       }
      ],
      "changed": "modified: cropped"
-    },
-    {
-     "author": "Jacques Descloitres",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Topinka, USGS/CVO, 1997",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": "modified: cropped, one label removed"
-    },
-    {
-     "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "USGS (Joel E. Robinson, M. Zoeller, H. Winslow, K. Mulliken, N. Deligne, Tim Orr and others)",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "FEMA / Kelly Hudson",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "A. Rulison/ NPS Photo",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "NASA (astronaut photo ISS006-E-52003)",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Andy Collins, NOAA Northwestern Hawaiian Islands Coral Reef Ecosystem Reserve.",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Duncan Wright, USFWS",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "NASA",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Claire Fackler/NOAA Office of National Marine Sanctuaries",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Ed Shiinoki, NPS",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
     }
    ],
    "lines": [
@@ -316,53 +210,11 @@
      "3D views: Google Earth (Data LDEO-Columbia, NSF, NOAA)"
     ]
    ]
-  },
-  {
-   "id": "space",
-   "heading": "Space and satellite images",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "NASA"
-    ]
-   ]
-  },
-  {
-   "id": "maps",
-   "heading": "Maps, charts and diagrams",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "Our own"
-    ],
-    [
-     "Map data: Natural Earth (public domain)"
-    ],
-    [
-     "Relief: NOAA ETOPO 2022"
-    ]
-   ]
-  },
-  {
-   "id": "stock",
-   "heading": "Free stock footage and photographs",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "Pexels, videos by Advancer Drones, Anthony Brown, Emily H, Gylfi Gylfason, Kindel Media, Logan Voss, Lukas Rodriguez, Peter Fowler"
-    ]
-   ]
   }
  ],
  "sound": [
   [
    "Music: LoFi Relax by Kulakovka (Pixabay)"
-  ],
-  [
-   "Sound effects: Pixabay"
   ]
  ],
  "made": [

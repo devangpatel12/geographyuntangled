@@ -7,7 +7,7 @@
  "summary": "Why is Australia empty in the middle? Not quite empty, but more than eight in ten Australians live within 50 km of the sea. Here's why.",
  "sources": [
   {
-   "theme": "Population",
+   "theme": "",
    "items": [
     {
      "publisher": "Australian Bureau of Statistics",
@@ -33,12 +33,7 @@
      "publisher": "Britannica",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Size of Australia",
-   "items": [
+    },
     {
      "publisher": "Geoscience Australia",
      "title": "",
@@ -50,16 +45,6 @@
      "url": ""
     },
     {
-     "publisher": "Britannica",
-     "title": "",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Dry interior and deserts",
-   "items": [
-    {
      "publisher": "ABS Year Book Australia 2006",
      "title": "",
      "url": ""
@@ -70,27 +55,12 @@
      "url": ""
     },
     {
-     "publisher": "Geoscience Australia",
-     "title": "",
-     "url": ""
-    },
-    {
      "publisher": "Australian Geographic",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Climate and rainfall",
-   "items": [
-    {
-     "publisher": "Bureau of Meteorology",
-     "title": "",
-     "url": ""
     },
     {
-     "publisher": "Geoscience Australia",
+     "publisher": "Bureau of Meteorology",
      "title": "",
      "url": ""
     },
@@ -98,54 +68,14 @@
      "publisher": "NSW Government",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Kati Thanda-Lake Eyre",
-   "items": [
+    },
     {
      "publisher": "SA National Parks",
      "title": "",
      "url": ""
     },
     {
-     "publisher": "DCCEEW",
-     "title": "",
-     "url": ""
-    },
-    {
      "publisher": "Landscape SA",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Geoscience Australia",
-     "title": "",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Great Artesian Basin",
-   "items": [
-    {
-     "publisher": "DCCEEW",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Geoscience Australia",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "NSW Government",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Bureau of Meteorology",
      "title": "",
      "url": ""
     },
@@ -178,67 +108,17 @@
      "publisher": "ABC News",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Great Dividing Range",
-   "items": [
-    {
-     "publisher": "Bureau of Meteorology",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Britannica",
-     "title": "",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Murray-Darling Basin and the Murray River",
-   "items": [
-    {
-     "publisher": "DCCEEW",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Bureau of Meteorology",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "Geoscience Australia",
-     "title": "",
-     "url": ""
     },
     {
      "publisher": "SA EPA",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "First Peoples",
-   "items": [
+    },
     {
      "publisher": "AIATSIS",
      "title": "",
      "url": ""
     },
-    {
-     "publisher": "DCCEEW",
-     "title": "",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Sydney Cove and the colonial capitals",
-   "items": [
     {
      "publisher": "National Museum of Australia",
      "title": "",
@@ -305,21 +185,6 @@
      "url": ""
     },
     {
-     "publisher": "Australian Geographic",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "ABC News",
-     "title": "",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Perth and the Swan River Colony",
-   "items": [
-    {
      "publisher": "Parliamentary Library of Western Australia",
      "title": "",
      "url": ""
@@ -345,37 +210,12 @@
      "url": ""
     },
     {
-     "publisher": "Australian Geographic",
-     "title": "",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Crossing the Blue Mountains",
-   "items": [
-    {
-     "publisher": "National Museum of Australia",
-     "title": "",
-     "url": ""
-    },
-    {
      "publisher": "State Library of NSW",
      "title": "",
      "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Kalgoorlie",
-   "items": [
-    {
-     "publisher": "National Film and Sound Archive",
-     "title": "",
-     "url": ""
     },
     {
-     "publisher": "State Library of Western Australia",
+     "publisher": "National Film and Sound Archive",
      "title": "",
      "url": ""
     },
@@ -386,16 +226,6 @@
     },
     {
      "publisher": "Straight-line distance is our own calculation from Bureau of Meteorology station coordinates",
-     "title": "",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "theme": "Canberra",
-   "items": [
-    {
-     "publisher": "Geoscience Australia",
      "title": "",
      "url": ""
     },
@@ -415,17 +245,7 @@
      "url": ""
     },
     {
-     "publisher": "National Museum of Australia",
-     "title": "",
-     "url": ""
-    },
-    {
      "publisher": "Museum of Australian Democracy at Old Parliament House",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": "National Archives of Australia",
      "title": "",
      "url": ""
     },
@@ -436,11 +256,6 @@
     },
     {
      "publisher": "ABS",
-     "title": "",
-     "url": ""
-    },
-    {
-     "publisher": ".id",
      "title": "",
      "url": ""
     },
@@ -624,198 +439,9 @@
       }
      ],
      "changed": "cropped"
-    },
-    {
-     "author": "Joseph Lycett",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "George Pitt Morison",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "MODIS Land Rapid Response Team, NASA GSFC",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Charles Kerry",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "State Government Photographer",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Onceuponashell",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "William Bradley",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Dave Pape",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Attributed to Francis Fowkes",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Francis Wheatley",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "J. Tastu",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Frederick Rushbrook Clause",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "J. B. Wittenoom",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Dalton's Royal Photographic Gallery",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "[unknown artist]",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "John William Lewin",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Jesse Allen",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "unknown photographer",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Orion Kahza",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "National Archives of Australia",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Andre Berard",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Original urban plan drawn by Walter Burley Griffin",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "National Library of Australia from Canberra, Australia",
-     "licence": "No restrictions",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Sam Hood",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Phillip Parker King, 1819, State Library of New South Wales",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
     }
    ],
    "lines": []
-  },
-  {
-   "id": "space",
-   "heading": "Space and satellite images",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "NASA (Space Station; Space Shuttle STS-35 and STS-44). Perth: NASA/Chris Williams. Kata Tjuta: NASA/Soichi Noguchi. Antarctica: NASA/JPL-Caltech/UC Irvine. Sydney: NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team. Kalgoorlie: NASA/JPL-Caltech"
-    ],
-    [
-     "ASTER data: NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team. Super Pit: Jesse Allen, NASA Earth Observatory"
-    ]
-   ]
   },
   {
    "id": "maps",
@@ -823,9 +449,6 @@
    "note": [],
    "pictures": [],
    "lines": [
-    [
-     "Our own, made with Natural Earth (public domain) and:"
-    ],
     [
      "Rainfall 1981–2012: © Commonwealth of Australia (Bioregional Assessment Programme; Bureau of Meteorology) 2014, ",
      [
@@ -875,9 +498,6 @@
      ]
     ],
     [
-     "Relief: NOAA ETOPO 2022"
-    ],
-    [
      "Contains data from the Australian Bureau of Statistics, ",
      [
       "CC BY 4.0",
@@ -885,25 +505,11 @@
      ]
     ]
    ]
-  },
-  {
-   "id": "stock",
-   "heading": "Free stock footage and photographs",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "Pexels, videos by Asad Ansari, Beau Runnels, Dasun Ransinghe, David Pickup | Advertising & Marketing 🇬🇧, Eclipse Chasers, Greg Keane, Joolsmagools ®️, Lucius Crick, Macourt Media, Ous Njie, Ross Newman, Sergey Guk, Talha Resitoglu, Tetrakis Sphericon, Tom Cunningham"
-    ]
-   ]
   }
  ],
  "sound": [
   [
    "Music: LoFi Relax by Kulakovka (Pixabay)"
-  ],
-  [
-   "Sound effects: Pixabay"
   ]
  ],
  "made": [

@@ -144,134 +144,9 @@
       }
      ],
      "changed": "cropped"
-    },
-    {
-     "author": "DimiTalen",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "YellowstoneNPS",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Yellowstone National Park",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Yellowstone National Park from Yellowstone NP, USA",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Jacob W. Frank",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Neal Herbert",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Craters of the Moon National Monument & Preserve",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "NPS/Jim Peaco",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
     }
    ],
-   "lines": [
-    [
-     "Mark Stelten, USGS (figure modified from Christiansen et al. 2007), public domain"
-    ],
-    [
-     "USGS (Landsat 8 and 9 images, 2025), public domain"
-    ],
-    [
-     "USGS (White et al. 1975, Professional Paper 892), public domain"
-    ],
-    [
-     "F. Jay Haynes, 1888 (colourised postcard), via USGS, public domain"
-    ],
-    [
-     "Map: Sin-Mei Wu, Lawrence Berkeley National Laboratory, via USGS (public domain)"
-    ],
-    [
-     "Figure: adapted from Wu et al. 2023, via USGS (public domain)"
-    ],
-    [
-     "Photo: White et al. 1975, USGS (public domain)"
-    ],
-    [
-     "Photo: NPS / Annie Carlson, via USGS (public domain)"
-    ],
-    [
-     "Figure: Sin-Mei Wu, Lawrence Berkeley National Laboratory, via USGS (public domain)"
-    ],
-    [
-     "Photo: USGS (public domain)"
-    ],
-    [
-     "Figure: Bennington et al. 2025, via USGS (public domain)"
-    ],
-    [
-     "John Good, U.S. National Park Service (1965), via USGS (public domain)"
-    ],
-    [
-     "USGS photo by L. A. Morgan (May 2005), public domain"
-    ],
-    [
-     "U.S. Geological Survey photograph by Mike Poland, 14 May 2025 (public domain)"
-    ],
-    [
-     "U.S. Geological Survey, Yellowstone Volcano Observatory research and monitoring camera (public domain)"
-    ],
-    [
-     "U.S. Geological Survey, Yellowstone Volcano Observatory (public domain)"
-    ],
-    [
-     "U.S. Geological Survey, map adapted from Christiansen and others (2007), public domain"
-    ],
-    [
-     "USGS photo by Mike Poland, 17 September 2025 (public domain)"
-    ]
-   ]
+   "lines": []
   },
   {
    "id": "space",
@@ -279,12 +154,6 @@
    "note": [],
    "pictures": [],
    "lines": [
-    [
-     "NASA/GSFC/SDO"
-    ],
-    [
-     "NASA image courtesy the MODIS Rapid Response Team at NASA GSFC (NASA Earth Observatory)"
-    ],
     [
      "Contains modified Copernicus Sentinel data 2023, 2024"
     ]
@@ -297,36 +166,10 @@
    "pictures": [],
    "lines": [
     [
-     "Our own"
-    ],
-    [
-     "Map data: Natural Earth (public domain)"
-    ],
-    [
-     "Diagram: Geography Untangled"
-    ],
-    [
      "Chart: Geography Untangled, after USGS Fact Sheet 2005-3024"
     ],
     [
-     "Relief: NOAA ETOPO 2022"
-    ],
-    [
-     "Elevation: USGS 3D Elevation Program (3DEP)"
-    ],
-    [
      "Caldera outlines: USGS (Mark Stelten, after Christiansen et al. 2007)"
-    ]
-   ]
-  },
-  {
-   "id": "stock",
-   "heading": "Free stock footage and photographs",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "Pexels, videos by Anatolii Grytsenko, Anthony 🙂, AP Vibes, Gylfi Gylfason"
     ]
    ]
   }
@@ -334,9 +177,6 @@
  "sound": [
   [
    "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
-  ],
-  [
-   "Sound effects: Pixabay"
   ]
  ],
  "made": [

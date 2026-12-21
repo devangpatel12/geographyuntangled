@@ -231,48 +231,6 @@
       }
      ],
      "changed": "cropped"
-    },
-    {
-     "author": "United States Geological Survey",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "NPS Photo",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Detroit Publishing Company",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "WMrapids",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
-    },
-    {
-     "author": "Notorious4life",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [],
-     "changed": ""
     }
    ],
    "lines": [
@@ -280,16 +238,10 @@
      "Clayton B. Fraser, Historic American Engineering Record (HAER MICH,74-POHU,1A-1), Library of Congress"
     ],
     [
-     "Frank Leverett and Frank B. Taylor, USGS Monograph 53 (1915), public domain"
-    ],
-    [
      "Image courtesy of the Discovering the Submerged Prehistory of the Alpena-Amberley Ridge in Central Lake Huron expedition (NOAA Ocean Exploration)"
     ],
     [
      "Video courtesy of the Discovering the Submerged Prehistory of the Alpena-Amberley Ridge in Central Lake Huron expedition (NOAA Ocean Exploration)"
-    ],
-    [
-     "U.S. Geological Survey, 18th Annual Report (1898), G. K. Gilbert"
     ]
    ]
   },
@@ -303,9 +255,6 @@
      "NASA Worldview / GIBS, part of NASA's Earth Science Data and Information System (ESDIS). MODIS on Aqua, 2010-08-28 / MODIS on Terra, 2010-08-28, 2019-07-31, 2021-09-26, 2022-09-19 / Sentinel-2 (HLS), 2019-09-08, 2025-09-02; contains modified Copernicus Sentinel data"
     ],
     [
-     "NASA (Blue Marble 2012, Suomi NPP VIIRS, PIA18033)"
-    ],
-    [
      "Contains modified Copernicus Sentinel data 2023, 2024, 2025"
     ]
    ]
@@ -317,41 +266,12 @@
    "pictures": [],
    "lines": [
     [
-     "Our own"
-    ],
-    [
-     "Map data: Natural Earth (public domain)"
-    ],
-    [
-     "Lake-floor depths: NOAA NCEI Great Lakes Bathymetry"
-    ],
-    [
      "Escarpment in Ontario: Niagara Escarpment Plan area (Ontario, OGL). Contains information licensed under the Open Government Licence – Ontario (",
      [
       "ontario.ca",
       "https://www.ontario.ca/page/open-government-licence-ontario"
      ],
      ")"
-    ],
-    [
-     "Relief: NOAA ETOPO 2022"
-    ],
-    [
-     "Elevation: USGS 3D Elevation Program (3DEP)"
-    ],
-    [
-     "Bedrock: USGS State Geologic Map Compilation (Horton et al. 2017, doi:10.5066/F7WH2N65)"
-    ]
-   ]
-  },
-  {
-   "id": "stock",
-   "heading": "Free stock footage and photographs",
-   "note": [],
-   "pictures": [],
-   "lines": [
-    [
-     "Pexels, videos by Aki HP, Anamika Basak, CityXcape, David Dragan, fish socks, Heather Kittle, Ike Unger, Jorge Pantaleon, Kanishk Gabel, Lloyd Gwilliam, Mike S, Mikhail Nilov, Petra Nesti, Sergey Guk, Yaroslav Shuraev"
     ]
    ]
   }
@@ -359,9 +279,6 @@
  "sound": [
   [
    "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
-  ],
-  [
-   "Sound effects: Pixabay"
   ]
  ],
  "made": [

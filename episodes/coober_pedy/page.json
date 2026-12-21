@@ -11,68 +11,43 @@
    "items": [
     {
      "publisher": "ABC News",
-     "title": "Opal town Coober Pedy, jewel of the Australian outback, celebrates centenary",
-     "url": "https://www.abc.net.au/news/2015-04-04/outback-town-coober-pedy-celebrates-centenary/6369866"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "Government of South Australia, Department for Child Protection",
-     "title": "Coober Pedy",
-     "url": "https://childprotection.sa.gov.au/work-with-us/working-in-regional-south-australia/coober-pedy"
-    },
-    {
-     "publisher": "ABC News",
-     "title": "Going underground — lessons for suburbia from subterranean Coober Pedy",
-     "url": "https://www.abc.net.au/news/2020-11-15/underground-housing-a-goldmine-of-sustainable-living-coober-pedy/12880618"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "Government of South Australia, Department for Energy and Mining",
-     "title": "Opal",
-     "url": "https://energymining.sa.gov.au/industry/minerals-and-mining/mineral-commodities/opal"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "Geoscience Australia",
-     "title": "Opal",
-     "url": "https://www.ga.gov.au/education/minerals-energy/australian-mineral-facts/opal"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "Australian Geographic",
-     "title": "Beneath the surface",
-     "url": "https://www.australiangeographic.com.au/travel/2026/10/beneath-the-surface/"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "National Geographic",
-     "title": "See the people who live in a legendary underground town",
-     "url": "https://www.nationalgeographic.com/photography/proof/2016/09/coober-pedy-opal-mining/"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "State Library of South Australia",
-     "title": "Antakirinja - Aboriginal people of South Australia - LibGuides at State Library of South…",
-     "url": "https://guides.slsa.sa.gov.au/Aboriginal_peopleSA/Antakirinja"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "South Australian Museum",
-     "title": "Antakirinja (SA) · SA Museum",
-     "url": "https://samuseum.sa.gov.au/collection/archives/language_groups/antakirinja"
-    },
-    {
-     "publisher": "ABC News",
-     "title": "Travellers frustrated at lack of communication after being stuck on Stuart Highway",
-     "url": "https://www.abc.net.au/news/2026-03-04/stuart-highway-bridge-damaged-in-floods-south-australia/106405454"
-    },
-    {
-     "publisher": "ABC News",
-     "title": "March one of the wettest on record as inland Australia faces second round of flooding…",
-     "url": "https://www.abc.net.au/news/2026-03-14/second-round-of-flooding-for-inland-australia-weather/106452348"
-    },
-    {
-     "publisher": "ABC News",
-     "title": "Rain and strong winds sweep across SA as Coober Pedy secures July weather record",
-     "url": "https://www.abc.net.au/news/2025-07-25/sa-rain-and-strong-winds-as-coober-pedy-hits-record/105572160"
-    },
-    {
-     "publisher": "National Geographic",
-     "title": "See the people who live in a legendary underground town",
-     "url": "https://www.nationalgeographic.com/photography/article/coober-pedy-opal-mining"
+     "title": "",
+     "url": ""
     }
    ]
   }
@@ -276,34 +251,6 @@
       }
      ],
      "changed": "reframed"
-    },
-    {
-     "author": "TalShiar at Dutch Wikipedia ( Original text: Tal Shiar )",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "Coober Pedy - The Big winch lookout",
-       "url": "https://commons.wikimedia.org/wiki/File:Coober_Pedy_-_The_Big_winch_lookout.jpg"
-      }
-     ],
-     "changed": "reframed"
-    },
-    {
-     "author": "Museums Victoria",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "Negative - Coober Pedy, South Australia, 1935",
-       "url": "https://collections.museumsvictoria.com.au/items/770094"
-      },
-      {
-       "name": "Negative - Coober Pedy, South Australia, 1935",
-       "url": "https://collections.museumsvictoria.com.au/items/771933"
-      }
-     ],
-     "changed": "reframed"
     }
    ],
    "lines": []
@@ -333,9 +280,6 @@
    "pictures": [],
    "lines": [
     [
-     "Our own"
-    ],
-    [
      "Diagrams after ",
      [
       "Geoscience Australia",
@@ -363,39 +307,9 @@
      "Geography Untangled, schematic after the Government of South Australia"
     ],
     [
-     "Geography Untangled original schematic based on the recorded, researched account; illustrative geometry"
-    ],
-    [
      "Geography Untangled, schematic after ABC News (Stephen Berry, University of South Australia)"
-    ],
-    [
-     "Geography Untangled, schematic rendering of the narrated account"
     ]
    ]
-  },
-  {
-   "id": "stock",
-   "heading": "Free stock footage and photographs",
-   "note": [],
-   "pictures": [
-    {
-     "author": "pen_ash (Pixabay)",
-     "licence": "Pixabay",
-     "via": "",
-     "files": [
-      {
-       "name": "The breakaways breakaways",
-       "url": "https://pixabay.com/photos/the-breakaways-breakaways-2464355/"
-      },
-      {
-       "name": "The breakaways desert outback",
-       "url": "https://pixabay.com/photos/the-breakaways-desert-outback-2418060/"
-      }
-     ],
-     "changed": "reframed"
-    }
-   ],
-   "lines": []
   },
   {
    "id": "thumbnail",
@@ -427,9 +341,6 @@
  "sound": [
   [
    "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library)"
-  ],
-  [
-   "Sound effects: Mixkit, under its free licence for sound effects (no credit asked)"
   ]
  ],
  "made": [

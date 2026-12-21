@@ -7,62 +7,32 @@
  "summary": "The north Aral Sea rose again behind a Kazakh dam, while the south lost its overflow and its river.",
  "sources": [
   {
-   "theme": "Aral Sea measured",
+   "theme": "",
    "items": [
     {
      "publisher": "NASA",
-     "title": "World of Change: Shrinking Aral Sea",
-     "url": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "NASA Earth Observatory",
-     "title": "North Aral Sea Recovery",
-     "url": "https://science.nasa.gov/earth/earth-observatory/north-aral-sea-recovery-7645"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "National Geographic",
-     "title": "Sins of the Aral Sea",
-     "url": "https://www.nationalgeographic.com/magazine/article/vanishing-aral-sea-kazakhstan-uzbekistan"
-    }
-   ]
-  },
-  {
-   "theme": "Rivers and cotton",
-   "items": [
-    {
-     "publisher": "NASA",
-     "title": "The Aral Sea, Before the Streams Ran Dry",
-     "url": "https://science.nasa.gov/earth/earth-observatory/the-aral-sea-before-the-streams-ran-dry-77193/"
-    },
-    {
-     "publisher": "National Geographic",
-     "title": "A Soviet sea, killed by an obsession with 'white gold'",
-     "url": "https://www.nationalgeographic.com/environment/article/aral-sea-drying-soviet-union-archival"
+     "title": "",
+     "url": ""
     },
     {
      "publisher": "Michigan State University",
-     "title": "Desiccation of the Aral Sea · Seventeen Moments in Soviet History",
-     "url": "https://soviethistory.msu.edu/1985/desiccation-of-the-aral-sea/"
-    }
-   ]
-  },
-  {
-   "theme": "Fishing people of Aralsk",
-   "items": [
-    {
-     "publisher": "National Geographic",
-     "title": "The North Aral Sea Teems With Fish Thanks to Restoration Projects",
-     "url": "https://www.nationalgeographic.com/science/article/north-aral-sea-restoration-fish-kazakhstan"
-    }
-   ]
-  },
-  {
-   "theme": "Since 2024",
-   "items": [
+     "title": "",
+     "url": ""
+    },
     {
      "publisher": "European Space Agency",
-     "title": "Earth from Space: The shrinking Aral Sea",
-     "url": "https://www.esa.int/ESA_Multimedia/Images/2025/04/Earth_from_Space_The_shrinking_Aral_Sea"
+     "title": "",
+     "url": ""
     }
    ]
   }
@@ -352,130 +322,6 @@
      "changed": "cropped"
     },
     {
-     "author": "NASA",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Aral Sea, 1964 NASA space image",
-       "url": "https://commons.wikimedia.org/wiki/File:Aral_Sea,_1964_NASA_space_image.jpg"
-      },
-      {
-       "name": "AralSea(1997) NASA STS085-503-119",
-       "url": "https://commons.wikimedia.org/wiki/File:AralSea(1997)_NASA_STS085-503-119.jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Dylan240",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Aral Sea 1964 vs. August 25, 2026",
-       "url": "https://commons.wikimedia.org/wiki/File:Aral_Sea_1964_vs._August_25,_2026.png"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "ISS044-E-2474 - View of Kazakhstan",
-       "url": "https://commons.wikimedia.org/wiki/File:ISS044-E-2474_-_View_of_Kazakhstan.jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "ISS Expedition 25 crew",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Syr Darya River Floodplain, Kazakhstan, Central Asia",
-       "url": "https://commons.wikimedia.org/wiki/File:Syr_Darya_River_Floodplain,_Kazakhstan,_Central_Asia.JPG"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Science and Analysis Laboratory, NASA-Johnson Space Center",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Amu darya delta",
-       "url": "https://commons.wikimedia.org/wiki/File:Amu_darya_delta.jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Jesse Allen",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Aral Sea Continues to Shrink, August 2009",
-       "url": "https://commons.wikimedia.org/wiki/File:Aral_Sea_Continues_to_Shrink,_August_2009.jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "NASA Johnson Space Center",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "The southernmost tip of the South Aral Sea in Uzbekistan (iss073e0423939)",
-       "url": "https://commons.wikimedia.org/wiki/File:The_southernmost_tip_of_the_South_Aral_Sea_in_Uzbekistan_(iss073e0423939).jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "JPSS imagery: CSU/CIRA & NOAA/NESDIS",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "The Disappearing Aral Sea (CIRA 2024-07-31 - labels)",
-       "url": "https://commons.wikimedia.org/wiki/File:The_Disappearing_Aral_Sea_(CIRA_2024-07-31_-_labels).webm"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Yuriy75",
-     "licence": "Public domain",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Syr Darya river (Qyzylorda province) winter fishing 2006 00",
-       "url": "https://commons.wikimedia.org/wiki/File:Syr_Darya_river_(Qyzylorda_province)_winter_fishing_2006_00.jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "MirfayzbekAbdullayev",
-     "licence": "CC0",
-     "via": "Wikimedia Commons",
-     "files": [
-      {
-       "name": "Graveyard of Ships (Aral sea)",
-       "url": "https://commons.wikimedia.org/wiki/File:Graveyard_of_Ships_(Aral_sea).jpg"
-      }
-     ],
-     "changed": ""
-    },
-    {
      "author": "European Space Agency",
      "licence": "Attribution",
      "via": "",
@@ -502,124 +348,7 @@
    "id": "space",
    "heading": "Space and satellite images",
    "note": [],
-   "pictures": [
-    {
-     "author": "NASA/JSC",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "NASA iss067e090063",
-       "url": "https://images.nasa.gov/details/iss067e090063"
-      },
-      {
-       "name": "NASA iss067e212667",
-       "url": "https://images.nasa.gov/details/iss067e212667"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center (ISS024-E-9748)",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "NASA ISS024-E-9748",
-       "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS024&roll=E&frame=9748"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "NASA Worldview / GIBS, MODIS on Terra",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "NASA MODIS timelapse Aral Sea 2000-2026 747 km",
-       "url": "https://worldview.earthdata.nasa.gov/"
-      },
-      {
-       "name": "NASA MODIS Terra 2026-04-17 North Aral Sea 480 km",
-       "url": "https://worldview.earthdata.nasa.gov/?v=57.579,45.280,63.842,47.706&t=2026-04-17"
-      },
-      {
-       "name": "NASA MODIS Terra 2006-04-16 North Aral Sea 480 km",
-       "url": "https://worldview.earthdata.nasa.gov/?v=57.579,45.280,63.842,47.706&t=2006-04-16"
-      },
-      {
-       "name": "NASA MODIS Terra 2014-08-16 South Aral Sea 480 km",
-       "url": "https://worldview.earthdata.nasa.gov/?v=55.639,44.261,61.788,46.686&t=2014-08-16"
-      },
-      {
-       "name": "NASA MODIS Terra 2025-03-18 South Aral Sea 480 km",
-       "url": "https://worldview.earthdata.nasa.gov/?v=55.639,44.261,61.788,46.686&t=2025-03-18"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center (STS036-79-10)",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "NASA STS036-79-10",
-       "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=STS036&roll=79&frame=10"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center (STS111-714-34)",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "NASA STS111-714-34",
-       "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=STS111&roll=714&frame=34"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center (ISS024-E-10817)",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "NASA ISS024-E-10817",
-       "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS024&roll=E&frame=10817"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center (ISS036-E-8821)",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "NASA ISS036-E-8821",
-       "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS036&roll=E&frame=8821"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center (ISS064-E-12520)",
-     "licence": "Public domain",
-     "via": "",
-     "files": [
-      {
-       "name": "NASA ISS064-E-12520",
-       "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS064&roll=E&frame=12520"
-      }
-     ],
-     "changed": ""
-    }
-   ],
+   "pictures": [],
    "lines": [
     [
      "Contains modified Copernicus Sentinel data 2026"
@@ -632,12 +361,6 @@
    "note": [],
    "pictures": [],
    "lines": [
-    [
-     "Our own"
-    ],
-    [
-     "Map data: Natural Earth (public domain)"
-    ],
     [
      "Diagrams after ",
      [
@@ -667,69 +390,13 @@
    ]
   },
   {
-   "id": "stock",
-   "heading": "Free stock footage and photographs",
-   "note": [],
-   "pictures": [
-    {
-     "author": "Khusen Rustamov",
-     "licence": "Pexels",
-     "via": "",
-     "files": [
-      {
-       "name": "Rusting shipwreck in the aral sea desert",
-       "url": "https://www.pexels.com/photo/rusting-shipwreck-in-the-aral-sea-desert-36429277/"
-      },
-      {
-       "name": "Abandoned ships in the aral sea desert",
-       "url": "https://www.pexels.com/video/abandoned-ships-in-the-aral-sea-desert-39669839/"
-      },
-      {
-       "name": "Abandoned ship in aral sea s deserted land",
-       "url": "https://www.pexels.com/video/abandoned-ship-in-aral-sea-s-deserted-land-39669668/"
-      }
-     ],
-     "changed": ""
-    },
-    {
-     "author": "WaSZI (Pixabay)",
-     "licence": "Pixabay",
-     "via": "",
-     "files": [
-      {
-       "name": "Aral lake wetlands island water",
-       "url": "https://pixabay.com/photos/aral-lake-wetlands-island-water-7619557/"
-      },
-      {
-       "name": "Beach salt aral lake uzbekistan",
-       "url": "https://pixabay.com/photos/beach-salt-aral-lake-uzbekistan-7619520/"
-      }
-     ],
-     "changed": ""
-    }
-   ],
-   "lines": []
-  },
-  {
    "id": "thumbnail",
    "heading": "Thumbnail",
    "note": [],
    "pictures": [],
    "lines": [
     [
-     "Designed with an AI image tool from these images: Pexels photo 36612753 · Khusen Rustamov · Pexels · ",
-     [
-      "Rusting ship in aral sea desert landscape",
-      "https://www.pexels.com/photo/rusting-ship-in-aral-sea-desert-landscape-36612753/"
-     ],
-     ";",
-     " MODIS Land Rapid Response Team, NASA GSFC, Public domain, ",
-     [
-      "The Arid Heart of Central Asia (MODIS 2020-09-30)",
-      "https://commons.wikimedia.org/wiki/File:The_Arid_Heart_of_Central_Asia_(MODIS_2020-09-30).jpg"
-     ],
-     ";",
-     " Aleksandr Zykov from Russia, ",
+     "Designed with an AI image tool from these images: Aleksandr Zykov from Russia, ",
      [
       "CC BY-SA 2.0",
       "https://creativecommons.org/licenses/by-sa/2.0/"
@@ -739,10 +406,7 @@
       "Muynak (8599803901)",
       "https://commons.wikimedia.org/wiki/File:Muynak_(8599803901).jpg"
      ],
-     ";",
-     " a thumbnail adapted from a ",
-     "CC BY-SA image stays ",
-     "CC BY-SA"
+     "; a thumbnail adapted from a CC BY-SA image stays CC BY-SA"
     ]
    ]
   }
@@ -750,9 +414,6 @@
  "sound": [
   [
    "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library); Sizzr by Schwartzy (YouTube Audio Library); Wind Riders by Asher Fulero (YouTube Audio Library)"
-  ],
-  [
-   "Sound effects: Mixkit, under its free licence for sound effects (no credit asked)"
   ]
  ],
  "made": [
