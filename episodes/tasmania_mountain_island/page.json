@@ -1,0 +1,474 @@
+{
+ "slug": "tasmania_mountain_island",
+ "title": "Why Is Tasmania So Mountainous, Wet and Green?",
+ "video_id": "",
+ "released": "",
+ "thumbnail": false,
+ "summary": "Further south means rainier? Not all over Tasmania: Hobart is Australia's second-driest capital city. Cradle Mountain's jagged dolerite spires stand over Dove Lake, and the Roaring Forties bring moist ocean air to Tasmania's west coast.",
+ "sources": [
+  {
+   "theme": "",
+   "items": [
+    {
+     "publisher": "Tasmania Parks and Wildlife Service",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Australian Geographic",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Department of Natural Resources and Environment Tasmania",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "The Conversation",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "ABC News",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "ABC Science",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Geoscience Australia",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Parks & Wildlife Service Tasmania",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "National Geographic",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "ABC Education",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "University of Cambridge",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Australian National University",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "NSW Government",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "ABC listen",
+     "title": "",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "KommandorKeen",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Cradle Mountain from a paraglider above Marion's Lookout - panoramio",
+       "url": "https://commons.wikimedia.org/wiki/File:Cradle_Mountain_from_a_paraglider_above_Marion%27s_Lookout_-_panoramio.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Stevenhoyk",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Cradle Mountain with snow 2013",
+       "url": "https://commons.wikimedia.org/wiki/File:Cradle_Mountain_with_snow_2013.JPG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "K8S",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Freycinet National Park, Tasmania - looking south east over Great Oyster Bay 01",
+       "url": "https://commons.wikimedia.org/wiki/File:Freycinet_National_Park,_Tasmania_-_looking_south_east_over_Great_Oyster_Bay_01.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "JarrahTree",
+     "licence": "CC BY 2.5",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "West Coast Range - from above Tyndalls looking south",
+       "url": "https://commons.wikimedia.org/wiki/File:West_Coast_Range_-_from_above_Tyndalls_looking_south.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Steven Penton from Bakers Beach, Tasmania Australia",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Cradle Mountain, Tasmania (32409064682)",
+       "url": "https://commons.wikimedia.org/wiki/File:Cradle_Mountain,_Tasmania_(32409064682).jpg"
+      },
+      {
+       "name": "Strahan, Tasmania (32410236411)",
+       "url": "https://commons.wikimedia.org/wiki/File:Strahan,_Tasmania_(32410236411).jpg"
+      },
+      {
+       "name": "Cradle Mountain, Tasmania. (31946670182)",
+       "url": "https://commons.wikimedia.org/wiki/File:Cradle_Mountain,_Tasmania._(31946670182).jpg"
+      },
+      {
+       "name": "Mount Roland Tasmania (31448778202)",
+       "url": "https://commons.wikimedia.org/wiki/File:Mount_Roland_Tasmania_(31448778202).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Will Camp",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "South 8K",
+       "url": "https://commons.wikimedia.org/wiki/File:South_8K.webm"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Bahnfrend",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Sullivans Cove, Hobart, 2013 (03)",
+       "url": "https://commons.wikimedia.org/wiki/File:Sullivans_Cove,_Hobart,_2013_(03).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "rheins",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Dove Lake Circuit Walk - 2013.04 - panoramio (1)",
+       "url": "https://commons.wikimedia.org/wiki/File:Dove_Lake_Circuit_Walk_-_2013.04_-_panoramio_(1).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Darren Grattidge",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Kitchen Hut with Cradle Mountain in the background",
+       "url": "https://commons.wikimedia.org/wiki/File:Kitchen_Hut_with_Cradle_Mountain_in_the_background.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "brewbooks from near Seattle, USA",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Cradle Mountain in Clouds - Flickr - brewbooks (2)",
+       "url": "https://commons.wikimedia.org/wiki/File:Cradle_Mountain_in_Clouds_-_Flickr_-_brewbooks_(2).jpg"
+      },
+      {
+       "name": "Alpine forest - near Cradle Mountain - Flickr - brewbooks",
+       "url": "https://commons.wikimedia.org/wiki/File:Alpine_forest_-_near_Cradle_Mountain_-_Flickr_-_brewbooks.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Paris Buttfield-Addison",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Kunanyi Organ Pipes towers 2023",
+       "url": "https://commons.wikimedia.org/wiki/File:Kunanyi_Organ_Pipes_towers_2023.jpg"
+      },
+      {
+       "name": "East Coast, Tasmania 2022",
+       "url": "https://commons.wikimedia.org/wiki/File:East_Coast,_Tasmania_2022.jpg"
+      },
+      {
+       "name": "Kunanyi Mt Wellington - 37245980674 2017 panorama",
+       "url": "https://commons.wikimedia.org/wiki/File:Kunanyi_Mt_Wellington_-_37245980674_2017_panorama.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Mooonrise",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Nearing the summit of Hartz Peak, Hartz Mountains National Park, Tasmania",
+       "url": "https://commons.wikimedia.org/wiki/File:Nearing_the_summit_of_Hartz_Peak,_Hartz_Mountains_National_Park,_Tasmania.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Raki_Man",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Coronation Peak - panoramio",
+       "url": "https://commons.wikimedia.org/wiki/File:Coronation_Peak_-_panoramio.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "JarrahTree",
+     "licence": "CC BY 2.5",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "OceanBeachwest from air",
+       "url": "https://commons.wikimedia.org/wiki/File:OceanBeachwest_from_air.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Artefotograf",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Enchanted Forest - Cradle Mountain, Tasmania",
+       "url": "https://commons.wikimedia.org/wiki/File:Enchanted_Forest_-_Cradle_Mountain,_Tasmania.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "BennyG3255",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Cradle Mountain over Dove Lake, Tasmania",
+       "url": "https://commons.wikimedia.org/wiki/File:Cradle_Mountain_over_Dove_Lake,_Tasmania.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Nick Pitsas, CSIRO",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "CSIRO ScienceImage 3112 Clouds over north coast of Tasmania at dawn",
+       "url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3112_Clouds_over_north_coast_of_Tasmania_at_dawn.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Diego Delso",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Freycinet-Tasmania-Australia01",
+       "url": "https://commons.wikimedia.org/wiki/File:Freycinet-Tasmania-Australia01.JPG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Bangor Vineyard Shed",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Panoramic aerial view of Bangor Vineyard, Tasmania, Australia",
+       "url": "https://commons.wikimedia.org/wiki/File:Panoramic_aerial_view_of_Bangor_Vineyard,_Tasmania,_Australia.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Wj32 ( talk · contribs )",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Au tas sthelens bay 1",
+       "url": "https://commons.wikimedia.org/wiki/File:Au_tas_sthelens_bay_1.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Michael Coghlan",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Fine Sand Beach",
+       "url": "https://commons.wikimedia.org/wiki/File:Fine_Sand_Beach.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Carlquist, Sherwin John, 1930-2021",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "(Landscape of the Organ Pipes cliffs in Mount Wellington, Tasmania) - DPLA - ea39e9b336ac185117730cbe0bd65fd4",
+       "url": "https://commons.wikimedia.org/wiki/File:(Landscape_of_the_Organ_Pipes_cliffs_in_Mount_Wellington,_Tasmania)_-_DPLA_-_ea39e9b336ac185117730cbe0bd65fd4.jpg"
+      }
+     ],
+     "changed": "cropped"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Contains modified Copernicus Sentinel data 2026"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "GeoNames (",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     ")"
+    ]
+   ]
+  },
+  {
+   "id": "thumbnail",
+   "heading": "Thumbnail",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Designed with an AI image tool from these images: Contains modified Copernicus Sentinel data 2026; GeoNames (",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "); brewbooks from near Seattle, USA, ",
+     [
+      "CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+     ],
+     ", ",
+     [
+      "Cradle Mountain in Clouds - Flickr - brewbooks (2)",
+      "https://commons.wikimedia.org/wiki/File:Cradle_Mountain_in_Clouds_-_Flickr_-_brewbooks_(2).jpg"
+     ],
+     "; a thumbnail adapted from a CC BY-SA image stays ",
+     [
+      "CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library); Sizzr by Schwartzy (YouTube Audio Library); Wind Riders by Asher Fulero (YouTube Audio Library)"
+  ]
+ ],
+ "made": [
+  [
+   "every fact traced to a published source"
+  ],
+  [
+   "AI voice"
+  ]
+ ],
+ "licences": [
+  "CC BY 2.0",
+  "CC BY 2.5",
+  "CC BY 3.0",
+  "CC BY 4.0",
+  "CC BY-SA 2.0",
+  "CC BY-SA 3.0",
+  "CC BY-SA 4.0",
+  "CC0 1.0"
+ ],
+ "key": "fa750409b8ba"
+}
