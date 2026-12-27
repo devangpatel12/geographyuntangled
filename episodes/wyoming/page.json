@@ -1,0 +1,447 @@
+{
+ "slug": "wyoming",
+ "title": "Why Didn't the Railroad Fill Wyoming With People?",
+ "video_id": "",
+ "released": "",
+ "thumbnail": false,
+ "summary": "Most of Wyoming isn't mountains, so the easy guess about its empty country is only partly right. Wyoming has been counted with fewer people than any other US state, though the Union Pacific Railroad crossed its south.",
+ "sources": [
+  {
+   "theme": "",
+   "items": [
+    {
+     "publisher": "Census Bureau",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Wyoming",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Wyoming State Climate Office",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Encyclopedia of the Great Plains",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Wyoming State Geological Survey",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Western Regional Climate Center",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Scientific American",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "American Experience",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Wyoming Places",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "cdrhsites.unl.edu",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Wyoming State Historic Preservation Office",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Bureau of Land Management",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "University of Wyoming",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "Growth Lab",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "U.S. Census Bureau",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "PBS",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "digitalcommons.unl.edu",
+     "title": "",
+     "url": ""
+    },
+    {
+     "publisher": "National Weather Service",
+     "title": "",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "id": "photographs",
+   "heading": "Photographs and archive images",
+   "note": [
+    "Pictures are via Wikimedia Commons, unless another source is named. ",
+    "CC BY and ",
+    "CC BY-SA images are cropped, i.e. modified; ",
+    "CC BY-SA crops stay ",
+    "CC BY-SA. Licences: ",
+    [
+     "creativecommons.org",
+     "https://creativecommons.org/licenses"
+    ]
+   ],
+   "pictures": [
+    {
+     "author": "Hansueli Krapf",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "2025-05-30-234031 USA Wyoming Moose 2096.4-Pano",
+       "url": "https://commons.wikimedia.org/wiki/File:2025-05-30-234031_USA_Wyoming_Moose_2096.4-Pano.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "cozephyr",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "UP 4014 Runs-Break In Trip 2 May 2019",
+       "url": "https://commons.wikimedia.org/wiki/File:UP_4014_Runs-Break_In_Trip_2_May_2019.webm"
+      },
+      {
+       "name": "UP 4014 Big Boy Hermosa Tunnel WY 4 May 2019",
+       "url": "https://commons.wikimedia.org/wiki/File:UP_4014_Big_Boy_Hermosa_Tunnel_WY_4_May_2019.webm"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Tony Webster",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Tony Webster Wyoming",
+       "url": "https://commons.wikimedia.org/wiki/File:Tony_Webster_Wyoming.jpg"
+      },
+      {
+       "name": "Laramie Plains at Jelm Mountain - Wyoming (53077966113)",
+       "url": "https://commons.wikimedia.org/wiki/File:Laramie_Plains_at_Jelm_Mountain_-_Wyoming_(53077966113).jpg"
+      },
+      {
+       "name": "Coal Trains in Central Wyoming",
+       "url": "https://commons.wikimedia.org/wiki/File:Coal_Trains_in_Central_Wyoming.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Watts",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Grand Teton National Park - Wyoming - 2023",
+       "url": "https://commons.wikimedia.org/wiki/File:Grand_Teton_National_Park_-_Wyoming_-_2023.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "G Mack",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Coffeen park - panoramio",
+       "url": "https://commons.wikimedia.org/wiki/File:Coffeen_park_-_panoramio.jpg"
+      },
+      {
+       "name": "Big horns - panoramio",
+       "url": "https://commons.wikimedia.org/wiki/File:Big_horns_-_panoramio.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Tony Webster",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Wyoming Highway 230 in Carbon County, Wyoming",
+       "url": "https://commons.wikimedia.org/wiki/File:Wyoming_Highway_230_in_Carbon_County,_Wyoming.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "DXR",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Wyoming State Capitol, Cheyenne, South detail view 20110823 1",
+       "url": "https://commons.wikimedia.org/wiki/File:Wyoming_State_Capitol,_Cheyenne,_South_detail_view_20110823_1.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "miketnorton",
+     "licence": "CC BY 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Wyoming Plains",
+       "url": "https://commons.wikimedia.org/wiki/File:Wyoming_Plains.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Wusel007",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Thunder Basin National Grassland Douglas",
+       "url": "https://commons.wikimedia.org/wiki/File:Thunder_Basin_National_Grassland_Douglas.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "DXR",
+     "licence": "CC BY-SA 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Union Pacific C44ACCTE 5930 and Southern Pacific 6338 in Wyoming 20110823 1",
+       "url": "https://commons.wikimedia.org/wiki/File:Union_Pacific_C44ACCTE_5930_and_Southern_Pacific_6338_in_Wyoming_20110823_1.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Fredlyfish4",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Mount Lester, Wind River Range",
+       "url": "https://commons.wikimedia.org/wiki/File:Mount_Lester,_Wind_River_Range.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Quintin Soloviev",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "LaGrange, Wyoming",
+       "url": "https://commons.wikimedia.org/wiki/File:LaGrange,_Wyoming.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Jeffrey Beall",
+     "licence": "CC BY 3.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Rawlins Residential Historic District",
+       "url": "https://commons.wikimedia.org/wiki/File:Rawlins_Residential_Historic_District.JPG"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Tony Webster",
+     "licence": "CC BY 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Blackhall Mountain Road in Riverside, Wyoming",
+       "url": "https://commons.wikimedia.org/wiki/File:Blackhall_Mountain_Road_in_Riverside,_Wyoming.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Tony Webster from Laramie, Wyoming, United States",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Downtown Rawlins Wyoming (52706799175)",
+       "url": "https://commons.wikimedia.org/wiki/File:Downtown_Rawlins_Wyoming_(52706799175).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "KimonBerlin",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Wyoming coal mining (3910815095)",
+       "url": "https://commons.wikimedia.org/wiki/File:Wyoming_coal_mining_(3910815095).jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Netherzone",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Boarded-up abandoned housing in Jeffrey City, Wyoming",
+       "url": "https://commons.wikimedia.org/wiki/File:Boarded-up_abandoned_housing_in_Jeffrey_City,_Wyoming.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "LikeGrantTookRichmond",
+     "licence": "CC BY-SA 4.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Evanston urban area, Wyoming",
+       "url": "https://commons.wikimedia.org/wiki/File:Evanston_urban_area,_Wyoming.jpg"
+      }
+     ],
+     "changed": "cropped"
+    },
+    {
+     "author": "Domenico Convertini from Zurich, Schweiz",
+     "licence": "CC BY-SA 2.0",
+     "via": "Wikimedia Commons",
+     "files": [
+      {
+       "name": "Cheyenne, Wyoming, USA (26941081418)",
+       "url": "https://commons.wikimedia.org/wiki/File:Cheyenne,_Wyoming,_USA_(26941081418).jpg"
+      }
+     ],
+     "changed": "cropped"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "id": "space",
+   "heading": "Space and satellite images",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Contains modified Copernicus Sentinel data 2026"
+    ]
+   ]
+  },
+  {
+   "id": "maps",
+   "heading": "Maps, charts and diagrams",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Copernicus DEM GLO-30 and GLO-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved"
+    ],
+    [
+     "GeoNames (",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     ")"
+    ]
+   ]
+  },
+  {
+   "id": "thumbnail",
+   "heading": "Thumbnail",
+   "note": [],
+   "pictures": [],
+   "lines": [
+    [
+     "Designed with an AI image tool from these images: Contains modified Copernicus Sentinel data 2026; Copernicus DEM GLO-30 and GLO-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; GeoNames (",
+     [
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+     ],
+     "); cozephyr, ",
+     [
+      "CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0/"
+     ],
+     ", ",
+     [
+      "UP 4014 Runs-Break In Trip 2 May 2019",
+      "https://commons.wikimedia.org/wiki/File:UP_4014_Runs-Break_In_Trip_2_May_2019.webm"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sound": [
+  [
+   "Music: Eagle Rock by Wes Hutchinson (YouTube Audio Library); Sizzr by Schwartzy (YouTube Audio Library); Wind Riders by Asher Fulero (YouTube Audio Library)"
+  ]
+ ],
+ "made": [
+  [
+   "every fact traced to a published source"
+  ],
+  [
+   "AI voice"
+  ]
+ ],
+ "licences": [
+  "CC BY 2.0",
+  "CC BY 3.0",
+  "CC BY 4.0",
+  "CC BY-SA 2.0",
+  "CC BY-SA 3.0",
+  "CC BY-SA 4.0",
+  "CC0 1.0"
+ ],
+ "key": "3ec2eda80e8a"
+}
